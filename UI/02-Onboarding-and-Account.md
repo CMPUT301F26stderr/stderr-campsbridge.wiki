@@ -15,8 +15,8 @@ Requirements: US 01.09.01; identity/roles Q&A; optional onboarding preferences s
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/47f6f6a2-be6a-46f7-adc1-14af2fdb3afe" alt="S01 Welcome" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/c635f0a5-a4db-42af-8e6b-f41bdbceb862" alt="S01a Starting intent" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/bf303830-94b7-4a96-883c-5a7ed5c33259" alt="S01b Your name" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/54e66c69-31d4-4afc-8931-417b9dafe135" alt="S01a Starting intent" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/5b185b2f-2399-456e-a04a-270d042bf0c4" alt="S01b Your name" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Introduces the app; Get started opens the starting-intent step.</td>
@@ -37,8 +37,8 @@ Requirements: US 01.09.01; identity/roles Q&A; optional onboarding preferences s
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ca754249-b143-4290-9826-6a9001d2e3ce" alt="S01c Camping interests" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/93e82e85-7171-4906-a66b-d45bb934aca2" alt="S01d Start hosting" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/76fcb16e-fee1-4dda-8f2b-4629028870ad" alt="S01b Setup failure" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/971ea4e1-ee7e-4ce4-8b8a-b423c9c6a2f6" alt="S01d Start hosting" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/d8a5a056-20ea-4377-9a07-90dba7e1f494" alt="S01b Setup failure" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Choose optional camping interests; Continue or Skip opens Explore, and preferences remain editable later.</td>
@@ -62,9 +62,9 @@ Requirements: US 01.07.03, 01.08.01, 01.09.01, 03.11.01; profile-image and role 
 <th width="33%" align="left">S02b Contact details</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/2f20005e-90dd-4b7a-a8a7-385124fa65d8" alt="S02 Profile menu" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/fa3de68d-a4f2-4345-89f2-640f9132ddae" alt="S02a Personal details" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/2fda8a53-e921-4825-9c7e-a374974c4ba0" alt="S02b Contact details" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/4d306823-e7c5-4c16-88ff-b8bae2a250cf" alt="S02 Profile menu" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/60542bfc-1ea7-4d6d-b304-b0886b6350a4" alt="S02a Personal details" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a1201140-d2d4-49e5-9e3b-81809961c840" alt="S02b Contact details" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open personal details, contact details, settings, or the available role-switching and hosting actions.</td>
@@ -85,8 +85,8 @@ Requirements: US 01.07.03, 01.08.01, 01.09.01, 03.11.01; profile-image and role 
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8dc144f6-caeb-49a5-a220-5e411e0320be" alt="S03f Manage account" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/6553526e-5578-4319-a68c-cc0a1479225f" alt="Delete profile confirmation" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a68958ac-ded5-4369-b0c1-412b17b8b4d1" alt="Role switching" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/dbd34b09-09f4-44e7-b5ec-a6888fa84195" alt="Delete profile confirmation" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ae9f6f33-2338-4351-91cd-9c6c7a936c00" alt="Role switching" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open profile deletion and review its consequences before confirming.</td>
@@ -106,9 +106,9 @@ Requirements: US 01.07.03, 01.08.01, 01.09.01, 03.11.01; profile-image and role 
 <th width="33%" align="left">S03f Profile removed</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/be84080c-277b-49a7-b9c2-50795e65c72e" alt="S02 Administrator profile" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ab5ebfc6-8cd2-499a-b7d9-50248900aa10" alt="S02a Save failure" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/9c94a6ba-37c7-4c7b-848a-d6d6921e0406" alt="S03f Profile removed" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/d1d17d5a-d803-4081-85ec-b71cbce0cc38" alt="S02 Administrator profile" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f620d1c8-f8c4-4027-acce-92e8e50cbf2d" alt="S02a Save failure" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8beb5fcb-dde2-4467-93e4-21c206f93ed3" alt="S03f Profile removed" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open profile tasks and switch among workspaces available to the administrator account.</td>
@@ -128,8 +128,8 @@ Requirements: US 01.07.03, 01.08.01, 01.09.01, 03.11.01; profile-image and role 
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3e22a300-3b41-4b0f-b925-495bf3da1a0f" alt="Administrator role switching" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/14d281f7-7507-4763-8028-a565aa08afe9" alt="S03f Owner profile deletion" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/12eaef63-8d90-4f4c-ad03-a47642842189" alt="Administrator role switching" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7fa906ef-b9a5-4977-b236-63d8798c4ae9" alt="S03f Owner profile deletion" width="200" /></td>
 <td width="33%" valign="top"></td>
 </tr>
 <tr>
@@ -154,9 +154,9 @@ Requirements: US 01.10.01, 01.11.01; WOW 5–6.
 <th width="33%" align="left">S03b Notifications</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8dc50fec-7c55-4014-a9b2-cabb6ad764e6" alt="S03 Settings menu" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/37fc74fa-dd22-416d-8aeb-68357bd0ce92" alt="S03a Camping preferences" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/63b1dfae-1411-4dc4-87cc-e1a07bfeb18e" alt="S03b Notifications" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/193c3ba0-da5a-4713-8990-1d22d521f186" alt="S03 Settings menu" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/30a2cca9-9431-4b78-8034-da0bc8b0d6e4" alt="S03a Camping preferences" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/aa243003-8215-4dfb-883c-97b9f39083cc" alt="S03b Notifications" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open focused preference, notification, accessibility, account, or policy settings.</td>
@@ -176,9 +176,9 @@ Requirements: US 01.10.01, 01.11.01; WOW 5–6.
 <th width="33%" align="left">S03e Text and control sizes</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/14b92465-4f0d-45fa-b17b-0dec440dea6f" alt="S03c Accessibility menu" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/4412d6be-f873-4bfe-bf80-e3bb005f39f8" alt="S03c Accessibility menu" width="200" /></td>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7beacded-f68f-40e8-b429-3d50891c8704" alt="S03d Color-blind mode" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8a4a24ee-0287-4305-adfa-6c44bf17d554" alt="S03e Text and control sizes" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/69bac194-4dbf-42a3-b8ed-0d99e45b729b" alt="S03e Text and control sizes" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open color-blind mode or text/control sizing, with the current settings summarized.</td>
@@ -199,7 +199,7 @@ Requirements: US 01.10.01, 01.11.01; WOW 5–6.
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/52a5fd1b-6933-4331-b883-b8de7ddc88aa" alt="S04 Policies menu" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/9bfd2d0d-8bd0-4013-80e4-77062fe067f7" alt="S04a Read policy" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/c41ea2db-2253-42fc-a2fa-7a14e12e7492" alt="S04a Read policy" width="200" /></td>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7d7b25a9-cf72-44ca-81d8-fd019e52e764" alt="S04a Refund policy" width="200" /></td>
 </tr>
 <tr>
