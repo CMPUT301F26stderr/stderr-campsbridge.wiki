@@ -20,7 +20,7 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 </tr>
 <tr>
 <td width="33%" valign="top">Choose among relevant lotteries using stay dates, deadlines, and entry status; selection opens the lottery overview.</td>
-<td width="33%" valign="top">Review the lottery deadline and included campsite context; Join waitlist updates this screen after success.</td>
+<td width="33%" valign="top">Review the lottery deadline and included campsite context; Join lottery updates this screen after success.</td>
 <td width="33%" valign="top">Read registration and booking windows, maximum winners, and any waitlist capacity.</td>
 </tr>
 </tbody>
