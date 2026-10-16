@@ -14,9 +14,9 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <th width="33%" align="left">A03 Image inspection</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/279efda6-006d-431c-adb8-99185d3d3009" alt="A01 Browse and moderate" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/9aa72c5b-848a-4944-a9b8-34eeffb41041" alt="A02 Profile inspection" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/c0fb4e92-678d-4681-872d-bc6e89f590d6" alt="A03 Image inspection" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/b6123322-3cf7-4059-b87d-65ac28e307ac" alt="A01 Browse and moderate" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ca96e274-ac6c-4bfb-9562-923321f2980e" alt="A02 Profile inspection" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3c04d8a9-1937-40d7-be8e-d8d42a06b7e0" alt="A03 Image inspection" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Browse campsites for moderation; selecting a listing opens its administrator overview.</td>
@@ -36,9 +36,9 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <th width="33%" align="left">A01 Image browsing</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/e80a1441-9119-44f0-83c4-47b435a7f6dc" alt="A04 Notification and message logs" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7d336857-ab3f-4d06-bb61-2369fdf8b60f" alt="A01 Profile browsing" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/4e722b66-b6d9-4584-9b6e-66715aaacf2d" alt="A01 Image browsing" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/64c6b1cf-f5da-42d1-9555-964276b9f21d" alt="A04 Notification and message logs" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/63bddbef-905c-4882-95ab-0236d3d25ecf" alt="A01 Profile browsing" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/289871c9-d59f-4410-9e4b-e14cc7c1e790" alt="A01 Image browsing" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Review notification logs and open event details or audience inspection.</td>
@@ -58,9 +58,9 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <th width="33%" align="left">A02a Remove account confirmation</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3d1d355c-2a60-439f-9c5d-563b70e8ff8d" alt="A04 Message logs" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7285f56c-e003-49a9-8e98-3abde87124a9" alt="A03a Remove image confirmation" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/063849d4-757d-41ff-8881-181c136da315" alt="A02a Remove account confirmation" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/309a8eb2-b591-44a1-a95e-4995925471bd" alt="A04 Message logs" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/bb609758-d343-4a60-b948-8f1538cf8c91" alt="A03a Remove image confirmation" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/21f08db5-1ca5-4c53-9a61-a8f9254ecd26" alt="A02a Remove account confirmation" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Find owner/entrant messages and open a read-only conversation log.</td>
@@ -80,7 +80,7 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f05d68d5-2531-4a07-9805-b3456d0cfdf7" alt="A02 Removed profile recovery" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8d18619d-1f5a-402b-a650-759d64ac70ed" alt="A02 Removed profile recovery" width="200" /></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
