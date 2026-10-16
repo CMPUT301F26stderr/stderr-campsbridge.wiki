@@ -14,9 +14,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05a Lottery schedule and details</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/01c97753-8330-417e-bf4e-9c9dcebc6b5b" alt="E02e Available lotteries" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8a8b7d44-9113-4122-90d4-47376c023c02" alt="E05 Lottery overview" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/82ac42b1-d14a-491c-bfeb-7e557ab3bba6" alt="E05a Lottery schedule and details" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a56b666f-96e3-41bd-8e0b-fe9535e60fd5" alt="E02e Available lotteries" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/0d0015a9-367a-469b-82e3-4ca7337ea2b6" alt="E05 Lottery overview" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a777500d-8ace-4864-a5f7-c3d9e1902aef" alt="E05a Lottery schedule and details" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Choose among relevant lotteries using stay dates, deadlines, and entry status; selection opens the lottery overview.</td>
@@ -37,8 +37,8 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/1133cf3f-e0d6-4e19-aae6-f2b221a06243" alt="E05b Included campsites" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3a42b01c-e05f-4672-a8dd-5db99232dbe3" alt="E06 My lotteries" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/233d0e81-b164-4b32-b56a-8beda9110ec7" alt="E05 Joined" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/c28fa6b0-8c24-43f5-a556-097ecf52d6af" alt="E06 My lotteries" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a2cee72d-afa4-475c-a3ec-cbaaa55bea5c" alt="E05 Joined" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Inspect the campsites and stay nights included in the lottery; joining enters the lottery as a whole.</td>
@@ -58,9 +58,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05 Upcoming registration</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/b80ec0ce-3cbe-4d43-93da-5f0b7a5fb961" alt="E05 Winning opportunity" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8926ed12-bccf-4d55-ac44-222326d8c94d" alt="E06 Lottery history" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/6ab543ca-875f-4266-a3e6-3b225710fe7a" alt="E05 Upcoming registration" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/fd8605ce-97b3-4995-86b3-35c016d9770f" alt="E05 Winning opportunity" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/72b7aa5d-5bd3-45b8-89c1-0de5d7935d4e" alt="E06 Lottery history" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f1fff617-6c7e-4a3d-9b51-846abf129419" alt="E05 Upcoming registration" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Choose dates when booking is open, or decline the unused opportunity.</td>
@@ -80,9 +80,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05 Full waitlist</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/fbf6108d-ce4b-4c19-be57-085b85ad380b" alt="E05 Not selected" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/28bf2bf3-154f-42ae-b1d5-b20b3d3f42bd" alt="E05 Drawing" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/48428d11-7e50-4f51-bcfb-898c3abcb2eb" alt="E05 Full waitlist" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/055c2c75-937a-4902-b56a-89a51b0131c9" alt="E05 Not selected" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8ba24adc-8fd3-45a3-b17d-8a765943f908" alt="E05 Drawing" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/85b99c5c-f19d-4e1e-8827-1dd4ec5d2131" alt="E05 Full waitlist" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Read the completed draw outcome without exposing winner-only booking actions.</td>
@@ -102,9 +102,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05 Declined opportunity</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/0ce6f367-781a-405f-bbae-44c1d71d6365" alt="E05 Selected before booking opens" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/153be478-d631-4ca5-a5d7-51bdb1c8567a" alt="E05 Expired opportunity" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ac61d758-6fba-4d5a-9740-5f793cf5d306" alt="E05 Declined opportunity" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a83c75b5-95f8-4db3-bfec-a948f3d8d95b" alt="E05 Selected before booking opens" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/d2c41d16-c561-4672-80fd-c434c9820469" alt="E05 Expired opportunity" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/c186518c-2a0e-4f29-90fe-c3d374274aae" alt="E05 Declined opportunity" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Show the winning outcome and booking-opening time before date selection is available.</td>
@@ -124,9 +124,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05 Registration closed during join</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/d95d80b2-c116-492a-a208-e295b6a5bfbf" alt="E05 Leave waitlist confirmation" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/55c77db6-7443-4cb8-a48e-f6e0917db83e" alt="E05c Decline opportunity confirmation" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/85a40041-0600-4bdb-9d3e-5b659eb2be5f" alt="E05 Registration closed during join" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/700cb31f-e6a9-470a-8a05-77da60ce3caa" alt="E05 Leave waitlist confirmation" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/26eb7929-03b3-444e-a7d8-0290418d2657" alt="E05c Decline opportunity confirmation" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/700a4236-efd4-4eb0-8b79-018be98a2c0e" alt="E05 Registration closed during join" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Confirm withdrawal or keep the existing membership; leaving does not silently rejoin.</td>
@@ -146,9 +146,9 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left">E05 Withdrawn during registration</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/74088091-9b6f-4702-bf5e-f05cfc76dbfd" alt="E05 Booked entry" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/11c9b7d7-c3ea-458e-b0b0-41d3d1c95bc4" alt="E05 Cancelled lottery" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/86c3c35a-4bec-4761-a5e5-38286bbf5cdc" alt="E05 Withdrawn during registration" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f346891d-e48b-4023-b3be-d0dc43cd6225" alt="E05 Booked entry" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/a888e150-3e14-4961-b58d-7c600d5372b2" alt="E05 Cancelled lottery" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7cc36ba2-6b66-439c-ad16-a180f12846bf" alt="E05 Withdrawn during registration" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Open the reservation created from this winning opportunity rather than making another booking.</td>
@@ -168,7 +168,7 @@ Requirements: US 01.01.06, 01.02.01–01.04.03; notification entry paths are sho
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8de5fed8-c398-4180-9ee0-c3ede56333b0" alt="E06 Action needed" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/7bcd1621-bef2-4ebd-a045-65a00d1338fa" alt="E06 Action needed" width="200" /></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -194,9 +194,9 @@ Requirements: US 01.04.01–01.05.02; US 02.11.01.
 <th width="33%" align="left">E07c Guests</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8069cd54-005f-4538-932e-7eab73a0818c" alt="E07a Choose campsite" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f6d11699-47aa-4764-ae31-61b96bcbcf6c" alt="E07b Choose dates" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/fff81503-7392-4760-8676-79395c7bcf13" alt="E07c Guests" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/bb6680a8-5bec-4ee7-9573-e86842202c0d" alt="E07a Choose campsite" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8c9fffc1-9cdb-4e01-94a0-71778e1ec772" alt="E07b Choose dates" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/bd38a992-69c9-457c-b6c5-d6534a616977" alt="E07c Guests" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Choose one campsite offered by the winning opportunity; selection opens date choice.</td>
@@ -216,9 +216,9 @@ Requirements: US 01.04.01–01.05.02; US 02.11.01.
 <th width="33%" align="left">E07b No suitable dates</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/90edbcc8-be5e-4d0e-bcd3-916dc454e2b0" alt="E08a Rules and agreement" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3f99c3cf-6199-4ca3-b30c-e476b30b7fcf" alt="E08a Rules and agreement" width="200" /></td>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/cc78f27d-f566-41f9-b638-a2c7e375d65d" alt="E08 Review and confirm" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/aacf30bb-69b0-4c36-a861-0e4aab6d8acd" alt="E07b No suitable dates" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f7725fb7-3f6e-44f4-9c85-35791de001e3" alt="E07b No suitable dates" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Read and explicitly accept the applicable campsite rules and refund policy before confirmation.</td>
@@ -238,9 +238,9 @@ Requirements: US 01.04.01–01.05.02; US 02.11.01.
 <th width="33%" align="left">E08 Dates taken</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/24418248-157f-4586-ab80-8c8c9c91e9d6" alt="E08 Changed quote" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/9bd59557-4342-400d-8854-7f53d3a963de" alt="E08 Changed quote" width="200" /></td>
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/10a69de4-e576-496e-84a5-657af50d23e5" alt="E08 Confirming" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/d5298679-de5a-4526-9f72-0c500cf57dd5" alt="E08 Dates taken" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/2ed2c18e-7ab6-40c3-b695-7e7bedb127f6" alt="E08 Dates taken" width="200" /></td>
 </tr>
 <tr>
 <td width="33%" valign="top">Preserve booking input and require explicit confirmation of the updated total.</td>
