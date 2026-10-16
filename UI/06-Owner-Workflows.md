@@ -273,7 +273,7 @@ Requirements: US 02.04.06, 02.05.01, 02.09.01–02.11.01.
 <td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/f8466074-9eec-42ae-9486-0a2a74ae66c3" alt="O07 Drawing in progress" width="200" /></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Confirm cancellation after reviewing the effect on entries and affected reservations/refunds.</td>
+<td width="33%" valign="top">Confirm closure of registration and unused booking opportunities; existing reservations remain.</td>
 <td width="33%" valign="top">Allow the owner to trigger an eligible draw when automatic processing needs a fallback.</td>
 <td width="33%" valign="top">Retain lottery management context and prevent another draw while processing continues.</td>
 </tr>
