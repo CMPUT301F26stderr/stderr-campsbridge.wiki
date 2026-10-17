@@ -4,24 +4,22 @@ These are static design references; calendar appearance, header separators, colo
 
 Browse campsites / profiles / images → item inspection → removal confirmation when needed; logs open event details or a read-only conversation.
 
-Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown on the account page.
-
 <table>
 <tbody>
 <tr>
-<th width="33%" align="left">A01 Browse and moderate</th>
-<th width="33%" align="left">A02 Profile inspection</th>
-<th width="33%" align="left">A03 Image inspection</th>
+<th width="33%" align="left"><a id="screen-14-01" name="screen-14-01"></a>14.01 · A01 Browse and moderate</th>
+<th width="33%" align="left"><a id="screen-14-02" name="screen-14-02"></a>14.02 · A02 Profile inspection</th>
+<th width="33%" align="left"><a id="screen-14-03" name="screen-14-03"></a>14.03 · A03 Image inspection</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/b6123322-3cf7-4059-b87d-65ac28e307ac" alt="A01 Browse and moderate" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/ca96e274-ac6c-4bfb-9562-923321f2980e" alt="A02 Profile inspection" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/3c04d8a9-1937-40d7-be8e-d8d42a06b7e0" alt="A03 Image inspection" width="200" /></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/91faa074-e2f6-492c-a32e-236debed1a26"><img src="https://github.com/user-attachments/assets/91faa074-e2f6-492c-a32e-236debed1a26" alt="14.01 A01 Browse and moderate with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/e2a23468-ffaf-4e6c-ac99-97f3d57bc173"><img src="https://github.com/user-attachments/assets/e2a23468-ffaf-4e6c-ac99-97f3d57bc173" alt="14.02 A02 Profile inspection with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/3071af48-7fe4-4409-9b7c-d7bbf6c5abb9"><img src="https://github.com/user-attachments/assets/3071af48-7fe4-4409-9b7c-d7bbf6c5abb9" alt="14.03 A03 Image inspection with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Browse campsites for moderation; selecting a listing opens its administrator overview.</td>
-<td width="33%" valign="top">Inspect profile details, roles, image, and owned campsites before choosing any removal action.</td>
-<td width="33%" valign="top">Inspect an uploaded image and its parent profile/campsite; removal requires confirmation.</td>
+<td width="33%" valign="top">Browse campsites for moderation; selecting a listing opens its administrator overview.<br /><br />US 03.04.01</td>
+<td width="33%" valign="top">Inspect profile details, roles, image, and owned campsites before choosing any removal action.<br /><br />US 03.02.01, US 03.05.01, US 03.07.01</td>
+<td width="33%" valign="top">Inspect an uploaded image and its parent profile/campsite; removal requires confirmation.<br /><br />US 03.03.01, US 03.06.01</td>
 </tr>
 </tbody>
 </table>
@@ -31,41 +29,19 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <table>
 <tbody>
 <tr>
-<th width="33%" align="left">A04 Notification and message logs</th>
-<th width="33%" align="left">A01 Profile browsing</th>
-<th width="33%" align="left">A01 Image browsing</th>
+<th width="33%" align="left"><a id="screen-14-04" name="screen-14-04"></a>14.04 · A04 Notification and message logs</th>
+<th width="33%" align="left"><a id="screen-14-05" name="screen-14-05"></a>14.05 · A01 Profile browsing</th>
+<th width="33%" align="left"><a id="screen-14-06" name="screen-14-06"></a>14.06 · A01 Image browsing</th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/64c6b1cf-f5da-42d1-9555-964276b9f21d" alt="A04 Notification and message logs" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/63bddbef-905c-4882-95ab-0236d3d25ecf" alt="A01 Profile browsing" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/289871c9-d59f-4410-9e4b-e14cc7c1e790" alt="A01 Image browsing" width="200" /></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/b540f2e6-b001-4eb0-aedb-349637604a2b"><img src="https://github.com/user-attachments/assets/b540f2e6-b001-4eb0-aedb-349637604a2b" alt="14.04 A04 Notification and message logs with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/37858a45-0ef9-4460-b7d4-7be2092ad915"><img src="https://github.com/user-attachments/assets/37858a45-0ef9-4460-b7d4-7be2092ad915" alt="14.05 A01 Profile browsing with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/4e3ae2b6-52f8-4fbf-b96e-21f63d1205da"><img src="https://github.com/user-attachments/assets/4e3ae2b6-52f8-4fbf-b96e-21f63d1205da" alt="14.06 A01 Image browsing with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Review notification logs and open event details or audience inspection.</td>
-<td width="33%" valign="top">Search profiles and filter by role before opening profile inspection.</td>
-<td width="33%" valign="top">Browse uploaded images and open one for inspection or removal.</td>
-</tr>
-</tbody>
-</table>
-
-<br />
-
-<table>
-<tbody>
-<tr>
-<th width="33%" align="left">A04 Message logs</th>
-<th width="33%" align="left">A03a Remove image confirmation</th>
-<th width="33%" align="left">A02a Remove account confirmation</th>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/309a8eb2-b591-44a1-a95e-4995925471bd" alt="A04 Message logs" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/bb609758-d343-4a60-b948-8f1538cf8c91" alt="A03a Remove image confirmation" width="200" /></td>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/21f08db5-1ca5-4c53-9a61-a8f9254ecd26" alt="A02a Remove account confirmation" width="200" /></td>
-</tr>
-<tr>
-<td width="33%" valign="top">Find owner/entrant messages and open a read-only conversation log.</td>
-<td width="33%" valign="top">Confirm image removal while retaining its parent profile or campsite.</td>
-<td width="33%" valign="top">Confirm account removal and the displayed consequences for owned listings and active activity.</td>
+<td width="33%" valign="top">Review notification logs and open event details or audience inspection.<br /><br />US 03.08.01</td>
+<td width="33%" valign="top">Search profiles and filter by role before opening profile inspection.<br /><br />US 03.05.01, US 03.07.01</td>
+<td width="33%" valign="top">Browse uploaded images and open one for inspection or removal.<br /><br />US 03.06.01</td>
 </tr>
 </tbody>
 </table>
@@ -75,17 +51,39 @@ Requirements: US 03.01.01–03.08.01, 03.12.01; granted-role switching is shown 
 <table>
 <tbody>
 <tr>
-<th width="33%" align="left">A02 Removed profile recovery</th>
+<th width="33%" align="left"><a id="screen-14-07" name="screen-14-07"></a>14.07 · A04 Message logs</th>
+<th width="33%" align="left"><a id="screen-14-08" name="screen-14-08"></a>14.08 · A03a Remove image confirmation</th>
+<th width="33%" align="left"><a id="screen-14-09" name="screen-14-09"></a>14.09 · A02a Remove account confirmation</th>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/c35232d0-e74c-4326-a0ed-061277cc28e7"><img src="https://github.com/user-attachments/assets/c35232d0-e74c-4326-a0ed-061277cc28e7" alt="14.07 A04 Message logs with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/66066233-1632-4848-94fd-4f73e78dd11d"><img src="https://github.com/user-attachments/assets/66066233-1632-4848-94fd-4f73e78dd11d" alt="14.08 A03a Remove image confirmation with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/ca18330e-2d1f-4ff2-8984-4e3fd61cebc5"><img src="https://github.com/user-attachments/assets/ca18330e-2d1f-4ff2-8984-4e3fd61cebc5" alt="14.09 A02a Remove account confirmation with screen transitions" width="240" /></a></td>
+</tr>
+<tr>
+<td width="33%" valign="top">Find owner/entrant messages and open a read-only conversation log.<br /><br />US 03.12.01</td>
+<td width="33%" valign="top">Confirm image removal while retaining its parent profile or campsite.<br /><br />US 03.03.01</td>
+<td width="33%" valign="top">Confirm account removal and the displayed consequences for owned listings and active activity.<br /><br />US 03.02.01, US 03.07.01</td>
+</tr>
+</tbody>
+</table>
+
+<br />
+
+<table>
+<tbody>
+<tr>
+<th width="33%" align="left"><a id="screen-14-10" name="screen-14-10"></a>14.10 · A02 Removed profile recovery</th>
 <th width="33%" align="left"></th>
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8d18619d-1f5a-402b-a650-759d64ac70ed" alt="A02 Removed profile recovery" width="200" /></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/e0118aa2-2d04-4f7e-a5bc-0c69c9511ca6"><img src="https://github.com/user-attachments/assets/e0118aa2-2d04-4f7e-a5bc-0c69c9511ca6" alt="14.10 A02 Removed profile recovery with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"></td>
+<td width="33%" valign="top" align="center"></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Explain that a profile no longer exists and return to moderation browsing.</td>
+<td width="33%" valign="top">Explain that a profile no longer exists and return to moderation browsing.<br /><br />US 03.02.01, US 03.05.01</td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

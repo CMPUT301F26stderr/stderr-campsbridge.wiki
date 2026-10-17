@@ -5,7 +5,7 @@
 | [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) | Track task ownership and progress. Move your issue between the current Todo, In Progress, and Done statuses. |
 | [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) | Read task scope and acceptance criteria; record progress, blockers, deliverable links, and review feedback. |
 | [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards) | Publish the class analysis. The session/platform cards provide a formatting example. |
-| [UI references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/00-Overview) | Consult the agreed screen illustrations and interaction descriptions. |
+| [UI references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) | Consult the agreed screen illustrations and interaction descriptions. |
 | [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/doc/00_requirements.md) | Check active user-story IDs, Q&A, and optional WOW features before designing a feature. |
 | [Part 2 deliverables](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/doc/01_prep.md) | Check the required backlog, UI/storyboard, CRC, and collaboration deliverables. |
 | [Application repository](https://github.com/CMPUT301F26stderr/stderr-campsbridge) | Read and change application code, tests, and executable configuration. |

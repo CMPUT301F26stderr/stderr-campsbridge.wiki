@@ -13,17 +13,17 @@ Use the shared component reference below together with Material 3 controls and o
 <table>
 <tbody>
 <tr>
-<th width="33%" align="left">Shared controls</th>
+<th width="33%" align="left"><a id="screen-15-01" name="screen-15-01"></a>15.01 · Shared controls</th>
 <th width="33%" align="left"></th>
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8276995b-623c-4432-b2a6-018593c170de" alt="Shared controls" width="200" /></td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/b63d41cd-c87f-4839-b8eb-52754efbab64"><img src="https://github.com/user-attachments/assets/b63d41cd-c87f-4839-b8eb-52754efbab64" alt="15.01 Shared controls with screen transitions" width="240" /></a></td>
+<td width="33%" valign="top" align="center"></td>
+<td width="33%" valign="top" align="center"></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Reference for themed actions, fields, tabs, rows, and non-color status indicators.</td>
+<td width="33%" valign="top">Reference for themed actions, fields, tabs, rows, and non-color status indicators.<br /><br />Shared component reference</td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
