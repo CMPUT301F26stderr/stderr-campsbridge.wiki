@@ -18,7 +18,7 @@ Use the shared component reference below together with Material 3 controls and o
 <th width="33%" align="left"></th>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/72b996e0-ea32-43d8-8e4b-0f88d268d2b3" alt="Shared controls" width="200" /></td>
+<td width="33%" valign="top" align="center"><img src="https://github.com/user-attachments/assets/8276995b-623c-4432-b2a6-018593c170de" alt="Shared controls" width="200" /></td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>

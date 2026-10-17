@@ -1,6 +1,4 @@
-# UI overview
-
-The selected Campsbridge prototype contains 73 base screens, 75 state/dialog/role references, and one shared-control reference, documented below as embedded screenshots with brief behavior and transition notes.
+The selected Campsbridge prototype contains **149 references: 73 base screens, 75 state/dialog/role references, and one shared-control reference**, documented below as embedded screenshots with brief behavior and transition notes.
 
 Setup enters the chosen entrant or owner experience; returning accounts enter an available workspace, and administrator access is granted separately.
 
