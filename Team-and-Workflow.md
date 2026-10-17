@@ -14,21 +14,6 @@
 | [Download latest APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) | Download the debug APK from the latest verified main build. The [rolling beta release](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/tag/beta) identifies its source commit and CI run. |
 | [CI runs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/workflows/ci.yml) | Inspect build/check results and download run-specific APKs or reports. Actions artifacts are retained for 14 days. |
 
-## Current tasks
-
-Current assignments cover CRC analysis and documentation. Detailed scope and acceptance criteria are in the issues; live progress is tracked in the Project.
-
-| Team member | CRC tasks |
-| --- | --- |
-| [Justin Zhang / by-justin](https://github.com/by-justin) | [#12 Session bootstrap, dependency wiring, and platform integrations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12)<br>[#13 Cross-feature review and requirement coverage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/13) |
-| [Yuduo Tian / BlerTNN](https://github.com/BlerTNN) | [#4 Lotteries, participation, and draws](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/4)<br>[#5 Reservations, simulated payments, and exports](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/5) |
-| [Aron Derksen / Guy1000](https://github.com/Guy1000) | [#10 Administrative browsing and removal](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/10)<br>[#11 Discovery, filtering, maps, and recommendations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11) |
-| [Yan Zhou / SheepishYan](https://github.com/SheepishYan) | [#3 Campsite listings, details, and availability](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/3)<br>[#6 Notifications, inbox, and announcements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/6) |
-| [Jingchao Yang / justinjyc1123](https://github.com/justinjyc1123) | [#2 Accounts, profiles, preferences, and settings](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2)<br>[#9 Image attachments and Storage operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/9) |
-| [Jixin Zhang / Jixin521](https://github.com/Jixin521) | [#7 Reservation messaging](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7)<br>[#8 Ratings, threaded reviews, and reactions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/8) |
-
-The cross-feature review in #13 follows the feature analyses and checks the completed set for coverage, consistent ownership, and compatible collaborators.
-
 ## CRC workflow
 
 1. Read your issue, its requirement references, and the related domain/data code. Move the task to In Progress when work begins.

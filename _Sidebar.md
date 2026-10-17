@@ -1,5 +1,5 @@
-[Home](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Home)
-
+**[Home](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Home)**
+ 
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
 - [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications)
