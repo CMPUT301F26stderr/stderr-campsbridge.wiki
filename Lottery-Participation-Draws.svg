@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1660" height="2070" viewBox="0 0 1660 2070">
-<rect width="100%" height="100%" fill="#f7f8fa"/>
-<style>text{font-family:Arial,sans-serif;fill:#17212b}.title{font-size:30px;font-weight:bold}.name{font-size:20px;font-weight:bold}.head{font-size:16px;font-weight:bold}.body{font-size:14px}.meta{font-size:12px}.tag{font-size:13px;font-weight:bold}</style>
+<rect width="100%" height="100%" fill="#0b0b0b"/>
+<style>text{font-family:Arial,sans-serif;fill:#f2f2f2}.title{font-size:30px;font-weight:bold}.name{font-size:20px;font-weight:bold}.head{font-size:16px;font-weight:bold}.body{font-size:14px}.meta{font-size:12px}.tag{font-size:13px;font-weight:bold}</style>
 <text x="50" y="62" class="title">CRC: Lottery participation, offers, and draws</text>
-<rect x="50" y="115" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="50" y="115" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="50" y="115" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="115" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="430.0" y="141" text-anchor="middle" class="name">LotteryConfiguration</text>
-<line x1="500" y1="153" x2="500" y2="469" stroke="#222"/>
-<rect x="50" y="153" width="450" height="31" fill="#f2f4f7"/><rect x="500" y="153" width="310" height="31" fill="#f2f4f7"/>
+<line x1="500" y1="153" x2="500" y2="469" stroke="#d0d0d0"/>
+<rect x="50" y="153" width="450" height="31" fill="#202020"/><rect x="500" y="153" width="310" height="31" fill="#202020"/>
 <text x="275" y="174" text-anchor="middle" class="head">Responsibilities</text><text x="655" y="174" text-anchor="middle" class="head">Collaborators</text>
 <text x="63" y="206" class="tag">Knows</text>
 <text x="63" y="225" class="body">• registration and booking windows</text>
@@ -15,15 +15,15 @@
 <text x="63" y="288" class="body">• validate window order and positive limits</text>
 <text x="514" y="206" class="body">• Lottery</text>
 <text x="514" y="225" class="body">• owner configuration UI</text>
-<line x1="50" y1="469" x2="810" y2="469" stroke="#222"/>
+<line x1="50" y1="469" x2="810" y2="469" stroke="#d0d0d0"/>
 <text x="61" y="490" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>
 <text x="61" y="510" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 02.04.03–05, 02.04.07</text>
 <text x="61" y="529" class="meta">Boundary: Pure configuration validation; repository checks owner permissions and current time.</text>
-<rect x="850" y="115" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="850" y="115" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="850" y="115" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="115" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="1230.0" y="141" text-anchor="middle" class="name">Lottery</text>
-<line x1="1300" y1="153" x2="1300" y2="469" stroke="#222"/>
-<rect x="850" y="153" width="450" height="31" fill="#f2f4f7"/><rect x="1300" y="153" width="310" height="31" fill="#f2f4f7"/>
+<line x1="1300" y1="153" x2="1300" y2="469" stroke="#d0d0d0"/>
+<rect x="850" y="153" width="450" height="31" fill="#202020"/><rect x="1300" y="153" width="310" height="31" fill="#202020"/>
 <text x="1075" y="174" text-anchor="middle" class="head">Responsibilities</text><text x="1455" y="174" text-anchor="middle" class="head">Collaborators</text>
 <text x="863" y="206" class="tag">Knows</text>
 <text x="863" y="225" class="body">• owner, title, description, configuration</text>
@@ -35,15 +35,15 @@
 <text x="1314" y="225" class="body">• LotteryOffer</text>
 <text x="1314" y="244" class="body">• LotteryEntry</text>
 <text x="1314" y="263" class="body">• LotteryRepository</text>
-<line x1="850" y1="469" x2="1610" y2="469" stroke="#222"/>
+<line x1="850" y1="469" x2="1610" y2="469" stroke="#d0d0d0"/>
 <text x="861" y="490" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>
 <text x="861" y="510" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 02.04.01–07, 02.05.01, 02.09.01</text>
 <text x="861" y="529" class="meta">Boundary: Owns lottery state; offers and entries remain separate records.</text>
-<rect x="50" y="590" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="50" y="590" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="50" y="590" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="590" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="430.0" y="616" text-anchor="middle" class="name">LotteryOffer</text>
-<line x1="500" y1="628" x2="500" y2="944" stroke="#222"/>
-<rect x="50" y="628" width="450" height="31" fill="#f2f4f7"/><rect x="500" y="628" width="310" height="31" fill="#f2f4f7"/>
+<line x1="500" y1="628" x2="500" y2="944" stroke="#d0d0d0"/>
+<rect x="50" y="628" width="450" height="31" fill="#202020"/><rect x="500" y="628" width="310" height="31" fill="#202020"/>
 <text x="275" y="649" text-anchor="middle" class="head">Responsibilities</text><text x="655" y="649" text-anchor="middle" class="head">Collaborators</text>
 <text x="63" y="681" class="tag">Knows</text>
 <text x="63" y="700" class="body">• one campsite ID and its unique, sorted offered</text>
@@ -53,15 +53,15 @@
 <text x="514" y="681" class="body">• Lottery</text>
 <text x="514" y="700" class="body">• CampsiteRepository (#3)</text>
 <text x="514" y="719" class="body">• BookingRepository (#5)</text>
-<line x1="50" y1="944" x2="810" y2="944" stroke="#222"/>
+<line x1="50" y1="944" x2="810" y2="944" stroke="#d0d0d0"/>
 <text x="61" y="965" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>
 <text x="61" y="985" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 02.04.01–02, 01.04.01–02</text>
 <text x="61" y="1004" class="meta">Boundary: Links offered nights to a lottery; does not reserve dates or change the campsite calendar.</text>
-<rect x="850" y="590" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="850" y="590" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="850" y="590" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="590" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="1230.0" y="616" text-anchor="middle" class="name">LotteryEntry</text>
-<line x1="1300" y1="628" x2="1300" y2="944" stroke="#222"/>
-<rect x="850" y="628" width="450" height="31" fill="#f2f4f7"/><rect x="1300" y="628" width="310" height="31" fill="#f2f4f7"/>
+<line x1="1300" y1="628" x2="1300" y2="944" stroke="#d0d0d0"/>
+<rect x="850" y="628" width="450" height="31" fill="#202020"/><rect x="1300" y="628" width="310" height="31" fill="#202020"/>
 <text x="1075" y="649" text-anchor="middle" class="head">Responsibilities</text><text x="1455" y="649" text-anchor="middle" class="head">Collaborators</text>
 <text x="863" y="681" class="tag">Knows</text>
 <text x="863" y="700" class="body">• lottery and account IDs, state, joined/changed</text>
@@ -74,15 +74,15 @@
 <text x="1314" y="700" class="body">• LotteryRepository</text>
 <text x="1314" y="719" class="body">• ReservationRepository (#5)</text>
 <text x="1314" y="738" class="body">• Notifications (#6)</text>
-<line x1="850" y1="944" x2="1610" y2="944" stroke="#222"/>
+<line x1="850" y1="944" x2="1610" y2="944" stroke="#d0d0d0"/>
 <text x="861" y="965" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>
 <text x="861" y="985" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 01.02.01–02, 01.03.01–02, 01.04.03</text>
 <text x="861" y="1004" class="meta">Boundary: Booked and expired are derived from reservation/time. Declined or expired wins are not replaced.</text>
-<rect x="50" y="1065" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="50" y="1065" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="50" y="1065" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="1065" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="430.0" y="1091" text-anchor="middle" class="name">LotteryRepository</text>
-<line x1="500" y1="1103" x2="500" y2="1419" stroke="#222"/>
-<rect x="50" y="1103" width="450" height="31" fill="#f2f4f7"/><rect x="500" y="1103" width="310" height="31" fill="#f2f4f7"/>
+<line x1="500" y1="1103" x2="500" y2="1419" stroke="#d0d0d0"/>
+<rect x="50" y="1103" width="450" height="31" fill="#202020"/><rect x="500" y="1103" width="310" height="31" fill="#202020"/>
 <text x="275" y="1124" text-anchor="middle" class="head">Responsibilities</text><text x="655" y="1124" text-anchor="middle" class="head">Collaborators</text>
 <text x="63" y="1156" class="tag">Knows</text>
 <text x="63" y="1175" class="body">• domain operations and observable lottery, offer,</text>
@@ -93,15 +93,15 @@
 <text x="514" y="1156" class="body">• Lottery models</text>
 <text x="514" y="1175" class="body">• FirestoreLotteryRepository</text>
 <text x="514" y="1194" class="body">• planned lottery controllers</text>
-<line x1="50" y1="1419" x2="810" y2="1419" stroke="#222"/>
+<line x1="50" y1="1419" x2="810" y2="1419" stroke="#d0d0d0"/>
 <text x="61" y="1440" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>
 <text x="61" y="1460" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 01.02.01–02, 01.04.03, 02.04.01–07, 02.05.01, 02.09.01</text>
 <text x="61" y="1479" class="meta">Boundary: Domain contract only; persistence implementation enforces shared-state rules and transactions.</text>
-<rect x="850" y="1065" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="850" y="1065" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="850" y="1065" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="1065" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="1230.0" y="1091" text-anchor="middle" class="name">FirestoreLotteryRepository</text>
-<line x1="1300" y1="1103" x2="1300" y2="1419" stroke="#222"/>
-<rect x="850" y="1103" width="450" height="31" fill="#f2f4f7"/><rect x="1300" y="1103" width="310" height="31" fill="#f2f4f7"/>
+<line x1="1300" y1="1103" x2="1300" y2="1419" stroke="#d0d0d0"/>
+<rect x="850" y="1103" width="450" height="31" fill="#202020"/><rect x="1300" y="1103" width="310" height="31" fill="#202020"/>
 <text x="1075" y="1124" text-anchor="middle" class="head">Responsibilities</text><text x="1455" y="1124" text-anchor="middle" class="head">Collaborators</text>
 <text x="863" y="1156" class="tag">Knows</text>
 <text x="863" y="1175" class="body">• Firestore documents, clock/random source, campsite</text>
@@ -119,16 +119,16 @@
 <text x="1314" y="1213" class="body">• ReservationDocument (#5)</text>
 <text x="1314" y="1232" class="body">• NotificationWrites (#6)</text>
 <text x="1314" y="1251" class="body">• AppContainer (#12)</text>
-<line x1="850" y1="1419" x2="1610" y2="1419" stroke="#222"/>
+<line x1="850" y1="1419" x2="1610" y2="1419" stroke="#d0d0d0"/>
 <text x="861" y="1440" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> data/lottery</text>
 <text x="861" y="1460" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 01.02.01–02, 01.03.01–02, 01.04.03, 02.04.01–07, 02.05.01, 02.09.01</text>
 <text x="861" y="1479" class="meta">Boundary: Lottery owns membership and draw outcome; Booking owns reservation/calendar writes; Notifications</text>
 <text x="861" y="1494" class="meta">owns delivery; #12 owns lifecycle scheduling.</text>
-<rect x="50" y="1540" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="50" y="1540" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="50" y="1540" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="1540" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="430.0" y="1566" text-anchor="middle" class="name">LotteryManagementController</text>
-<line x1="500" y1="1578" x2="500" y2="1894" stroke="#222"/>
-<rect x="50" y="1578" width="450" height="31" fill="#f2f4f7"/><rect x="500" y="1578" width="310" height="31" fill="#f2f4f7"/>
+<line x1="500" y1="1578" x2="500" y2="1894" stroke="#d0d0d0"/>
+<rect x="50" y="1578" width="450" height="31" fill="#202020"/><rect x="500" y="1578" width="310" height="31" fill="#202020"/>
 <text x="275" y="1599" text-anchor="middle" class="head">Responsibilities</text><text x="655" y="1599" text-anchor="middle" class="head">Collaborators</text>
 <text x="63" y="1631" class="tag">Knows</text>
 <text x="63" y="1650" class="body">• owner draft and management screen state</text>
@@ -140,16 +140,16 @@
 <text x="514" y="1650" class="body">• CampsiteRepository (#3)</text>
 <text x="514" y="1669" class="body">• owner screens</text>
 <text x="514" y="1688" class="body">• SessionController (#12)</text>
-<line x1="50" y1="1894" x2="810" y2="1894" stroke="#222"/>
+<line x1="50" y1="1894" x2="810" y2="1894" stroke="#d0d0d0"/>
 <text x="61" y="1915" class="meta"><tspan font-weight="bold">Status:</tspan> Planned   <tspan font-weight="bold">Ownership:</tspan> ui/controller + navigation</text>
 <text x="61" y="1935" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 02.04.01–07, 02.05.01, 02.09.01</text>
 <text x="61" y="1954" class="meta">Boundary: Consumes domain repositories; no direct Firebase access. Automatic resume scheduling belongs to</text>
 <text x="61" y="1969" class="meta">#12.</text>
-<rect x="850" y="1540" width="760" height="445" rx="4" fill="white" stroke="#222" stroke-width="1.5"/>
-<rect x="850" y="1540" width="760" height="38" fill="#e8eef5" stroke="#222"/>
+<rect x="850" y="1540" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="1540" width="760" height="38" fill="#1d1d1d" stroke="#d0d0d0"/>
 <text x="1230.0" y="1566" text-anchor="middle" class="name">LotteryParticipationController</text>
-<line x1="1300" y1="1578" x2="1300" y2="1894" stroke="#222"/>
-<rect x="850" y="1578" width="450" height="31" fill="#f2f4f7"/><rect x="1300" y="1578" width="310" height="31" fill="#f2f4f7"/>
+<line x1="1300" y1="1578" x2="1300" y2="1894" stroke="#d0d0d0"/>
+<rect x="850" y="1578" width="450" height="31" fill="#202020"/><rect x="1300" y="1578" width="310" height="31" fill="#202020"/>
 <text x="1075" y="1599" text-anchor="middle" class="head">Responsibilities</text><text x="1455" y="1599" text-anchor="middle" class="head">Collaborators</text>
 <text x="863" y="1631" class="tag">Knows</text>
 <text x="863" y="1650" class="body">• entrant lottery, waitlist, result, and</text>
@@ -162,7 +162,7 @@
 <text x="1314" y="1650" class="body">• BookingRepository (#5)</text>
 <text x="1314" y="1669" class="body">• NotificationRepository (#6)</text>
 <text x="1314" y="1688" class="body">• campsite detail/results screens</text>
-<line x1="850" y1="1894" x2="1610" y2="1894" stroke="#222"/>
+<line x1="850" y1="1894" x2="1610" y2="1894" stroke="#d0d0d0"/>
 <text x="861" y="1915" class="meta"><tspan font-weight="bold">Status:</tspan> Planned   <tspan font-weight="bold">Ownership:</tspan> ui/controller + navigation</text>
 <text x="861" y="1935" class="meta"><tspan font-weight="bold">Requirements:</tspan> US 01.01.06, 01.02.01–02, 01.03.01–02, 01.04.01–03</text>
 <text x="861" y="1954" class="meta">Boundary: Only show final outcomes after drawnAt. Lottery owns eligibility/outcomes; Booking owns</text>

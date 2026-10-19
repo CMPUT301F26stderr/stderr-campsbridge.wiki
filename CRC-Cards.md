@@ -23,4 +23,4 @@ Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #4](https://github.
 
 ![CRC cards for lottery configuration, offers, entries, repositories, and planned controllers](Lottery-Participation-Draws.svg)
 
-[Open the full-size SVG](Lottery-Participation-Draws.svg). The editable BlerTNN page is included in the shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link).
+[Open the full-size SVG](Lottery-Participation-Draws.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) is still awaiting the editable BlerTNN page; its editor currently reports a disconnected session.
