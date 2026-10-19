@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="2515" viewBox="0 0 1660 2515">
+<rect width="100%" height="100%" fill="#0b0b0b"/>
+<style>text{font-family:Arial,sans-serif;fill:#f2f2f2}.title{font-size:30px;font-weight:bold}.name{font-size:20px;font-weight:bold}.head{font-size:16px;font-weight:bold}.body{font-size:14px}.meta{font-size:12px}</style>
+<text x="50" y="62" class="title">CRC: Reservations, simulated payments, and exports</text>
+<rect x="50" y="105" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="105" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="430.0" y="129" text-anchor="middle" class="name">Reservation</text>
+<line x1="500" y1="139" x2="500" y2="463" stroke="#d0d0d0"/>
+<rect x="50" y="139" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="500" y="139" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="275.0" y="160" text-anchor="middle" class="head">Responsibilities</text>
+<text x="655.0" y="160" text-anchor="middle" class="head">Collaborators</text>
+<line x1="50" y1="463" x2="810" y2="463" stroke="#d0d0d0"/>
+<text x="62" y="187" class="body"><tspan x="62" dy="0">Knows</tspan></text>
+<text x="64" y="207" class="body"><tspan x="64" dy="0">• lottery, entrant, and campsite IDs</tspan></text>
+<text x="64" y="225" class="body"><tspan x="64" dy="0">• stay dates and guest count</tspan></text>
+<text x="64" y="243" class="body"><tspan x="64" dy="0">• booked campsite name, location, and timezone</tspan></text>
+<text x="72" y="261" class="body"><tspan x="72" dy="0">snapshot</tspan></text>
+<text x="64" y="279" class="body"><tspan x="64" dy="0">• accepted rules and policy version/time</tspan></text>
+<text x="64" y="297" class="body"><tspan x="64" dy="0">• creation and cancellation audit data</tspan></text>
+<text x="62" y="322" class="body"><tspan x="62" dy="0">Does</tspan></text>
+<text x="64" y="342" class="body"><tspan x="64" dy="0">• represent one win used for one consecutive stay</tspan></text>
+<text x="64" y="360" class="body"><tspan x="64" dy="0">• derive occupied nights; checkout is excluded</tspan></text>
+<text x="64" y="378" class="body"><tspan x="64" dy="0">• preserve historical terms and cancellation</tspan></text>
+<text x="72" y="396" class="body"><tspan x="72" dy="0">actor/reason</tspan></text>
+<text x="512" y="187" class="body"><tspan x="512" dy="0">• Payment</tspan></text>
+<text x="512" y="205" class="body"><tspan x="512" dy="0">• BookingRequest /</tspan></text>
+<text x="520" y="223" class="body"><tspan x="520" dy="0">CancellationRequest</tspan></text>
+<text x="512" y="241" class="body"><tspan x="512" dy="0">• Account Role</tspan></text>
+<text x="512" y="259" class="body"><tspan x="512" dy="0">• CalendarNight reservation link</tspan></text>
+<text x="60" y="481" class="meta"><tspan x="60" dy="0">Status: Existing</tspan></text>
+<text x="60" y="496" class="meta"><tspan x="60" dy="0">Ownership: domain/booking</tspan></text>
+<text x="60" y="511" class="meta"><tspan x="60" dy="0">Requirements: US 01.04.01–02, 01.05.01, 01.06.01–02, 01.07.01–02, 02.07.01–03, 02.08.01, 02.11.01</tspan></text>
+<text x="60" y="526" class="meta"><tspan x="60" dy="0">Boundary: Domain record only. It does not decide current availability or own lottery eligibility;</tspan></text>
+<text x="60" y="541" class="meta"><tspan x="60" dy="0">calendar occupancy and booking writes are coordinated by FirestoreBookingRepository.</tspan></text>
+<rect x="850" y="105" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="105" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="1230.0" y="129" text-anchor="middle" class="name">Payment / BookingPolicy</text>
+<line x1="1300" y1="139" x2="1300" y2="463" stroke="#d0d0d0"/>
+<rect x="850" y="139" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="1300" y="139" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="1075.0" y="160" text-anchor="middle" class="head">Responsibilities</text>
+<text x="1455.0" y="160" text-anchor="middle" class="head">Collaborators</text>
+<line x1="850" y1="463" x2="1610" y2="463" stroke="#d0d0d0"/>
+<text x="862" y="187" class="body"><tspan x="862" dy="0">Knows</tspan></text>
+<text x="864" y="207" class="body"><tspan x="864" dy="0">• Payment: reservation ID, integer CAD cents, paidAt,</tspan></text>
+<text x="872" y="225" class="body"><tspan x="872" dy="0">optional refundedAt</tspan></text>
+<text x="864" y="243" class="body"><tspan x="864" dy="0">• BookingPolicy: versioned full-refund policy text</tspan></text>
+<text x="862" y="268" class="body"><tspan x="862" dy="0">Does</tspan></text>
+<text x="864" y="288" class="body"><tspan x="864" dy="0">• record a simulated charge with a reservation</tspan></text>
+<text x="864" y="306" class="body"><tspan x="864" dy="0">• represent the full refund on cancellation or</tspan></text>
+<text x="872" y="324" class="body"><tspan x="872" dy="0">rejection</tspan></text>
+<text x="864" y="342" class="body"><tspan x="864" dy="0">• retain payment history after cancellation</tspan></text>
+<text x="1312" y="187" class="body"><tspan x="1312" dy="0">• Reservation</tspan></text>
+<text x="1312" y="205" class="body"><tspan x="1312" dy="0">• BookingRepository</tspan></text>
+<text x="1312" y="223" class="body"><tspan x="1312" dy="0">• AcceptedTerms policy version</tspan></text>
+<text x="860" y="481" class="meta"><tspan x="860" dy="0">Status: Existing</tspan></text>
+<text x="860" y="496" class="meta"><tspan x="860" dy="0">Ownership: domain/booking</tspan></text>
+<text x="860" y="511" class="meta"><tspan x="860" dy="0">Requirements: US 02.08.01; requirements Q&amp;A 11 (simulated full refunds on rejection/removal)</tspan></text>
+<text x="860" y="526" class="meta"><tspan x="860" dy="0">Boundary: No payment gateway or real money movement. Cancellation and owner rejection follow the recorded</tspan></text>
+<text x="860" y="541" class="meta"><tspan x="860" dy="0">full-refund policy; one payment belongs to one reservation.</tspan></text>
+<rect x="50" y="580" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="580" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="430.0" y="604" text-anchor="middle" class="name">BookingRepository</text>
+<line x1="500" y1="614" x2="500" y2="938" stroke="#d0d0d0"/>
+<rect x="50" y="614" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="500" y="614" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="275.0" y="635" text-anchor="middle" class="head">Responsibilities</text>
+<text x="655.0" y="635" text-anchor="middle" class="head">Collaborators</text>
+<line x1="50" y1="938" x2="810" y2="938" stroke="#d0d0d0"/>
+<text x="62" y="662" class="body"><tspan x="62" dy="0">Knows</tspan></text>
+<text x="64" y="682" class="body"><tspan x="64" dy="0">• reservation and payment operations exposed to the</tspan></text>
+<text x="72" y="700" class="body"><tspan x="72" dy="0">app</tspan></text>
+<text x="64" y="718" class="body"><tspan x="64" dy="0">• entrant and campsite reservation queries</tspan></text>
+<text x="62" y="743" class="body"><tspan x="62" dy="0">Does</tspan></text>
+<text x="64" y="763" class="body"><tspan x="64" dy="0">• get a reservation/payment; observe entrant or</tspan></text>
+<text x="72" y="781" class="body"><tspan x="72" dy="0">campsite history</tspan></text>
+<text x="64" y="799" class="body"><tspan x="64" dy="0">• reserve from a winning opportunity</tspan></text>
+<text x="64" y="817" class="body"><tspan x="64" dy="0">• cancel as entrant, owner, or administrator</tspan></text>
+<text x="512" y="662" class="body"><tspan x="512" dy="0">• Reservation / Payment</tspan></text>
+<text x="512" y="680" class="body"><tspan x="512" dy="0">• BookingRequest /</tspan></text>
+<text x="520" y="698" class="body"><tspan x="520" dy="0">CancellationRequest</tspan></text>
+<text x="512" y="716" class="body"><tspan x="512" dy="0">• FirestoreBookingRepository</tspan></text>
+<text x="512" y="734" class="body"><tspan x="512" dy="0">• ReservationController /</tspan></text>
+<text x="520" y="752" class="body"><tspan x="520" dy="0">OwnerReservationController</tspan></text>
+<text x="60" y="956" class="meta"><tspan x="60" dy="0">Status: Existing</tspan></text>
+<text x="60" y="971" class="meta"><tspan x="60" dy="0">Ownership: domain/booking</tspan></text>
+<text x="60" y="986" class="meta"><tspan x="60" dy="0">Requirements: US 01.04.01–02, 01.05.01–02, 01.06.01–02, 01.07.01–02, 02.07.01–03, 02.08.01, 02.11.01</tspan></text>
+<text x="60" y="1001" class="meta"><tspan x="60" dy="0">Boundary: Domain contract. Callers request one reserve/cancel operation; they do not separately charge,</tspan></text>
+<text x="60" y="1016" class="meta"><tspan x="60" dy="0">edit calendar nights, or queue notifications.</tspan></text>
+<rect x="850" y="580" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="580" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="1230.0" y="604" text-anchor="middle" class="name">FirestoreBookingRepository</text>
+<line x1="1300" y1="614" x2="1300" y2="938" stroke="#d0d0d0"/>
+<rect x="850" y="614" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="1300" y="614" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="1075.0" y="635" text-anchor="middle" class="head">Responsibilities</text>
+<text x="1455.0" y="635" text-anchor="middle" class="head">Collaborators</text>
+<line x1="850" y1="938" x2="1610" y2="938" stroke="#d0d0d0"/>
+<text x="862" y="662" class="body"><tspan x="862" dy="0">Knows</tspan></text>
+<text x="864" y="682" class="body"><tspan x="864" dy="0">• Firestore records, injected clock, winning entry and</tspan></text>
+<text x="872" y="700" class="body"><tspan x="872" dy="0">offered nights</tspan></text>
+<text x="864" y="718" class="body"><tspan x="864" dy="0">• campsite rules, price, capacity, timezone, and</tspan></text>
+<text x="872" y="736" class="body"><tspan x="872" dy="0">calendar links</tspan></text>
+<text x="862" y="761" class="body"><tspan x="862" dy="0">Does</tspan></text>
+<text x="864" y="781" class="body"><tspan x="864" dy="0">• validate actor, win, booking window, offer, quote,</tspan></text>
+<text x="872" y="799" class="body"><tspan x="872" dy="0">rules, guests, and every night</tspan></text>
+<text x="864" y="817" class="body"><tspan x="864" dy="0">• atomically create reservation/payment, claim nights,</tspan></text>
+<text x="872" y="835" class="body"><tspan x="872" dy="0">and queue confirmation</tspan></text>
+<text x="864" y="853" class="body"><tspan x="864" dy="0">• authorize cancellation/rejection, refund, release</tspan></text>
+<text x="872" y="871" class="body"><tspan x="872" dy="0">nights, and queue notice</tspan></text>
+<text x="864" y="889" class="body"><tspan x="864" dy="0">• make repeated cancellation harmless; keep the win</tspan></text>
+<text x="872" y="907" class="body"><tspan x="872" dy="0">consumed</tspan></text>
+<text x="1312" y="662" class="body"><tspan x="1312" dy="0">• LotteryDocument / Entry / Offer</tspan></text>
+<text x="1320" y="680" class="body"><tspan x="1320" dy="0">(#4)</tspan></text>
+<text x="1312" y="698" class="body"><tspan x="1312" dy="0">• CampsiteDocument /</tspan></text>
+<text x="1320" y="716" class="body"><tspan x="1320" dy="0">CalendarNightDocument (#3)</tspan></text>
+<text x="1312" y="734" class="body"><tspan x="1312" dy="0">• ReservationDocument /</tspan></text>
+<text x="1320" y="752" class="body"><tspan x="1320" dy="0">PaymentDocument</tspan></text>
+<text x="1312" y="770" class="body"><tspan x="1312" dy="0">• NotificationWrites (#6);</tspan></text>
+<text x="1320" y="788" class="body"><tspan x="1320" dy="0">FirestoreModerationRepository</tspan></text>
+<text x="860" y="956" class="meta"><tspan x="860" dy="0">Status: Existing</tspan></text>
+<text x="860" y="971" class="meta"><tspan x="860" dy="0">Ownership: data/booking</tspan></text>
+<text x="860" y="986" class="meta"><tspan x="860" dy="0">Requirements: US 01.04.01–02, 01.05.01–02, 01.06.01–02, 01.07.01–02, 02.07.01–03, 02.08.01, 02.11.01</tspan></text>
+<text x="860" y="1001" class="meta"><tspan x="860" dy="0">Boundary: Booking owns coordinated reservation, simulated payment/refund, and inventory writes. It</tspan></text>
+<text x="860" y="1016" class="meta"><tspan x="860" dy="0">consumes lottery outcomes, does not draw winners, and delegates inbox delivery to #6.</tspan></text>
+<rect x="50" y="1055" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="1055" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="430.0" y="1079" text-anchor="middle" class="name">ReservationDocument</text>
+<line x1="500" y1="1089" x2="500" y2="1413" stroke="#d0d0d0"/>
+<rect x="50" y="1089" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="500" y="1089" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="275.0" y="1110" text-anchor="middle" class="head">Responsibilities</text>
+<text x="655.0" y="1110" text-anchor="middle" class="head">Collaborators</text>
+<line x1="50" y1="1413" x2="810" y2="1413" stroke="#d0d0d0"/>
+<text x="62" y="1137" class="body"><tspan x="62" dy="0">Knows</tspan></text>
+<text x="64" y="1157" class="body"><tspan x="64" dy="0">• reservation field names and Firestore value</tspan></text>
+<text x="72" y="1175" class="body"><tspan x="72" dy="0">encodings</tspan></text>
+<text x="64" y="1193" class="body"><tspan x="64" dy="0">• path-derived reservation identity and nested</tspan></text>
+<text x="72" y="1211" class="body"><tspan x="72" dy="0">snapshots</tspan></text>
+<text x="62" y="1236" class="body"><tspan x="62" dy="0">Does</tspan></text>
+<text x="64" y="1256" class="body"><tspan x="64" dy="0">• encode/decode Reservation, booked campsite, accepted</tspan></text>
+<text x="72" y="1274" class="body"><tspan x="72" dy="0">terms, cancellation</tspan></text>
+<text x="64" y="1292" class="body"><tspan x="64" dy="0">• validate the document ID matches lottery and entrant</tspan></text>
+<text x="72" y="1310" class="body"><tspan x="72" dy="0">IDs</tspan></text>
+<text x="512" y="1137" class="body"><tspan x="512" dy="0">• Reservation / BookedCampsite /</tspan></text>
+<text x="520" y="1155" class="body"><tspan x="520" dy="0">AcceptedTerms</tspan></text>
+<text x="512" y="1173" class="body"><tspan x="512" dy="0">• ReservationCancellation</tspan></text>
+<text x="512" y="1191" class="body"><tspan x="512" dy="0">• FirestoreBookingRepository</tspan></text>
+<text x="60" y="1431" class="meta"><tspan x="60" dy="0">Status: Existing</tspan></text>
+<text x="60" y="1446" class="meta"><tspan x="60" dy="0">Ownership: data/booking</tspan></text>
+<text x="60" y="1461" class="meta"><tspan x="60" dy="0">Requirements: US 01.05.01, 01.06.01–02, 01.07.01–02, 02.07.01–03, 02.08.01, 02.11.01</tspan></text>
+<text x="60" y="1476" class="meta"><tspan x="60" dy="0">Boundary: Persistence codec only. Keep Firebase field and timestamp details out of domain/UI; snapshots</tspan></text>
+<text x="60" y="1491" class="meta"><tspan x="60" dy="0">preserve history when campsite rules or listing details change.</tspan></text>
+<rect x="850" y="1055" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="1055" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="1230.0" y="1079" text-anchor="middle" class="name">PaymentDocument</text>
+<line x1="1300" y1="1089" x2="1300" y2="1413" stroke="#d0d0d0"/>
+<rect x="850" y="1089" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="1300" y="1089" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="1075.0" y="1110" text-anchor="middle" class="head">Responsibilities</text>
+<text x="1455.0" y="1110" text-anchor="middle" class="head">Collaborators</text>
+<line x1="850" y1="1413" x2="1610" y2="1413" stroke="#d0d0d0"/>
+<text x="862" y="1137" class="body"><tspan x="862" dy="0">Knows</tspan></text>
+<text x="864" y="1157" class="body"><tspan x="864" dy="0">• payment fields: amountCents, paidAt, refundedAt</tspan></text>
+<text x="864" y="1175" class="body"><tspan x="864" dy="0">• payment document path keyed by reservation ID</tspan></text>
+<text x="862" y="1200" class="body"><tspan x="862" dy="0">Does</tspan></text>
+<text x="864" y="1220" class="body"><tspan x="864" dy="0">• encode/decode the simulated Payment record</tspan></text>
+<text x="864" y="1238" class="body"><tspan x="864" dy="0">• derive identity from the Firestore document path</tspan></text>
+<text x="1312" y="1137" class="body"><tspan x="1312" dy="0">• Payment</tspan></text>
+<text x="1312" y="1155" class="body"><tspan x="1312" dy="0">• FirestoreBookingRepository</tspan></text>
+<text x="1312" y="1173" class="body"><tspan x="1312" dy="0">• FirestorePaths.payment</tspan></text>
+<text x="860" y="1431" class="meta"><tspan x="860" dy="0">Status: Existing</tspan></text>
+<text x="860" y="1446" class="meta"><tspan x="860" dy="0">Ownership: data/booking</tspan></text>
+<text x="860" y="1461" class="meta"><tspan x="860" dy="0">Requirements: US 02.08.01; requirements Q&amp;A 11</tspan></text>
+<text x="860" y="1476" class="meta"><tspan x="860" dy="0">Boundary: Codec only. A missing refund timestamp means not refunded; it does not perform a charge or</tspan></text>
+<text x="860" y="1491" class="meta"><tspan x="860" dy="0">refund.</tspan></text>
+<rect x="50" y="1530" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="1530" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="430.0" y="1554" text-anchor="middle" class="name">ReservationController</text>
+<line x1="500" y1="1564" x2="500" y2="1888" stroke="#d0d0d0"/>
+<rect x="50" y="1564" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="500" y="1564" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="275.0" y="1585" text-anchor="middle" class="head">Responsibilities</text>
+<text x="655.0" y="1585" text-anchor="middle" class="head">Collaborators</text>
+<line x1="50" y1="1888" x2="810" y2="1888" stroke="#d0d0d0"/>
+<text x="62" y="1612" class="body"><tspan x="62" dy="0">Knows</tspan></text>
+<text x="64" y="1632" class="body"><tspan x="64" dy="0">• selected campsite, offered dates, guest count,</tspan></text>
+<text x="72" y="1650" class="body"><tspan x="72" dy="0">quote, and accepted terms</tspan></text>
+<text x="64" y="1668" class="body"><tspan x="64" dy="0">• entrant reservation loading/action state</tspan></text>
+<text x="62" y="1693" class="body"><tspan x="62" dy="0">Does</tspan></text>
+<text x="64" y="1713" class="body"><tspan x="64" dy="0">• show bookable dates and reservation</tspan></text>
+<text x="72" y="1731" class="body"><tspan x="72" dy="0">confirmation/history</tspan></text>
+<text x="64" y="1749" class="body"><tspan x="64" dy="0">• collect rules acknowledgement and submit one</tspan></text>
+<text x="72" y="1767" class="body"><tspan x="72" dy="0">BookingRequest</tspan></text>
+<text x="64" y="1785" class="body"><tspan x="64" dy="0">• cancel as the current entrant and present</tspan></text>
+<text x="72" y="1803" class="body"><tspan x="72" dy="0">success/failure</tspan></text>
+<text x="64" y="1821" class="body"><tspan x="64" dy="0">• offer CSV export through the #12 platform adapter</tspan></text>
+<text x="512" y="1612" class="body"><tspan x="512" dy="0">• BookingRepository</tspan></text>
+<text x="512" y="1630" class="body"><tspan x="512" dy="0">• LotteryRepository (#4)</tspan></text>
+<text x="512" y="1648" class="body"><tspan x="512" dy="0">• CampsiteRepository (#3)</tspan></text>
+<text x="512" y="1666" class="body"><tspan x="512" dy="0">• ReservationExportAdapter /</tspan></text>
+<text x="520" y="1684" class="body"><tspan x="520" dy="0">SessionController (#12)</tspan></text>
+<text x="512" y="1702" class="body"><tspan x="512" dy="0">• Notification inbox (#6)</tspan></text>
+<text x="60" y="1906" class="meta"><tspan x="60" dy="0">Status: Planned</tspan></text>
+<text x="60" y="1921" class="meta"><tspan x="60" dy="0">Ownership: ui/controller</tspan></text>
+<text x="60" y="1936" class="meta"><tspan x="60" dy="0">Requirements: US 01.04.01–02, 01.05.01–02, 01.06.01–02, 01.07.01–02, 02.11.01</tspan></text>
+<text x="60" y="1951" class="meta"><tspan x="60" dy="0">Boundary: UI orchestration only. Repository revalidates all shared state; it owns notifications and</tspan></text>
+<text x="60" y="1966" class="meta"><tspan x="60" dy="0">inventory. Do not infer a successful booking from a button tap.</tspan></text>
+<rect x="850" y="1530" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="850" y="1530" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="1230.0" y="1554" text-anchor="middle" class="name">OwnerReservationController</text>
+<line x1="1300" y1="1564" x2="1300" y2="1888" stroke="#d0d0d0"/>
+<rect x="850" y="1564" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="1300" y="1564" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="1075.0" y="1585" text-anchor="middle" class="head">Responsibilities</text>
+<text x="1455.0" y="1585" text-anchor="middle" class="head">Collaborators</text>
+<line x1="850" y1="1888" x2="1610" y2="1888" stroke="#d0d0d0"/>
+<text x="862" y="1612" class="body"><tspan x="862" dy="0">Knows</tspan></text>
+<text x="864" y="1632" class="body"><tspan x="864" dy="0">• selected owner campsite and reservation-list state</tspan></text>
+<text x="864" y="1650" class="body"><tspan x="864" dy="0">• owner identity and cancellation/rejection feedback</tspan></text>
+<text x="862" y="1675" class="body"><tspan x="862" dy="0">Does</tspan></text>
+<text x="864" y="1695" class="body"><tspan x="864" dy="0">• show active, past, and cancelled reservations</tspan></text>
+<text x="864" y="1713" class="body"><tspan x="864" dy="0">• reject an active reservation with an optional reason</tspan></text>
+<text x="864" y="1731" class="body"><tspan x="864" dy="0">• refresh from the repository after the operation</tspan></text>
+<text x="1312" y="1612" class="body"><tspan x="1312" dy="0">• BookingRepository</tspan></text>
+<text x="1312" y="1630" class="body"><tspan x="1312" dy="0">• CampsiteRepository (#3)</tspan></text>
+<text x="1312" y="1648" class="body"><tspan x="1312" dy="0">• SessionController (#12)</tspan></text>
+<text x="1312" y="1666" class="body"><tspan x="1312" dy="0">• Notification inbox (#6)</tspan></text>
+<text x="860" y="1906" class="meta"><tspan x="860" dy="0">Status: Planned</tspan></text>
+<text x="860" y="1921" class="meta"><tspan x="860" dy="0">Ownership: ui/controller</tspan></text>
+<text x="860" y="1936" class="meta"><tspan x="860" dy="0">Requirements: US 02.07.01–03, 02.08.01</tspan></text>
+<text x="860" y="1951" class="meta"><tspan x="860" dy="0">Boundary: Uses BookingRepository.cancel with owner role. It does not directly edit a payment, calendar,</tspan></text>
+<text x="860" y="1966" class="meta"><tspan x="860" dy="0">lottery, or notification record.</tspan></text>
+<rect x="50" y="2005" width="760" height="445" rx="4" fill="#111111" stroke="#d0d0d0" stroke-width="1.5"/>
+<rect x="50" y="2005" width="760" height="34" fill="#1d1d1d" stroke="#d0d0d0"/>
+<text x="430.0" y="2029" text-anchor="middle" class="name">ReservationMapController (WOW)</text>
+<line x1="500" y1="2039" x2="500" y2="2363" stroke="#d0d0d0"/>
+<rect x="50" y="2039" width="450" height="30" fill="#202020" stroke="#d0d0d0"/>
+<rect x="500" y="2039" width="310" height="30" fill="#202020" stroke="#d0d0d0"/>
+<text x="275.0" y="2060" text-anchor="middle" class="head">Responsibilities</text>
+<text x="655.0" y="2060" text-anchor="middle" class="head">Collaborators</text>
+<line x1="50" y1="2363" x2="810" y2="2363" stroke="#d0d0d0"/>
+<text x="62" y="2087" class="body"><tspan x="62" dy="0">Knows</tspan></text>
+<text x="64" y="2107" class="body"><tspan x="64" dy="0">• active and past reservations</tspan></text>
+<text x="64" y="2125" class="body"><tspan x="64" dy="0">• booked campsite coordinate snapshots</tspan></text>
+<text x="62" y="2150" class="body"><tspan x="62" dy="0">Does</tspan></text>
+<text x="64" y="2170" class="body"><tspan x="64" dy="0">• display reservation locations on a map</tspan></text>
+<text x="64" y="2188" class="body"><tspan x="64" dy="0">• open a reservation from a map marker</tspan></text>
+<text x="512" y="2087" class="body"><tspan x="512" dy="0">• BookingRepository</tspan></text>
+<text x="512" y="2105" class="body"><tspan x="512" dy="0">• BookedCampsite.location</tspan></text>
+<text x="512" y="2123" class="body"><tspan x="512" dy="0">• map presentation/SDK</tspan></text>
+<text x="60" y="2381" class="meta"><tspan x="60" dy="0">Status: Optional WOW — planned only if selected</tspan></text>
+<text x="60" y="2396" class="meta"><tspan x="60" dy="0">Ownership: ui/controller</tspan></text>
+<text x="60" y="2411" class="meta"><tspan x="60" dy="0">Requirements: Optional WOW: Reservation Map (not a required user story)</tspan></text>
+<text x="60" y="2426" class="meta"><tspan x="60" dy="0">Boundary: Optional visualization only. Uses stored campsite coordinates, not entrant device location; it</tspan></text>
+<text x="60" y="2441" class="meta"><tspan x="60" dy="0">cannot create, cancel, or change reservations.</tspan></text>
+</svg>

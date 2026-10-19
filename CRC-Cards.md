@@ -23,4 +23,15 @@ Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #4](https://github.
 
 ![CRC cards for lottery configuration, offers, entries, repositories, and planned controllers](Lottery-Participation-Draws-dark.svg)
 
-[Open the full-size SVG](Lottery-Participation-Draws-dark.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) is still awaiting the editable BlerTNN page; its editor currently reports a disconnected session.
+[Open the full-size SVG](Lottery-Participation-Draws-dark.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) now includes the editable BlerTNN pages for lottery participation and reservations.
+
+
+## Reservations, simulated payments, and exports
+
+Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/5). These cards cover reservation creation and history, owner rejection, cancellation and full simulated refunds, and reservation export. Existing domain and Firestore classes follow the current implementation; the entrant and owner controllers are marked planned.
+
+The ownership boundaries follow the shared design: Campsite (#3) owns listing and calendar data; Lottery (#4) owns wins and offers; Booking (#5) coordinates reservation, inventory, simulated payment/refund, and confirmation writes; Notifications (#6) owns persisted events and inbox receipts. `ReservationExportAdapter` remains the planned platform integration in #12 and is listed as a collaborator rather than duplicated here. `ReservationMapController` is explicitly marked optional WOW and does not affect the required booking flows.
+
+![CRC cards for reservations, simulated payments, exports, and the optional reservation map](Reservations-Payments-Exports.svg)
+
+[Open the full-size SVG](Reservations-Payments-Exports.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) includes the editable page **Yuduo - Reservations**.
