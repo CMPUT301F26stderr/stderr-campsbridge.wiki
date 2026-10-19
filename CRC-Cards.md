@@ -21,6 +21,6 @@ This example covers the existing `AppContainer` and six planned classes for sess
 
 Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/4). The page covers lottery configuration and offers, entrant participation and outcomes, repository operations, and the planned UI controllers. There are no optional WOW requirements listed for this CRC issue. Cross-feature boundaries follow the shared schema: Campsite owns listing/calendar data (#3), Booking owns reservations and inventory (#5), Notifications owns delivery and inbox receipts (#6), and Session owns app lifecycle scheduling (#12).
 
-![CRC cards for lottery configuration, offers, entries, repositories, and planned controllers](Lottery-Participation-Draws.svg)
+![CRC cards for lottery configuration, offers, entries, repositories, and planned controllers](Lottery-Participation-Draws-dark.svg)
 
-[Open the full-size SVG](Lottery-Participation-Draws.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) is still awaiting the editable BlerTNN page; its editor currently reports a disconnected session.
+[Open the full-size SVG](Lottery-Participation-Draws-dark.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) is still awaiting the editable BlerTNN page; its editor currently reports a disconnected session.
