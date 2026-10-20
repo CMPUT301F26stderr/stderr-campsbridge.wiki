@@ -51,3 +51,25 @@ Prepared by [Guy1000](https://github.com/Guy1000) for [issue #11](https://github
 ![CRC cards for discovery, filtering, maps, and recommendations](https://github.com/user-attachments/assets/40b5f113-058f-4aee-923d-495a7b4b1b90)
 
 [Open the full-size editable SVG](https://github.com/user-attachments/assets/40b5f113-058f-4aee-923d-495a7b4b1b90).
+
+## Accounts, profiles, preferences, and settings — Jingchao
+
+Prepared by [justinjyc1123](https://github.com/justinjyc1123) for [issue #2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2). Reviewed and accepted by [by-justin](https://github.com/by-justin).
+
+These cards cover accounts, profiles, roles, preferences, and settings. Existing and planned classes are marked separately; personalization and accessibility are optional WOW work.
+
+Implementation coordination: share image behavior through routes, reusable components, and repository operations. The collaboration between profile and image controllers does not require one ViewModel to own or manage another ViewModel.
+
+![CRC cards for accounts, profiles, preferences, and settings](https://github.com/user-attachments/assets/42741e69-c957-49b3-a8c3-a4a857c60a6c)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/42741e69-c957-49b3-a8c3-a4a857c60a6c).
+
+## Image attachments and Storage operations — Jingchao
+
+Prepared by [justinjyc1123](https://github.com/justinjyc1123) for [issue #9](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/9). Reviewed and accepted by [by-justin](https://github.com/by-justin).
+
+These cards cover profile and campsite images, uploads, replacement, removal, and Storage cleanup. Existing and planned classes are marked separately.
+
+![CRC cards for image attachments and Storage operations](https://github.com/user-attachments/assets/df59ea44-85c3-4c05-99d3-53d4b13ddedc)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/df59ea44-85c3-4c05-99d3-53d4b13ddedc).

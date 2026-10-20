@@ -12,6 +12,14 @@
 **[Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)**
 
 - [Lottery participation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Participation)
+- [Discovery and promotional QR](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Discovery-and-Promotional-QR)
+- [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Administration)
+- [Accounts and profiles](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Accounts-and-Profiles)
+- [Lottery configuration and draws](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Configuration-and-Draws)
+- [Booking and confirmation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Booking-and-Confirmation)
+- [Notifications and announcements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Notifications-and-Announcements)
+- [Ratings and reviews](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Ratings-and-Reviews)
+- [Campsite listings and availability](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Campsite-Listings-and-Availability)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
