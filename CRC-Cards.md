@@ -35,3 +35,19 @@ The ownership boundaries follow the shared design: Campsite (#3) owns listing an
 ![CRC cards for reservations, simulated payments, exports, and the optional reservation map](Reservations-Payments-Exports.svg)
 
 [Open the full-size SVG](Reservations-Payments-Exports.svg). The shared [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link) includes the editable page **Yuduo - Reservations**.
+
+## Administrative browsing and removal
+
+Prepared by [Guy1000](https://github.com/Guy1000) for [issue #10](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/10), reviewed and amended by [by-justin](https://github.com/by-justin). These cards distinguish the existing moderation contract and removal implementation from the planned administrative ViewModel. Browsing, logs, and image deletion use their feature repositories; removal cleanup stays in the data layer.
+
+![CRC cards for administrative browsing and removal](https://github.com/user-attachments/assets/4fd946e2-f71e-40f7-abda-f9a113465cb4)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/4fd946e2-f71e-40f7-abda-f9a113465cb4).
+
+## Discovery, filtering, maps, and recommendations
+
+Prepared by [Guy1000](https://github.com/Guy1000) for [issue #11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), reviewed and amended by [by-justin](https://github.com/by-justin). These cards describe the planned discovery ViewModel and filters alongside existing supporting models. Account, campsite, and review models are shared with their feature analyses; nearby maps, match ranking, and the featured carousel are identified as optional WOW behavior.
+
+![CRC cards for discovery, filtering, maps, and recommendations](https://github.com/user-attachments/assets/40b5f113-058f-4aee-923d-495a7b4b1b90)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/40b5f113-058f-4aee-923d-495a7b4b1b90).

@@ -3,11 +3,15 @@
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
 - [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications)
-- [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)
 - [Architecture](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Architecture)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [Persistence](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Persistence)
 - [Design decisions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Design-Decisions)
+- [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
+
+**[Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)**
+
+- [Lottery participation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Participation)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
