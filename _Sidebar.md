@@ -20,6 +20,8 @@
 - [Notifications and announcements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Notifications-and-Announcements)
 - [Ratings and reviews](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Ratings-and-Reviews)
 - [Campsite listings and availability](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Campsite-Listings-and-Availability)
+- [Reservation management](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Management)
+- [Reservation messaging](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Messaging)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 

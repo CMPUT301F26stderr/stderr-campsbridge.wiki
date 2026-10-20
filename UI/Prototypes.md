@@ -35,6 +35,5 @@ Requirement IDs appear beneath each screen. The shared UI conventions explain ca
 
 - Calendar drawings are illustrative. Use the shared calendar and Material date/time inputs during implementation.
 - QR scanning, photo picking, and file sharing use Android or library surfaces. Their controls do not introduce another app screen.
-- The lost-result screen is present; an entrant-facing lost-notification example is still needed.
 - Drawing and result screens show the visible states. Automatic drawing at registration close needs no owner interaction; the manual draw is a fallback.
 - Device identity, notification delivery, persistence, and personalized recommendations describe intended app behavior. The interactive prototype uses sample content.

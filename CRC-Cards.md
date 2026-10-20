@@ -1,16 +1,22 @@
 CRC cards describe each important class's responsibilities and collaborators. Existing classes should match the current code; anticipated classes must be marked as planned.
 
+[Cross-feature review and requirement coverage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cross-Feature-Review) records the integrated ownership checks, active-story mapping, optional WOW coverage, and scenario walkthroughs for [issue #13](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/13).
+
 ## Reservation messaging
 
-Prepared by [Jixin521](https://github.com/Jixin521) for [issue #7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7). This section covers reservation-related conversations, sending and reading messages, and administrative message logs. It includes existing messaging classes and planned UI controllers.
+Prepared by [Jixin521](https://github.com/Jixin521) for [issue #7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7), reviewed and amended by [by-justin](https://github.com/by-justin). Accepted for Part 2. The four-card layout and existing model/repository responsibilities are preserved from Jixin’s submission.
 
-The CRC cards cover mandatory requirements US 02.12.01 and US 03.12.01, with optional WOW 7 (two-way messaging) identified separately. Cross-feature boundaries follow the shared architecture: Reservation management owns reservation data, Notifications owns message alerts, and Administration owns message-log review. Messaging owns message storage and read acknowledgements.
-<img width="1532" height="1076" alt="Reservation MessagingIssue7 drawio" src="https://github.com/user-attachments/assets/34141187-f77e-4d75-bd4f-cce2568f4c19" />
+These cards cover Message, FirestoreMessageRepository implementing MessageRepository, the planned ConversationViewModel, and the shared planned ModerationViewModel from #10. The conversation controller receives account/reservation context through session/route wiring, handles loading/empty/failure state, preserves failed drafts, and exposes navigation callbacks.
 
+US 02.12.01 includes owner sending and entrant reading. Optional WOW 7 adds entrant replies in the same reservation conversation. US 03.12.01 is read-only administrative log inspection: it does not send messages, acknowledge a participant’s messages, or delete their history. Account/campsite/image removal remains separate moderation behavior. Messaging owns coordinated message/event persistence and read acknowledgements; Notifications owns alert delivery and presentation.
+
+![Amended CRC cards for reservation messaging](https://github.com/user-attachments/assets/7f9657c5-2427-48cc-9fbd-451727d169d5)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/7f9657c5-2427-48cc-9fbd-451727d169d5) · [Download the amended draw.io file](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Jixin-Reservation-Messaging-Amended.drawio). The SVG also contains its editable diagram data. The original submission remains linked in issue #7.
 
 ## Session bootstrap, dependency wiring, and platform integrations
 
-Prepared by [by-justin](https://github.com/by-justin) for [issue #12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12). Peer review is pending.
+Prepared by [by-justin](https://github.com/by-justin) for [issue #12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12). Included and accepted in the [cross-feature review](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cross-Feature-Review) for issue #13.
 
 This example covers the existing `AppContainer` and six planned classes for session bootstrap, device identity, location, QR interaction, reservation exports, and OS/push notifications. Each card separates what the class knows from what it does, lists its collaborators, and records ownership, requirement references, and its boundary.
 
@@ -27,7 +33,7 @@ This example covers the existing `AppContainer` and six planned classes for sess
 
 ## Lottery participation, offers, and draws
 
-Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/4). The page covers lottery configuration and offers, entrant participation and outcomes, repository operations, and the planned UI controllers. There are no optional WOW requirements listed for this CRC issue. Cross-feature boundaries follow the shared schema: Campsite owns listing/calendar data (#3), Booking owns reservations and inventory (#5), Notifications owns delivery and inbox receipts (#6), and Session owns app lifecycle scheduling (#12).
+Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/4). The page covers lottery configuration and offers, entrant participation and outcomes, repository operations, and the planned UI controllers. There are no optional WOW requirements listed for this CRC issue. The booking collaborator is the existing `BookingRepository` (#5); the published export uses that canonical name. Cross-feature boundaries follow the shared schema: Campsite owns listing/calendar data (#3), Booking owns reservations and inventory (#5), Notifications owns delivery and inbox receipts (#6), and Session owns app lifecycle scheduling (#12).
 
 ![CRC cards for lottery configuration, offers, entries, repositories, and planned controllers](Lottery-Participation-Draws-dark.svg)
 
@@ -65,6 +71,8 @@ Prepared by [Guy1000](https://github.com/Guy1000) for [issue #11](https://github
 Prepared by [justinjyc1123](https://github.com/justinjyc1123) for [issue #2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2). Reviewed and accepted by [by-justin](https://github.com/by-justin).
 
 These cards cover accounts, profiles, roles, preferences, and settings. Existing and planned classes are marked separately; personalization and accessibility are optional WOW work.
+
+US 01.11.01 is owned by this profile/settings flow: navigation opens a read-only app policy/guidelines page backed by bundled resources. It requires no new persistence entity and is separate from historical booking terms.
 
 Implementation coordination: share image behavior through routes, reusable components, and repository operations. The collaboration between profile and image controllers does not require one ViewModel to own or manage another ViewModel.
 

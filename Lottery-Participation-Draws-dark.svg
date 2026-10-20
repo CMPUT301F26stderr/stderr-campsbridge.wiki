@@ -72,7 +72,7 @@
 <text x="863" y="799" class="body">• refresh joinedAt when a withdrawn entrant rejoins</text>
 <text x="1314" y="681" class="body">• Lottery</text>
 <text x="1314" y="700" class="body">• LotteryRepository</text>
-<text x="1314" y="719" class="body">• ReservationRepository (#5)</text>
+<text x="1314" y="719" class="body">• BookingRepository (#5)</text>
 <text x="1314" y="738" class="body">• Notifications (#6)</text>
 <line x1="850" y1="944" x2="1610" y2="944" stroke="#d0d0d0"/>
 <text x="861" y="965" class="meta"><tspan font-weight="bold">Status:</tspan> Existing   <tspan font-weight="bold">Ownership:</tspan> domain/lottery</text>

@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" scale="1" border="0">
+  <diagram name="Reservation Messaging CRC" id="0AMm-2KjuT2CgpywISTG">
+    <mxGraphModel dx="1440" dy="1717" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#000000;" value="(Jixin) CRC: Reservation messaging" vertex="1">
+          <mxGeometry height="50" width="1500" x="140" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="Message" vertex="1">
+          <mxGeometry height="36" width="745" x="140" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Responsibilities" vertex="1">
+          <mxGeometry height="30" width="455" x="140" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Collaborators" vertex="1">
+          <mxGeometry height="30" width="290" x="595" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Message, reservation, and sender identities.&lt;br&gt;• Nonblank message body and creation time.&lt;br&gt;• Optional first-read acknowledgement.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent one reservation-related message.&lt;br&gt;• Reject blank message content." vertex="1">
+          <mxGeometry height="320" width="455" x="140" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="None directly.&lt;br&gt;&lt;br&gt;Reservation and sender are referenced by ID rather than object collaborators." vertex="1">
+          <mxGeometry height="320" width="290" x="595" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#F5F5F5;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;fontColor=#000000;" value="Existing| Ownership: domain/messaging&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.12.01, US 03.12.01; WOW: two-way messaging (optional)&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Data model only. The repository owns sending, persistence, and notification coordination." vertex="1">
+          <mxGeometry height="94" width="745" x="140" y="926" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="FirestoreMessageRepository" vertex="1">
+          <mxGeometry height="36" width="745" x="925" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Responsibilities" vertex="1">
+          <mxGeometry height="30" width="455" x="925" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Collaborators" vertex="1">
+          <mxGeometry height="30" width="290" x="1380" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Reservation and campsite participant links.&lt;br&gt;• Message storage and read status.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Observe a conversation or all message logs.&lt;br&gt;• Validate active participant accounts.&lt;br&gt;• Atomically save a message and queue an alert.&lt;br&gt;• Record a recipient's first-read time." vertex="1">
+          <mxGeometry height="320" width="455" x="925" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="Message&lt;br&gt;ReservationDocument&lt;br&gt;CampsiteDocument&lt;br&gt;Account validation helpers&lt;br&gt;NotificationWrites&lt;br&gt;MessageDocument&lt;br&gt;Firestore&amp;nbsp;&lt;div&gt;Clock&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="290" x="1380" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#F5F5F5;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;fontColor=#000000;" value="Existing| Ownership: data/messaging | Implements: MessageRepository&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.12.01, US 03.12.01; WOW: two-way messaging (optional)&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; The reservation identifies the conversation. No separate persisted Conversation entity." vertex="1">
+          <mxGeometry height="94" width="745" x="925" y="926" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="ConversationViewModel" vertex="1">
+          <mxGeometry height="36" width="745" x="140" y="1065" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Responsibilities" vertex="1">
+          <mxGeometry height="30" width="455" x="140" y="1101" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Collaborators" vertex="1">
+          <mxGeometry height="30" width="290" x="595" y="1101" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Current account, selected reservation, messages, and draft.&lt;br&gt;• Loading, empty, failure, sending, and read state.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Observe the selected reservation conversation.&lt;br&gt;• Send drafts through the repository and retain failed drafts.&lt;br&gt;• Acknowledge incoming messages after display.&lt;br&gt;• Expose callbacks to the existing reservation header and caller." vertex="1">
+          <mxGeometry height="320" width="455" x="140" y="1131" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="MessageRepository&lt;br&gt;Current account/reservation context&lt;br&gt;(supplied by session/route wiring)&lt;br&gt;Screen and navigation callbacks" vertex="1">
+          <mxGeometry height="320" width="290" x="595" y="1131" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#F5F5F5;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;fontColor=#000000;" value="Planned | Ownership: ui/controller&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.12.01; optional WOW 7: entrant replies&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Mandatory: owner sends, entrant reads. Optional: entrant replies. UI state only; no direct Firestore, participant validation, or durable writes." vertex="1">
+          <mxGeometry height="94" width="745" x="140" y="1451" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="ModerationViewModel" vertex="1">
+          <mxGeometry height="36" width="745" x="925" y="1065" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Responsibilities" vertex="1">
+          <mxGeometry height="30" width="455" x="925" y="1101" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#000000;" value="Collaborators" vertex="1">
+          <mxGeometry height="30" width="290" x="1380" y="1101" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Administrative browsing and log state.&lt;br&gt;• Moderation operation progress and failures.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Present message and notification logs read-only.&lt;br&gt;• Present accounts, campsites, and images.&lt;br&gt;• Request account/campsite/image removals separately.&lt;br&gt;• Never send, acknowledge, or delete messages while inspecting logs." vertex="1">
+          <mxGeometry height="320" width="455" x="925" y="1131" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingTop=12;spacingLeft=12;fontSize=16;fontColor=#000000;" value="MessageRepository&lt;br&gt;NotificationRepository&lt;br&gt;AccountRepository&lt;br&gt;CampsiteRepository&lt;br&gt;ImageRepository&lt;br&gt;ModerationRepository" vertex="1">
+          <mxGeometry height="320" width="290" x="1380" y="1131" as="geometry" />
+        </mxCell>
+        <mxCell id="C1GJSLtdyC-HhsreIF4d-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#F5F5F5;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;fontColor=#000000;" value="Planned | Ownership: ui/controller | Shared with #10&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 03.12.01 and related active administrative stories&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Reuse the administration card from #10. Message logs are read-only; account/campsite/image removals use their repositories. Cleanup stays in data." vertex="1">
+          <mxGeometry height="94" width="745" x="925" y="1451" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
