@@ -5,7 +5,6 @@ CRC cards describe each important class's responsibilities and collaborators. Ex
 Prepared by [Jixin521](https://github.com/Jixin521) for [issue #7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7). This section covers reservation-related conversations, sending and reading messages, and administrative message logs. It includes existing messaging classes and planned UI controllers.
 
 The CRC cards cover mandatory requirements US 02.12.01 and US 03.12.01, with optional WOW 7 (two-way messaging) identified separately. Cross-feature boundaries follow the shared architecture: Reservation management owns reservation data, Notifications owns message alerts, and Administration owns message-log review. Messaging owns message storage and read acknowledgements.
-
 <img width="1532" height="1076" alt="Reservation MessagingIssue7 drawio" src="https://github.com/user-attachments/assets/34141187-f77e-4d75-bd4f-cce2568f4c19" />
 
 
