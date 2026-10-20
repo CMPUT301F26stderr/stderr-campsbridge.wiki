@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="1">
+  <diagram name="Yan - CRC 6" id="yan-crc-6-reviewed">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="2360" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yan-6-title" value="(Yan) CRC #6: Notifications, Inbox, and announcements" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1580" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-note" value="Prepared by SheepishYan; reviewed and amended by by-justin. Responsibilities/Collaborators layout retained from Yan’s submission." style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="68" width="1580" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7" value="Notification" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="130" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-7">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Event ID, optional sender, type, subject reference, and&lt;br&gt;creation time.&lt;br&gt;• Optional owner announcement title/body.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent shared event content once for its audience.&lt;br&gt;• Validate compatible event type, subject, and announcement&lt;br&gt;presence.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-7-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-7">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;NotificationType&lt;br&gt;NotificationSubject; SubjectType&lt;br&gt;Announcement&lt;br&gt;NotificationRepository&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-7-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-7-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.01–01.05.02, 01.07.02, 02.10.01, 03.08.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Refines Yan’s Notifications. A value record does not send messages or create bookings; per-recipient read state&lt;br&gt;belongs to InboxReceipt.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-7">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1" value="InboxReceipt" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="130" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-1">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Notification ID and optional first-read time.&lt;br&gt;• Recipient account is supplied by the containing inbox path.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent membership in one recipient’s inbox.&lt;br&gt;• Represent unread/read acknowledgement without copying event&lt;br&gt;content.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-1-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-1">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Notification (referenced by ID)&lt;br&gt;InboxReceiptDocument&lt;br&gt;NotificationRepository&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-1-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-1-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.02, 01.07.02, 03.08.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Received history is distinct from sender history. Opting out suppresses alerts without deleting receipts or&lt;br&gt;event history.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-1">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2" value="NotificationRepository" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="680" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-2">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Contracts for shared events, inbox receipts, announcements,&lt;br&gt;sent history, and logs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Define get, observeInbox, observeSent, and observeAll.&lt;br&gt;• Define owner announcement publication and markRead.&lt;br&gt;• Define resumable receipt delivery.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-2-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-2">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Notification; InboxReceipt&lt;br&gt;Announcement&lt;br&gt;FirestoreNotificationRepository&lt;br&gt;Planned inbox/announcement ViewModels&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-2-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-2-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.02, 01.07.02, 02.10.01–02.10.02, 03.08.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Defines persistence operations using domain types. Account settings own alert preferences; platform integration&lt;br&gt;owns OS alerts and push transport.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-2">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3" value="FirestoreNotificationRepository" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="680" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-3">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Firestore client, clock, shared event paths, receipt paths,&lt;br&gt;and delivery jobs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Read/observe received receipts, sent events, and&lt;br&gt;administrative logs.&lt;br&gt;• Capture nonwithdrawn announcement recipients at send time.&lt;br&gt;• Preserve the first-read timestamp.&lt;br&gt;• Resume receipt fan-out without duplicates; wait for completed&lt;br&gt;draws.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-3-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-3">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;NotificationRepository&lt;br&gt;NotificationDocument&lt;br&gt;InboxReceiptDocument; LotteryDocument&lt;br&gt;LotteryEntryDocument&lt;br&gt;NotificationWrites; FirebaseFirestore&lt;br&gt;Clock; FirestorePaths&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-3-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-3-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: data/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.02, 01.07.02, 02.10.01–02.10.02, 03.08.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Delivery jobs retain captured recipients until completion. Current global scans need an appropriate processing&lt;br&gt;session; no OS/FCM delivery is implemented here.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-3">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4" value="NotificationWrites" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1230" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-4">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Shared event, recipient IDs, optional draw-completion gate,&lt;br&gt;and caller transaction.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Enqueue an event and deduplicated recipient job inside the&lt;br&gt;caller’s transaction.&lt;br&gt;• Create stable reservation-confirmation/cancellation events.&lt;br&gt;• Allow lottery and messaging operations to coordinate their&lt;br&gt;own events.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-4-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-4">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;FirestoreLotteryRepository&lt;br&gt;FirestoreBookingRepository&lt;br&gt;FirestoreMessageRepository&lt;br&gt;FirestoreNotificationRepository&lt;br&gt;NotificationDocument; DocumentKeys&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-4-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-4-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: data/notification (internal helper)&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.01–01.05.02, 01.07.02, 02.10.01; supports messaging&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Lottery selects outcomes; Booking confirms/cancels reservations. This helper neither selects winners nor invokes&lt;br&gt;external alert delivery.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-4">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5" value="NotificationDocument / InboxReceiptDocument" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="1230" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-5">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Stored event type/subject/content and receipt read-time&lt;br&gt;mappings.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Encode/decode shared events and inbox receipts.&lt;br&gt;• Recover IDs from paths and validate nested&lt;br&gt;subject/announcement fields.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-5-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-5">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Notification; InboxReceipt&lt;br&gt;NotificationSubject; Announcement&lt;br&gt;DocumentCodec; Fields&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-5-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-5-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: data/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; Persistence support for notification, sent-history, and log requirements&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Supporting codecs grouped on one card. Shared content is not duplicated into each inbox document; serialization&lt;br&gt;has no UI or delivery scheduling responsibility.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-5">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13" value="InboxViewModel" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1780" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-13">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Current account, received receipts, shared event content, and&lt;br&gt;sent-history state.&lt;br&gt;• Loading/empty/failure state, unread markers, and selected&lt;br&gt;destination.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Present received notices and the owner’s sent history.&lt;br&gt;• Combine receipts with immutable event content and display&lt;br&gt;read state.&lt;br&gt;• Acknowledge successfully opened notices and expose&lt;br&gt;destination callbacks.&lt;br&gt;• Preserve context and offer retry after load or read failures.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-13-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-13">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;NotificationRepository&lt;br&gt;Notification; InboxReceipt&lt;br&gt;SessionController; navigation routes&lt;br&gt;Lottery/booking/message destination&lt;br&gt;resolver&lt;br&gt;AccountSettings; NotificationAdapter&lt;br&gt;(#12)&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-13-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-13-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Planned&lt;/b&gt; | Ownership: ui/controller/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.03.01–01.03.02, 01.05.01–01.05.02, 01.07.02, 01.10.01, 02.10.02&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Refines Yan’s Inbox. No direct Database access or OS delivery. Admin log presentation uses the shared&lt;br&gt;ModerationViewModel; CSV uses ReservationExportAdapter (#12).&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-13">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7" value="AnnouncementViewModel" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="1780" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-7">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Owner, selected lottery, audience context, title/body draft,&lt;br&gt;and send state.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Compose and validate nonblank owner announcements.&lt;br&gt;• Request publication and expose confirmed sent&lt;br&gt;details/history.&lt;br&gt;• Preserve draft on failure and prevent repeated taps while&lt;br&gt;submitting.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-7-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-6-card-7">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;NotificationRepository&lt;br&gt;Announcement&lt;br&gt;LotteryRepository; SessionController&lt;br&gt;Owner screen/navigation callbacks&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-6-card-7-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-6-card-7-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Planned&lt;/b&gt; | Ownership: ui/controller/notification&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.10.01–02.10.02&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; The owner composes announcements, not win/loss outcomes. Account/SettingsViewModel owns opt-out;&lt;br&gt;NotificationAdapter (#12) respects it. No duplicated admin or export card.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-6-card-7">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

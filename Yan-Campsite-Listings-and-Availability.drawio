@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="1">
+  <diagram name="Yan - CRC 3" id="yan-crc-3-reviewed">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="2360" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yan-3-title" value="(Yan) CRC #3: Campsite listings, details, and availability" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1580" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-note" value="Prepared by SheepishYan; reviewed and amended by by-justin. Responsibilities/Collaborators layout retained from Yan’s submission." style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="68" width="1580" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0" value="Campsite" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="130" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-0">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Stable campsite ID and immutable owner ID.&lt;br&gt;• CampsiteDetails, creation/publication times, and removal&lt;br&gt;metadata.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent a listing independently of screen state.&lt;br&gt;• Derive publication visibility from publication and removal.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-0-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-0">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;CampsiteDetails&lt;br&gt;Removal&lt;br&gt;CampsiteRepository&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-0-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-0-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.01.04–01.01.06, 02.01.01–02.01.04, 02.03.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Domain value only. Does not own reservations, waitlist membership, image bytes, or Firestore access.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-0">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1" value="CampsiteDetails" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="130" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-1">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Name, description, coordinates, location label, and timezone.&lt;br&gt;• Max guests, amenities, tags, nightly CAD cents, and rules.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent editable campsite facts.&lt;br&gt;• Require nonblank name, positive capacity, nonnegative price,&lt;br&gt;and valid timezone.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-1-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-1">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Coordinates&lt;br&gt;Campsite&lt;br&gt;CampsiteRepository&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-1-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-1-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.01.04–01.01.05, 02.01.01–02.01.04&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Amenities and tags are sets. Image attachment and shared refund policy are owned separately; no duplicate image&lt;br&gt;field.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-1">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2" value="CalendarNight" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="680" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-2">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Local campsite date, offered flag, and optional reservation&lt;br&gt;claim.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Represent one night of campsite availability.&lt;br&gt;• Derive isFree as offered and not reserved.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-2-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-2">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;CampsiteRepository&lt;br&gt;CalendarNightDocument&lt;br&gt;BookingRepository (claim&lt;br&gt;coordination)&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-2-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-2-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.06.01; Availability Schedule; supports US 01.04.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Retains Yan’s availability/free-night responsibilities. Physical availability alone does not establish lottery&lt;br&gt;booking eligibility.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-2">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3" value="CampsiteRepository" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="680" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-3">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Listing retrieval, owner/discovery observation, publication,&lt;br&gt;and calendar contracts.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Define get/observe, owner/all/published lists, create,&lt;br&gt;update, and publish.&lt;br&gt;• Define calendar observation and offering/withdrawing nights.&lt;br&gt;• Specify partial-save behavior and occupied-night protection.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-3-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-3">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Campsite; CampsiteDetails&lt;br&gt;CalendarNight&lt;br&gt;FirestoreCampsiteRepository&lt;br&gt;Planned campsite/calendar ViewModels&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-3-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-3-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: domain/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.01.04–01.01.06, 02.01.01–02.01.04, 02.03.01, 02.06.01; Availability Schedule&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Interface exposes domain values and Flow/suspending operations. Lottery membership and reservation writes remain&lt;br&gt;with their repositories.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-3">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4" value="FirestoreCampsiteRepository" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1230" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-4">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Firestore client, clock, paths, and listing/night codecs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Read/observe listings and owner/published queries.&lt;br&gt;• Create drafts, update owned listings, and preserve first&lt;br&gt;publication time.&lt;br&gt;• Observe calendar ranges and save offered dates independently.&lt;br&gt;• Reject direct withdrawal of occupied nights.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-4-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-4">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;CampsiteRepository&lt;br&gt;CampsiteDocument&lt;br&gt;CalendarNightDocument&lt;br&gt;FirestorePaths; FirebaseFirestore&lt;br&gt;Clock; actor checks&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-4-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-4-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: data/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.01.04–01.01.05, 02.01.01–02.01.04, 02.03.01, 02.06.01; Availability Schedule&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Owns listing/calendar persistence, not UI or manual reservation claims. Multi-date edits can partially commit&lt;br&gt;and are safe to retry.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-4">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5" value="CampsiteDocument / CalendarNightDocument" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="1230" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-5">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Stored listing fields and offered/reservation night fields.&lt;br&gt;• Document-path campsite IDs and local calendar dates.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Encode and decode explicit Firestore field mappings.&lt;br&gt;• Validate stored values through domain constructors and typed&lt;br&gt;readers.&lt;br&gt;• Derive record identity from document paths.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-5-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="yan-3-card-5">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Campsite; CampsiteDetails&lt;br&gt;CalendarNight; Coordinates&lt;br&gt;DocumentCodec; Fields&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="yan-3-card-5-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yan-3-card-5-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Existing&lt;/b&gt; | Ownership: data/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; Persistence support for US 02.01.01–02.01.04, 02.03.01, 02.06.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Supporting serialization classes, grouped on one card. Do not decide navigation, allocate lottery inventory, or&lt;br&gt;duplicate booked-date lists.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="yan-3-card-5">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1" value="CampsiteViewModel" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1780" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-1">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Owner/session context, listing list, selected campsite, and&lt;br&gt;edit draft.&lt;br&gt;• Loading, field validation, saving, publication, and failure&lt;br&gt;state.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Present owner listings and selected campsite details.&lt;br&gt;• Create/edit valid drafts and request publication.&lt;br&gt;• Preserve input after failure; expose confirmed results.&lt;br&gt;• Expose rating, image, and active-lottery entry points through&lt;br&gt;feature boundaries.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-1-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-1">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;CampsiteRepository&lt;br&gt;ImageRepository; ReviewRepository&lt;br&gt;LotteryRepository / lottery routes&lt;br&gt;SessionController; screen callbacks&lt;br&gt;CampsiteDetails&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-1-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="v8hg1gf9INRlwIrkecH2-1-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Planned&lt;/b&gt; | Ownership: ui/controller/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.01.04–01.01.06, 02.01.01–02.01.04, 02.03.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Refines Yan’s CampsiteListing. No direct Database dependency. Booking owns reservation lists; Lottery owns&lt;br&gt;entries/draws. Routes connect shared UI.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="v8hg1gf9INRlwIrkecH2-1">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1" value="AvailabilityViewModel" style="swimlane;html=1;horizontal=1;startSize=40;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="1780" width="760" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1-r" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="WIaIsXIYyehhMqFOseq6-1">
+          <mxGeometry x="0" y="40" width="455" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1-rt" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;• Selected campsite, visible month/range, and observed calendar&lt;br&gt;nights.&lt;br&gt;• Pending date selection, save progress, conflicts, and&lt;br&gt;failures.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;• Display the availability schedule and currently booked dates.&lt;br&gt;• Map free/booked/not-offered nights using shared date rules.&lt;br&gt;• Request offer/withdraw changes through the repository.&lt;br&gt;• Refresh confirmed nights and retain unsaved selection after&lt;br&gt;partial failure.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="WIaIsXIYyehhMqFOseq6-1-r">
+          <mxGeometry x="0" y="30" width="455" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1-c" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="WIaIsXIYyehhMqFOseq6-1">
+          <mxGeometry x="455" y="40" width="305" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1-ct" value="&lt;div style=&quot;line-height:1.4&quot;&gt;CampsiteRepository&lt;br&gt;CalendarNight; CampsiteDetails&lt;br&gt;Shared calendar component&lt;br&gt;SessionController; Clock&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=14;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="WIaIsXIYyehhMqFOseq6-1-c">
+          <mxGeometry x="0" y="30" width="305" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="WIaIsXIYyehhMqFOseq6-1-m" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Planned&lt;/b&gt; | Ownership: ui/controller/campsite&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 02.06.01; Availability Schedule; supports US 01.04.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Refines Yan’s CampsiteAvailability. Check-in is occupied; checkout is excluded. Reservation cancellation/claims&lt;br&gt;and winner eligibility remain repository-owned.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="WIaIsXIYyehhMqFOseq6-1">
+          <mxGeometry x="0" y="400" width="760" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

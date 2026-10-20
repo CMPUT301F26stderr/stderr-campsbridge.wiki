@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="1">
+  <diagram name="CRC 8 - Ratings, replies, and reactions" id="crc-8-ratings-replies-reactions">
+    <mxGraphModel dx="1880" dy="1758" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1880" pageHeight="1758" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="crc-8-title" value="CRC #8: Ratings, threaded reviews and reactions" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=26;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="25" width="1780" height="45" />
+        </mxCell>
+        <mxCell id="crc-8-scope" value="US 01.13.01 is required. Reply and reaction behavior is optional WOW 4; existing data classes do not imply completed UI." style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="80" width="1780" height="65" />
+        </mxCell>
+        <mxCell id="crc-8-card-18" value="&lt;div style=&quot;line-height:1.25&quot;&gt;&lt;b&gt;[18] Review&lt;/b&gt;&lt;/div&gt;" style="swimlane;html=1;horizontal=1;startSize=56;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="165" width="860" height="446" />
+        </mxCell>
+        <mxCell id="crc-8-card-18-responsibilities" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-18">
+          <mxGeometry as="geometry" x="0" y="56" width="540" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-18-collaborators" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-18">
+          <mxGeometry as="geometry" x="540" y="56" width="320" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-18-responsibility-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;&amp;#8226; Campsite/author identity, rating, optional text and&lt;br&gt;timestamps.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;&amp;#8226; Represent one editable rating per account and campsite,&lt;br&gt;optional review text, and timestamps.&lt;br&gt;&amp;#8226; Require a rating from one to five.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-18-responsibilities">
+          <mxGeometry as="geometry" x="0" y="30" width="540" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-18-collaborator-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;None directly. Campsite and&lt;br&gt;author are referenced by ID.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-18-collaborators">
+          <mxGeometry as="geometry" x="0" y="30" width="320" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-18-metadata" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Existing | Ownership: domain/review&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.13.01&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Campsite and author are ID references; aggregate rating/count is derived, not owned by this record.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="crc-8-card-18">
+          <mxGeometry as="geometry" x="0" y="346" width="860" height="100" />
+        </mxCell>
+        <mxCell id="crc-8-card-19" value="&lt;div style=&quot;line-height:1.25&quot;&gt;&lt;b&gt;[19] Reply&lt;/b&gt;&lt;/div&gt;" style="swimlane;html=1;horizontal=1;startSize=56;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="960" y="165" width="860" height="446" />
+        </mxCell>
+        <mxCell id="crc-8-card-19-responsibilities" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-19">
+          <mxGeometry as="geometry" x="0" y="56" width="540" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-19-collaborators" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-19">
+          <mxGeometry as="geometry" x="540" y="56" width="320" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-19-responsibility-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;&amp;#8226; Author, reply body and optional parent reference.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;&amp;#8226; Represent a nonblank reply within a review thread,&lt;br&gt;optionally targeting another reply.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-19-responsibilities">
+          <mxGeometry as="geometry" x="0" y="30" width="540" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-19-collaborator-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;None directly. Author and&lt;br&gt;parent reply are referenced by&lt;br&gt;ID.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-19-collaborators">
+          <mxGeometry as="geometry" x="0" y="30" width="320" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-19-metadata" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Existing | Ownership: domain/review&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; Optional WOW 4: threaded replies&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; The repository validates that the parent belongs to the same review thread. Optional WOW applies&lt;br&gt;only to replies/reactions, not required ratings.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="crc-8-card-19">
+          <mxGeometry as="geometry" x="0" y="346" width="860" height="100" />
+        </mxCell>
+        <mxCell id="crc-8-card-20" value="&lt;div style=&quot;line-height:1.25&quot;&gt;&lt;b&gt;[20] Reaction&lt;/b&gt;&lt;/div&gt;" style="swimlane;html=1;horizontal=1;startSize=56;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="661" width="860" height="446" />
+        </mxCell>
+        <mxCell id="crc-8-card-20-responsibilities" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-20">
+          <mxGeometry as="geometry" x="0" y="56" width="540" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-20-collaborators" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-20">
+          <mxGeometry as="geometry" x="540" y="56" width="320" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-20-responsibility-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;&amp;#8226; Reacting account and selected reaction type.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;&amp;#8226; Represent one account&amp;#x27;s current reaction to a review.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-20-responsibilities">
+          <mxGeometry as="geometry" x="0" y="30" width="540" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-20-collaborator-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;ReactionType&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-20-collaborators">
+          <mxGeometry as="geometry" x="0" y="30" width="320" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-20-metadata" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Existing | Ownership: domain/review&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; Optional WOW 4: review reactions&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Supported reactions are LIKE and HELPFUL. Replies currently have no separate reactions. Optional WOW&lt;br&gt;applies only to replies/reactions, not required ratings.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="crc-8-card-20">
+          <mxGeometry as="geometry" x="0" y="346" width="860" height="100" />
+        </mxCell>
+        <mxCell id="crc-8-card-21" value="&lt;div style=&quot;line-height:1.25&quot;&gt;&lt;b&gt;[21] FirestoreReviewRepository&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;implements ReviewRepository&lt;/span&gt;&lt;/div&gt;" style="swimlane;html=1;horizontal=1;startSize=56;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="960" y="661" width="860" height="446" />
+        </mxCell>
+        <mxCell id="crc-8-card-21-responsibilities" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-21">
+          <mxGeometry as="geometry" x="0" y="56" width="540" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-21-collaborators" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-21">
+          <mxGeometry as="geometry" x="540" y="56" width="320" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-21-responsibility-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;&amp;#8226; Review documents, thread relationships, Firestore and&lt;br&gt;clock.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;&amp;#8226; Observe reviews, replies, and reactions.&lt;br&gt;&amp;#8226; Create or update ratings while preserving original&lt;br&gt;creation time.&lt;br&gt;&amp;#8226; Add replies with valid thread relationships.&lt;br&gt;&amp;#8226; Set, replace, or remove reactions.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-21-responsibilities">
+          <mxGeometry as="geometry" x="0" y="30" width="540" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-21-collaborator-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Review&lt;br&gt;Reply&lt;br&gt;Reaction&lt;br&gt;account/campsite validation&lt;br&gt;helpers&lt;br&gt;document codecs&lt;br&gt;Firestore&lt;br&gt;Clock&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-21-collaborators">
+          <mxGeometry as="geometry" x="0" y="30" width="320" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-21-metadata" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Existing | Ownership: data/review&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.13.01; optional WOW 4: replies and reactions&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Does not own recommendation ranking. Rating/review moderation is not introduced from archived&lt;br&gt;requirements.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="crc-8-card-21">
+          <mxGeometry as="geometry" x="0" y="346" width="860" height="100" />
+        </mxCell>
+        <mxCell id="crc-8-card-36" value="&lt;div style=&quot;line-height:1.25&quot;&gt;&lt;b&gt;[36] ReviewsViewModel&lt;/b&gt;&lt;/div&gt;" style="swimlane;html=1;horizontal=1;startSize=56;align=center;verticalAlign=top;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1157" width="860" height="466" />
+        </mxCell>
+        <mxCell id="crc-8-card-36-responsibilities" value="Responsibilities" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-36">
+          <mxGeometry as="geometry" x="0" y="56" width="540" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-36-collaborators" value="Collaborators" style="swimlane;html=1;horizontal=1;startSize=30;align=center;verticalAlign=top;fontFamily=Arial;fontSize=15;fontStyle=2;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#222222;collapsible=0;rounded=0;" vertex="1" parent="crc-8-card-36">
+          <mxGeometry as="geometry" x="540" y="56" width="320" height="290" />
+        </mxCell>
+        <mxCell id="crc-8-card-36-responsibility-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;&lt;b&gt;Knows&lt;/b&gt;&lt;br&gt;&amp;#8226; Rating input, replies, reactions and operation state.&lt;br&gt;&lt;br&gt;&lt;b&gt;Does&lt;/b&gt;&lt;br&gt;&amp;#8226; Present ratings, threads, and reactions.&lt;br&gt;&amp;#8226; Manage rating input and reply drafts.&lt;br&gt;&amp;#8226; Submit feedback actions.&lt;br&gt;&amp;#8226; Preserve input after failed operations.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-36-responsibilities">
+          <mxGeometry as="geometry" x="0" y="30" width="540" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-36-collaborator-content" value="&lt;div style=&quot;line-height:1.4&quot;&gt;ReviewRepository&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=15;spacingLeft=12;spacingRight=12;spacingTop=10;spacingBottom=8;" vertex="1" parent="crc-8-card-36-collaborators">
+          <mxGeometry as="geometry" x="0" y="30" width="320" height="260" />
+        </mxCell>
+        <mxCell id="crc-8-card-36-metadata" value="&lt;div style=&quot;line-height:1.4&quot;&gt;Planned | Ownership: ui/controller&lt;br&gt;&lt;b&gt;References:&lt;/b&gt; US 01.13.01; optional WOW 4: replies and reactions&lt;br&gt;&lt;b&gt;Boundary:&lt;/b&gt; Thread validity and reaction ownership remain repository responsibilities. Optional WOW applies only&lt;br&gt;to replies/reactions, not required ratings. Planned names and division may change during&lt;br&gt;implementation.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;fillColor=#F5F5F5;strokeColor=#222222;spacingLeft=12;spacingRight=12;spacingTop=8;spacingBottom=6;" vertex="1" parent="crc-8-card-36">
+          <mxGeometry as="geometry" x="0" y="346" width="860" height="120" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

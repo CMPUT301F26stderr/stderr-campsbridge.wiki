@@ -73,3 +73,39 @@ These cards cover profile and campsite images, uploads, replacement, removal, an
 ![CRC cards for image attachments and Storage operations](https://github.com/user-attachments/assets/df59ea44-85c3-4c05-99d3-53d4b13ddedc)
 
 [Open the full-size editable SVG](https://github.com/user-attachments/assets/df59ea44-85c3-4c05-99d3-53d4b13ddedc).
+
+## Campsite listings, details, and availability
+
+Prepared by [SheepishYan](https://github.com/SheepishYan) for [issue #3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/3), reviewed and amended by [by-justin](https://github.com/by-justin). Reviewed and accepted for Part 2.
+
+These cards develop Yan’s campsite listing and availability analysis into the existing campsite/detail/night models, repository contract, Firestore implementation, supporting codecs, and planned campsite/calendar ViewModels.
+
+Campsite owns listing data, publication, and offered-night editing. Lottery owns allocations and waitlist membership; Booking owns reservation lists, claims, cancellation, and refunds. Images use the shared image boundary. Calendar saves account for occupied-night conflicts and partial progress.
+
+![CRC cards for campsite listings, details, and availability](https://github.com/user-attachments/assets/e0a8ec89-8233-4ad2-bcc5-6f0313fd9ced)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/e0a8ec89-8233-4ad2-bcc5-6f0313fd9ced) · [Download the draw.io file](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Yan-Campsite-Listings-and-Availability.drawio). The SVG also contains its editable diagram data. Existing and planned classes are marked separately; these cards do not claim that pending controllers or platform integrations are implemented.
+
+## Notifications, Inbox, and announcements
+
+Prepared by [SheepishYan](https://github.com/SheepishYan) for [issue #6](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/6), reviewed and amended by [by-justin](https://github.com/by-justin). Reviewed and accepted for Part 2.
+
+These cards develop Yan’s Notifications and Inbox analysis into shared event content, per-recipient receipts, the repository contract and implementation, coordinated event writes, supporting codecs, and planned inbox/announcement ViewModels.
+
+Lottery and Booking create their own result/confirmation events through coordinated writes. Notifications owns persisted history and receipt delivery. Account settings owns alert preferences, the shared NotificationAdapter in #12 owns OS/push integration, and ReservationExportAdapter owns CSV export. Administration reuses the shared notification log contract.
+
+![CRC cards for notifications, inbox, and announcements](https://github.com/user-attachments/assets/d1c35d0c-0154-432b-bf63-5e9d71b97155)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/d1c35d0c-0154-432b-bf63-5e9d71b97155) · [Download the draw.io file](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Yan-Notifications-Inbox-and-Announcements.drawio). The SVG also contains its editable diagram data. Existing and planned classes are marked separately; these cards do not claim that pending controllers or platform integrations are implemented.
+
+## Ratings, threaded reviews, and reactions
+
+Prepared by [by-justin](https://github.com/by-justin) for [issue #8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/8). Accepted for Part 2.
+
+These cards cover Review, Reply, Reaction, the existing FirestoreReviewRepository implementation of ReviewRepository, and the planned ReviewsViewModel. Each card records responsibilities, collaborators, status, ownership, requirement references, and its boundary.
+
+US 01.13.01 covers required campsite ratings. Threaded replies and review reactions are separate optional WOW 4 behavior; existing persistence models do not imply completed UI. Rating summaries are derived rather than stored on campsite records, and discovery owns recommendation ranking.
+
+![CRC cards for ratings, threaded reviews, and reactions](https://github.com/user-attachments/assets/0a709baf-e144-4ba3-b454-be8adf52055b)
+
+[Open the full-size editable SVG](https://github.com/user-attachments/assets/0a709baf-e144-4ba3-b454-be8adf52055b) · [Download the draw.io file](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Ratings-Threaded-Reviews-and-Reactions.drawio). The SVG also contains its editable diagram data.
