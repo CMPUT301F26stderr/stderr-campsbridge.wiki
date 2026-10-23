@@ -1,10 +1,17 @@
-This page records the auxiliary use of generative models during project preparation, covering user interface layout ideation, development environment syntax, and documentation formatting.
+AI tools assisted with design ideas, development setup, and document editing. The table summarizes the recorded use; the examples below preserve the prompts and outputs from project preparation.
 
-## User interface prototyping
+| Area | Recorded tool/model | Use |
+| --- | --- | --- |
+| UI design | GPT Image 2 | Generate screen-layout references before Figma design. |
+| Development setup | GPT 6.1 SOL | Help with Nix, GitHub Actions, and pre-commit configuration. |
+| Documentation | GPT 6.1 SOL | Organize notes and requirement tables, check grammar, and format Markdown. |
 
-Early visual references for mobile screen layouts were generated using **GPT Image 2**. For selected screens, team members drafted a detailed textual layout inventory describing visible elements, content hierarchies, typography, badges, and active controls. The resulting image was used as an intermediate visual reference before manually designing the vector components, layout frames, and interaction flows in Figma.
+The examples are preparation records, not current setup instructions or additional requirements. Use the repository configuration and agreed requirements for development.
 
-### Reference prompt: Entrant lottery history screen (`04.08`)
+## Examples
+
+<details>
+<summary>UI layout prompt and use</summary>
 
 > Generate a clean mobile UI layout wireframe for an Android Material 3 application screen titled "My lotteries".
 >
@@ -34,11 +41,10 @@ Early visual references for mobile screen layouts were generated using **GPT Ima
 
 **Output & application:** The generated image served as a layout guide for element spacing, card padding, and badge placement. All final storyboard screens, component hierarchies, typography, Material 3 color roles, and interactive transitions were constructed manually in Figma.
 
-## Development tooling configuration
+</details>
 
-Declarative configuration syntax for local environment management, continuous integration, and commit hooks was queried using **GPT 6.1 SOL**.
-
-### Reference prompt: Nix development environment
+<details>
+<summary>Nix setup prompt and output</summary>
 
 > Write a declarative Nix flake (`flake.nix`) providing a reproducible `devShell` for Android development on Linux x86_64. The shell must include:
 > - OpenJDK 17 (`pkgs.jdk17`)
@@ -90,11 +96,10 @@ Declarative configuration syntax for local environment management, continuous in
 
 The output was adapted into the project's root flake and supplemented with local Android SDK paths, emulator dependencies, and build toolchains. Similar syntax queries were used to check GitHub Actions YAML steps and Git pre-commit script conventions.
 
-## Documentation formatting
+</details>
 
-Draft meeting summaries and requirement mapping tables were formatted and proofread using **GPT 6.1 SOL**. The model was used to check grammar, normalize phrasing, and convert raw text notes into Markdown table syntax.
-
-### Reference prompt: Markdown table formatting and copy-editing
+<details>
+<summary>Documentation prompt and output</summary>
 
 > Format the following rough meeting notes and requirement mappings into a clean GitHub Flavored Markdown table with columns: `Requirement ID`, `Actor`, `Workflow Action`, and `Verification Scope`. Fix any typos and standardize action verbs:
 >
@@ -108,3 +113,5 @@ Draft meeting summaries and requirement mapping tables were formatted and proofr
 | `US 01.02.01` | Entrant | Join lottery waiting list | Capacity validation and optional location coordinates |
 | `US 02.05.01` | Owner | Execute lottery draw | Random selection within configured winner capacity |
 | `US 03.01.01` | Administrator | Remove non-compliant campsite profile | Profile deletion with cascading image storage cleanup |
+
+</details>

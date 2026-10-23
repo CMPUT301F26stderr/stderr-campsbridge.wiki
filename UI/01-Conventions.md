@@ -1,12 +1,14 @@
-Use the shared component reference below together with Material 3 controls and ordinary Compose layouts; individual generated screens are content/flow references, not independent visual systems.
+Use Material 3 and one shared visual style across all workspaces. Screen images guide content and flow; they do not define separate styles.
 
-- Use one semantic theme: white main surfaces, Inter typography, brand green `#00874A`, supporting dark green `#006E3B`, dark text `#18231D`, and one restrained error/destructive role with reference `#A83836`; validate accessible foreground/background pairings.
-- Keep the resting app bar and content on the same white surface without a permanent title divider or contrasting header band; use dividers between meaningful list rows or sections.
-- Reuse themed actions, fields, selection controls, navigation, summaries, statuses, dialogs, feedback, and progress components when appearance or behavior repeats, without forcing a complex universal wrapper.
-- Ordinary controls do not require custom Canvas drawing; maps, images, QR content, and scanner/system surfaces use specialist integrations.
-- Calendar drawings are illustrative: use Material date/range/time pickers for ordinary input, and prototype one shared Compose availability calendar for read-only, offering, allocation, and booking modes.
-- Every app screen occupies its available viewport; short E05 upcoming/joined exports do not prescribe a short window, and content may scroll for smaller windows, keyboards, or enlarged text.
-- Preserve state through failure, prevent duplicate submissions, and confirm success only after the underlying operation succeeds; accessibility and runtime behavior still require implementation checks.
+| Area | Shared rule |
+| --- | --- |
+| Theme | White surfaces, Inter, green #00874A, supporting green #006E3B, text #18231D, and error/destructive reference #A83836. Check readable contrast. |
+| Headers | Resting app bar and content share a white surface. No permanent title divider or contrasting header band; row/section dividers are fine. |
+| Controls | Reuse actions, fields, navigation, summaries, status labels, dialogs, and progress where useful. Prefer standard Material controls; avoid custom-drawn ordinary controls and overly complex wrappers. |
+| Calendars | Use Material date/range/time pickers for ordinary input. Share one availability calendar for viewing, offering nights, lottery allocation, and booking; screenshot grids are illustrative. |
+| Layout | Fill the available window, including short source frames. Allow scrolling for small screens, keyboards, and enlarged text. |
+| Feedback | Preserve input after failure, prevent repeated submission, and confirm success only after saving succeeds. |
+| Accessibility and integrations | Keep status meaningful without color alone. Verify scaling and runtime behavior. Maps, photos, QR, and system pickers use suitable integrations. |
 
 ## Shared controls
 

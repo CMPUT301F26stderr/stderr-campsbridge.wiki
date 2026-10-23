@@ -1,25 +1,23 @@
 ## Resources
 
-| Resource | Usage |
+| Resource | Use |
 | --- | --- |
-| [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) | Track task ownership and progress. Move your issue between the current Todo, In Progress, and Done statuses. |
-| [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) | Read task scope and acceptance criteria; record progress, blockers, deliverable links, and review feedback. |
-| [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards) | Publish the class analysis. The session/platform cards provide a formatting example. |
-| [UI references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) | Consult the agreed screen illustrations and interaction descriptions. |
-| [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/doc/00_requirements.md) | Check active user-story IDs, Q&A, and optional WOW features before designing a feature. |
-| [Part 2 deliverables](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/doc/01_prep.md) | Check the required backlog, UI/storyboard, CRC, and collaboration deliverables. |
-| [Application repository](https://github.com/CMPUT301F26stderr/stderr-campsbridge) | Read and change application code, tests, and executable configuration. |
-| [Code ownership and boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md) | Check which package or repository owns an operation and how dependencies should flow. |
-| [Contribution guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/CONTRIBUTING.md) | Follow the local setup, checks, branching, and pull-request conventions for code changes. |
-| [Download latest APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) | Download the debug APK from the latest verified main build. The [rolling beta release](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/tag/beta) identifies its source commit and CI run. |
-| [CI runs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/workflows/ci.yml) | Inspect build/check results and download run-specific APKs or reports. Actions artifacts are retained for 14 days. |
+| [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) | Assignments and Todo / In Progress / Done status. |
+| [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) | Scope, progress, blockers, submissions, and review. |
+| [Requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) | Original course requirements and TA Q&A. |
+| [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) | Agreed scope and feature acceptance criteria. |
+| [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards) | Class responsibilities, collaborators, and editable diagrams. |
+| [UI references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) | Screen illustrations, requirement IDs, and transitions. |
+| [Repository](https://github.com/CMPUT301F26stderr/stderr-campsbridge) | Application code, tests, and build configuration. |
+| [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md) | Which package owns each operation and how they connect. |
+| [Contribution guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/CONTRIBUTING.md) | Setup, checks, branches, and pull requests. |
+| [Latest APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) | Install the verified main build. The [beta release](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/tag/beta) links its source and CI run. |
+| [CI runs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/workflows/ci.yml) | Build/check results, APKs, and reports; run artifacts are kept for 14 days. |
 
-## CRC workflow
+## Working on a task
 
-1. Read your issue, its requirement references, and the related domain/data code. Move the task to In Progress when work begins.
-2. Coordinate shared classes and interfaces with the affected issue owners. Record blockers or decisions in the issue.
-3. Publish cards on the CRC Wiki page using the example format. When editing the Wiki through Git, pull before committing and preserve other members' sections.
-4. Post the Wiki section link in your issue and request a teammate's review. Keep the task In Progress while review or corrections are outstanding.
-5. After the acceptance criteria and review are complete, close the issue and set its Project status to Done.
+1. Read the issue and move it to In Progress. Record questions, blockers, and shared decisions there.
+2. Submit your work and request review with a link to the relevant document or pull request. For cards, follow [Updating cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards#updating-cards).
+3. Keep the task In Progress during review. After acceptance, the issue author closes it and updates the Project to Done.
 
-Record each person's work through their own commits, issue updates, and reviews. Application code changes follow the contribution guide and pull-request checks.
+Each member records their own work through commits, issue updates, and reviews. Pull the Wiki before editing and preserve other members’ sections. Code changes follow the contribution guide.

@@ -1,8 +1,8 @@
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
-The screens below show the app layout, important dialogs, and how controls move between screens. Screen numbers match the interactive prototype. Red dotted outlines mark linked controls; the arrow beside each outline names its destination. Back returns to the screen you came from. Use the screen numbers to find destinations in these pages or in the interactive prototype.
+Screen numbers match the interactive prototype. Red dotted outlines mark linked controls; arrows name the destination screen. Back returns to the caller. Requirement IDs appear under each image.
 
-Requirement IDs appear beneath each screen. The shared UI conventions explain calendar appearance, colors, spacing, and controls that will use Android components.
+Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions) when implementing the designs.
 
 | Workspace | Main destinations |
 | --- | --- |
@@ -33,7 +33,6 @@ Requirement IDs appear beneath each screen. The shared UI conventions explain ca
 
 ## Design notes
 
-- Calendar drawings are illustrative. Use the shared calendar and Material date/time inputs during implementation.
 - QR scanning, photo picking, and file sharing use Android or library surfaces. Their controls do not introduce another app screen.
 - Drawing and result screens show the visible states. Automatic drawing at registration close needs no owner interaction; the manual draw is a fallback.
-- Device identity, notification delivery, persistence, and personalized recommendations describe intended app behavior. The interactive prototype uses sample content.
+- The prototype uses sample content; device identity, saved data, alerts, and recommendations still need real application wiring.
