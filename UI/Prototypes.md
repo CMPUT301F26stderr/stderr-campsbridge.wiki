@@ -1,6 +1,10 @@
+[![UI screens with clickable red outlines](https://github.com/user-attachments/assets/50419e55-84cb-4e7c-90c4-2774001b5557)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf)
+
+[Open the vector canvas (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Click the red dotted controls to jump to their destinations. Buttons with several destinations have labelled click areas. On completion links advance automatic steps; Back uses each screen’s fixed fallback. Unoutlined controls are static in this PDF.
+
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
-Screen numbers match the interactive prototype. Red dotted outlines mark linked controls; arrows name the destination screen. Back returns to the caller. Requirement IDs appear under each image.
+Screen numbers match the interactive prototype. On the individual screen pages, red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
 
 Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions) when implementing the designs.
 
