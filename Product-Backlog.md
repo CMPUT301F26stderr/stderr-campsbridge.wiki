@@ -5,7 +5,23 @@ Use [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) and
 - Keep each original story ID and description, relative story points, Low/Medium/High risk, and Halfway/Final release.
 - Estimate the complete feature, including UI, logic, saving, integration, and tests. Count shared work once; points are not days.
 - Preserve input after failures, distinguish empty results from errors, and show success only after saving succeeds. Verify important boundaries and recovery paths.
-- Keep optional WOW work separate. The feature pages list options; they do not commit the team to building all of them.
+- Keep course-required stories, selected WOW features, stretch goals, and dropped options distinct. The selection below defines team scope; a WOW label remains the course classification.
+
+## Selected WOW features
+
+The [Part 2 TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback) says one WOW feature is sufficient. The team selected the discovery and communication features below for the intended final app; this does not expand the Halfway commitment.
+
+| Feature | Team scope | Release |
+| --- | --- | --- |
+| WOW 1 Reservation map | Selected | Final |
+| ~~WOW 2 Match score~~ | Dropped per TA feedback | ~~Final~~ Not planned |
+| WOW 3 Nearby campsite map with radius | Selected | Final |
+| WOW 4 Review threads and reactions | Selected | Final |
+| WOW 5 Preference-based featured carousel | Stretch | Final, if time permits |
+| ~~WOW 6 Color-blind and font/control-size settings~~ | Dropped per TA feedback | ~~Final~~ Not planned |
+| WOW 7 Two-way reservation messaging | Selected | Final |
+
+Existing theme/settings support remains implemented; dropping its configuration screens does not require removing persisted fields or tests. Crossed-out text and illustrations are retained as references, not implementation tasks.
 
 ## Part 3: Halfway checkpoint, November 6
 
@@ -30,7 +46,7 @@ Also show cancellation or owner rejection, the full simulated refund, released n
 
 ## Final checkpoint, November 30
 
-Add multiple-campsite lotteries/booking, general editing, waitlist limits, QR, past/cancelled reservation lists, CSV, account/admin removal, ratings, owner announcements/history, reservation messaging, and admin message logs. Prioritize required work before choosing optional additions.
+Add multiple-campsite lotteries/booking, general editing, waitlist limits, QR, past/cancelled reservation lists, CSV, account/admin removal, ratings, owner announcements/history, reservation messaging, and admin message logs. Include the selected reservation maps, nearby discovery, review threads/reactions, and entrant message replies. The featured carousel remains stretch; match scores and accessibility configuration screens are dropped.
 
 Halfway work may be finished early. Change this release plan and the affected story entries together when scope changes.
 

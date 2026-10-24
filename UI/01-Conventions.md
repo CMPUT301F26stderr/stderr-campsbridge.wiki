@@ -8,7 +8,7 @@ Use Material 3 and one shared visual style across all workspaces. Screen images 
 | Calendars | Use Material date/range/time pickers for ordinary input. Share one availability calendar for viewing, offering nights, lottery allocation, and booking; screenshot grids are illustrative. |
 | Layout | Fill the available window, including short source frames. Allow scrolling for small screens, keyboards, and enlarged text. |
 | Feedback | Preserve input after failure, prevent repeated submission, and confirm success only after saving succeeds. |
-| Accessibility and integrations | Keep status meaningful without color alone. Verify scaling and runtime behavior. Maps, photos, QR, and system pickers use suitable integrations. |
+| Text, status, and integrations | Keep status meaningful without color alone and preserve system-text scaling. <s>Color-blind and font/control-size settings screens</s> are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); existing theme behavior and tests remain. Maps, photos, QR, and system pickers use suitable integrations. |
 
 ## Shared controls
 

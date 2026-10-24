@@ -30,20 +30,22 @@ All active stories have a class-analysis owner below. Repeated IDs show collabor
 | Data ownership | Campsites owns listings/offered nights; Lottery owns entries/offers/outcomes; Booking owns reservations/charges; Images owns uploads/attachments; Notifications owns Inbox history/delivery. |
 | Images and generated output | Upload bytes to Storage, relationships to Firestore. Check uncertain publication before deleting a blob. Generate QR images and CSV from saved facts; do not store duplicate display artifacts. |
 | Draws | Foreground scheduling and manual fallback use the same draw. Resume without replacing committed outcomes, and expose results only after completion. No closed-app draw or replacement winner is required. |
-| Messaging | One conversation per reservation. Owner sending and entrant reading are mandatory; entrant replies are optional. Admin inspection remains read-only. |
-| Settings and maps | Preserve unrelated settings during updates. Alert opt-out keeps Inbox/messages. Required campsite maps use stored coordinates; device-radius search is optional. |
+| Messaging | One conversation per reservation. Owner sending and entrant reading are course-required; entrant replies are selected WOW 7 work for Final. Admin inspection remains read-only. |
+| Settings and maps | Preserve unrelated settings during updates. Alert opt-out keeps Inbox/messages. Required campsite maps use stored coordinates; device-radius search is selected WOW 3 work for Final. Existing palette/scale fields remain, without configuration screens. |
 
-## Optional extensions
+## Selected and dropped WOW features
 
 | Feature | Related analysis |
 | --- | --- |
-| Reservation map | [#5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/5), [#12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12); use saved reservation locations. |
-| Match score, nearby map, featured carousel | [#11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), [#2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2), [#12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12); derive results from preferences, filters, and coordinates. |
-| Review replies/reactions | [#8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/8). |
-| Accessibility settings | [#2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2); apply shared colors and sizes alongside system scaling. |
-| Entrant message replies | [#7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7); extend the existing conversation. |
+| Reservation map (selected, Final) | [#5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/5), [#12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12); use saved reservation locations. |
+| ~~Match score~~ | [#11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), [#2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2); ~~derive ranking from preferences and filters~~. Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). |
+| Nearby map (selected, Final) | [#11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), [#12](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/12); reuse campsite coordinates and the shared map integration, with device-location/radius filtering. |
+| Featured carousel (stretch) | [#11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), [#2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2); derive featured selection from preferences if time permits. |
+| Review replies/reactions (selected, Final) | [#8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/8). |
+| ~~Accessibility settings~~ | [#2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2); ~~apply shared colors and sizes alongside system scaling through configuration screens~~. Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); retained theme behavior and ordinary system scaling remain. |
+| Entrant message replies (selected, Final) | [#7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7); extend the existing conversation. |
 
-These are options, not a commitment to implement all of them. Prioritize required features; select optional work through the backlog.
+The [backlog selection](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features) owns scope: WOW 1/3/4/7 target Final, WOW 5 is stretch, and WOW 2/6 are dropped. The Halfway commitment is unchanged.
 
 ## Implementation work still to settle
 
@@ -51,6 +53,6 @@ These are options, not a commitment to implement all of them. Prioritize require
 - Wire foreground draws, delivery, and cleanup using a suitable user session. The global pending-work helper currently needs admin capability.
 - Define screen state and navigation from the prototypes, including loading, empty, failure, and preserved input.
 - Apply campsite-local reservation categories and the proposed checkout cancellation cutoff. Share owner reservation lists across owned campsites.
-- Preserve settings during edits and agree optional ranking/personalization rules. These choices do not block mandatory browsing and booking.
+- Preserve settings during edits. ~~Agree match-ranking rules.~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Define preference-based featured selection only if the stretch carousel is scheduled; it does not block browsing or booking.
 
 [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards) · [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md) · [Schema](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/firebase/SCHEMA.md)

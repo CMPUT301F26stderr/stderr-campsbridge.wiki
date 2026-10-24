@@ -39,7 +39,7 @@ Get started → starting intent → name → interests → Explore, or name → 
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/b79fb730-a3f3-48d5-9c1b-cdad0145bb8a"><img src="https://github.com/user-attachments/assets/b79fb730-a3f3-48d5-9c1b-cdad0145bb8a" alt="01.06 S01b Setup failure with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Choose optional camping interests; Continue or Skip opens Explore, and preferences remain editable later.<br /><br />WOW 5</td>
+<td width="33%" valign="top">Choose optional camping interests; Continue or Skip opens Explore, and preferences remain editable later.<br /><br />WOW 5 (stretch)</td>
 <td width="33%" valign="top">Start hosting by adding a first campsite, or choose Set up later to open the campsite workspace.<br /><br />US 02.01.01, Feature 5</td>
 <td width="33%" valign="top">Retain the entered name and offer retry without creating another identity.<br /><br />US 01.09.01, US 01.07.03</td>
 </tr>
@@ -138,7 +138,7 @@ Profile → personal details / contact details / settings; role switching opens 
 
 ## Settings & policies
 
-Settings → preferences / notifications / accessibility / account / policies; accessibility opens color or sizing controls, and a policy opens its reader.
+Settings → preferences / notifications / ~~accessibility~~ / account / policies. ~~Accessibility opens color or sizing controls.~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). A policy opens its reader; the retained settings illustration does not require an accessibility row.
 
 <table>
 <tbody>
@@ -153,8 +153,8 @@ Settings → preferences / notifications / accessibility / account / policies; a
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/f56ea477-9563-475c-bc06-ffe6291c487b"><img src="https://github.com/user-attachments/assets/f56ea477-9563-475c-bc06-ffe6291c487b" alt="03.03 S03b Notifications with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Open focused preference, notification, accessibility, account, or policy settings.<br /><br />US 01.10.01, US 01.11.01, WOW 5, WOW 6</td>
-<td width="33%" valign="top">Choose camping tags and amenities used for recommendations; Save returns to the caller.<br /><br />WOW 5</td>
+<td width="33%" valign="top">Open focused preference, notification, <s>accessibility</s>, account, or policy settings. Accessibility is dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.<br /><br />US 01.10.01, US 01.11.01, WOW 5 (stretch), <s>WOW 6</s></td>
+<td width="33%" valign="top">Choose camping tags and amenities used for recommendations; Save returns to the caller.<br /><br />WOW 5 (stretch)</td>
 <td width="33%" valign="top">Control notification alerts and inspect Android permission status; inbox history remains available with alerts off.<br /><br />US 01.10.01</td>
 </tr>
 </tbody>
@@ -165,9 +165,9 @@ Settings → preferences / notifications / accessibility / account / policies; a
 <table>
 <tbody>
 <tr>
-<th width="33%" align="left"><a id="screen-03-04" name="screen-03-04"></a>03.04 · S03c Accessibility menu</th>
-<th width="33%" align="left"><a id="screen-03-05" name="screen-03-05"></a>03.05 · S03d Color-blind mode</th>
-<th width="33%" align="left"><a id="screen-03-06" name="screen-03-06"></a>03.06 · S03e Text and control sizes</th>
+<th width="33%" align="left"><a id="screen-03-04" name="screen-03-04"></a><s>03.04 · S03c Accessibility menu</s></th>
+<th width="33%" align="left"><a id="screen-03-05" name="screen-03-05"></a><s>03.05 · S03d Color-blind mode</s></th>
+<th width="33%" align="left"><a id="screen-03-06" name="screen-03-06"></a><s>03.06 · S03e Text and control sizes</s></th>
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/8aa23eee-0782-4b30-8b44-43177da385e5"><img src="https://github.com/user-attachments/assets/8aa23eee-0782-4b30-8b44-43177da385e5" alt="03.04 S03c Accessibility menu with screen transitions" width="240" /></a></td>
@@ -175,9 +175,9 @@ Settings → preferences / notifications / accessibility / account / policies; a
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/6f1d4076-4108-4710-b9b9-a2e8f81ac451"><img src="https://github.com/user-attachments/assets/6f1d4076-4108-4710-b9b9-a2e8f81ac451" alt="03.06 S03e Text and control sizes with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Open color-blind mode or text/control sizing, with the current settings summarized.<br /><br />WOW 6</td>
-<td width="33%" valign="top">Apply color-blind settings with a status preview; labels and icons continue to convey state.<br /><br />WOW 6</td>
-<td width="33%" valign="top">Adjust text and control sizes using a preview; the application must respect scaling without clipping actions.<br /><br />WOW 6</td>
+<td width="33%" valign="top"><s>Open color-blind mode or text/control sizing, with the current settings summarized.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
+<td width="33%" valign="top"><s>Apply color-blind settings with a status preview; labels and icons continue to convey state.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
+<td width="33%" valign="top"><s>Adjust text and control sizes using a preview; the application must respect scaling without clipping actions.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
 </tr>
 </tbody>
 </table>

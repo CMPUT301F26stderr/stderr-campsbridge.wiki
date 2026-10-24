@@ -14,7 +14,7 @@ Prepared by [by-justin](https://github.com/by-justin) for [issue #17](https://gi
 | US 02.07.02 | 1 | Low | Final |
 | US 02.07.03 | 1 | Low | Final |
 | US 02.08.01 | 2 | Medium | Halfway |
-| WOW 1 Reservation Map | 3 | Medium | Final |
+| WOW 1 Reservation Map (selected) | 3 | Medium | Final |
 
 ## Acceptance criteria
 
@@ -93,7 +93,7 @@ As a campsite owner, I want to reject a reservation.
 
 ### WOW 1 Reservation Map
 
-Entrants can view their reservations on a map.
+Selected for Final. Entrants can view their reservations on a map.
 
 - E09 offers List/Map for the entrant's Active and Past categories. Switching preserves the category and represents the same set of reservations; cancelled records are excluded from these map categories.
 - Place markers using `bookedCampsite.location`, not the current listing or the phone's location. Later listing edits/removal cannot move a historical stay.

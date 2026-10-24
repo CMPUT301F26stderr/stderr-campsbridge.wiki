@@ -12,8 +12,8 @@ Prepared by [justinjyc1123](https://github.com/justinjyc1123) for [issue #22](ht
 | US 01.11.01 | 1 | Low | Halfway |
 | US 03.11.01 | 3 | Medium | Final |
 | Required feature: Image Upload entrant profile images | 3 | Medium | Halfway |
-| Optional WOW 6: Color blind mode | 3 | Medium | Final |
-| Optional WOW 6: Adjustable font, button, and UI component size | 5 | High | Final |
+| ~~Optional WOW 6: Color blind mode~~ | ~~3~~ | ~~Medium~~ | ~~Final~~ Dropped |
+| ~~Optional WOW 6: Adjustable font, button, and UI component size~~ | ~~5~~ | ~~High~~ | ~~Final~~ Dropped |
 
 ## Acceptance criteria
 
@@ -80,25 +80,29 @@ Allow entrants to upload profile images.
 - Upload failure does not falsely report publication. If upload succeeded but publication acknowledgement is uncertain, reload and check the current attachment before deciding what to retry; never blindly delete a potentially published blob.
 - Pending obsolete-blob cleanup does not hide a successfully published new image or falsely mark publication as failed. Images from another account cannot be replaced by altering a target ID under the deployed rules.
 
-### Optional WOW 6: Color blind mode
+### ~~Optional WOW 6: Color blind mode~~
 
-Color blind mode.
+Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback) to reduce WOW workload.
 
-- The user can switch between Standard and Color blind mode, inspect the status preview and apply the choice. The confirmed setting survives restarting the app.
-- The palette is applied consistently to released shared components, including available/booked/selected status indicators, errors and selected controls. Statuses remain distinguishable through labels, icons or shapes as well as color.
-- Changing palette preserves content, selections and available actions. Returning to Standard restores the standard palette.
-- A failed setting save is reported without presenting the choice as persistently saved; other settings, including notification and size preferences, remain unchanged.
-- Verify released role workspaces with representative color-vision simulations and readable status/error indicators; record any screen that still bypasses shared theme components before claiming completion.
+~~Color blind mode.~~
 
-### Optional WOW 6: Adjustable font, button, and UI component size
+- ~~The user can switch between Standard and Color blind mode, inspect the status preview and apply the choice. The confirmed setting survives restarting the app.~~
+- ~~The palette is applied consistently to released shared components, including available/booked/selected status indicators, errors and selected controls. Statuses remain distinguishable through labels, icons or shapes as well as color.~~
+- ~~Changing palette preserves content, selections and available actions. Returning to Standard restores the standard palette.~~
+- ~~A failed setting save is reported without presenting the choice as persistently saved; other settings, including notification and size preferences, remain unchanged.~~
+- ~~Verify released role workspaces with representative color-vision simulations and readable status/error indicators; record any screen that still bypasses shared theme components before claiming completion.~~
 
-Adjustable font, button, and UI component size.
+### ~~Optional WOW 6: Adjustable font, button, and UI component size~~
 
-- The user can independently choose font size and control size, see a live preview and apply the settings. Proposed presets are Standard 1.0, Larger 1.25 and Largest 1.5 for each application scale.
-- Font scaling works alongside system text scaling. Control scaling visibly adjusts buttons and shared component dimensions, rather than changing text alone.
-- Applied values survive app restart. Resetting both to Standard restores the baseline application size; changing sizes preserves the color mode and notification setting.
-- In released entrant, owner and admin workspaces, verify all preset combinations at default and 200% system text size on a representative small supported screen. Content may scroll/reflow, but labels and primary actions remain readable/reachable without overlap or clipped essential text, including dialogs and policy readers.
-- Invalid/nonpositive/nonfinite scales are not saved. A failed save gives feedback and does not report unconfirmed settings as saved.
+Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback) to reduce WOW workload.
+
+~~Adjustable font, button, and UI component size.~~
+
+- ~~The user can independently choose font size and control size, see a live preview and apply the settings. Proposed presets are Standard 1.0, Larger 1.25 and Largest 1.5 for each application scale.~~
+- ~~Font scaling works alongside system text scaling. Control scaling visibly adjusts buttons and shared component dimensions, rather than changing text alone.~~
+- ~~Applied values survive app restart. Resetting both to Standard restores the baseline application size; changing sizes preserves the color mode and notification setting.~~
+- ~~In released entrant, owner and admin workspaces, verify all preset combinations at default and 200% system text size on a representative small supported screen. Content may scroll/reflow, but labels and primary actions remain readable/reachable without overlap or clipped essential text, including dialogs and policy readers.~~
+- ~~Invalid/nonpositive/nonfinite scales are not saved. A failed save gives feedback and does not report unconfirmed settings as saved.~~
 
 ## Shared rules and dependencies
 
@@ -110,7 +114,7 @@ Adjustable font, button, and UI component size.
 | Roles | Use one account with granted capabilities; workspace selection is separate. Owner activation adds OWNER. ADMIN is provisioned outside public setup; enabling OWNER alone does not grant ENTRANT or ADMIN. |
 | Settings and collaboration | Save profile/preferences/settings without replacing unrelated values. Use one tag/amenity catalog with Discovery. Shared components and callbacks connect image/profile UI; one ViewModel must not own another. |
 | Removal | Reuse coordinated removal and refunds; retain history and show unfinished cleanup honestly. Global cleanup currently needs an admin-capable client; choose a suitable recovery path rather than granting ordinary users ADMIN. Contact privacy beyond current signed-in reads remains an open decision. |
-| Optional accessibility | Presets 1.0/1.25/1.5 are proposals. Verify font/control combinations at default and 200% system text size on a 360dp portrait screen. Confirm presets, palette, and image/identity policies; these are team choices, not extra course requirements. |
+| ~~Optional accessibility~~ | ~~Presets 1.0/1.25/1.5 are proposals. Verify font/control combinations at default and 200% system text size on a 360dp portrait screen. Confirm presets, palette, and image/identity policies; these are team choices, not extra course requirements.~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Existing theme/settings fields and tests remain; ordinary system-text scaling is preserved. |
 
 [Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 

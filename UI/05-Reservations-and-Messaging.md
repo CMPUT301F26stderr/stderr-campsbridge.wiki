@@ -1,3 +1,5 @@
+Reservation maps (WOW 1) and two-way reservation messaging (WOW 7) are selected for Final. Owner sending and entrant reading remain course-required behavior; entrant replies are the selected WOW extension. The Halfway scope is unchanged.
+
 These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
 
 ## Reservations & payments

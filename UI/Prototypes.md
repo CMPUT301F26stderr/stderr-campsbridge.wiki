@@ -6,7 +6,7 @@
 
 Screen numbers match the interactive prototype. On the individual screen pages, red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
 
-Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions) when implementing the designs.
+Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions) and [selected scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features). ~~Match scores and accessibility settings~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Their images, links, and crossed-out descriptions remain as references. WOW 1/3/4/7 target Final; WOW 5 is stretch. The Halfway commitment is unchanged.
 
 | Workspace | Main destinations |
 | --- | --- |
@@ -20,7 +20,7 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | --- | --- |
 | [Onboarding](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#onboarding) | Choose an entrant or owner experience and set up a profile. |
 | [Profile & account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#profile--account) | Edit personal details, switch workspaces, and remove an account. |
-| [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#settings--policies) | Camping preferences, notifications, accessibility, and policies. |
+| [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
 | [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
 | [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#reviews--replies) | Ratings, reactions, and review threads. |
 | [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |
@@ -39,4 +39,4 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 
 - QR scanning, photo picking, and file sharing use Android or library surfaces. Their controls do not introduce another app screen.
 - Drawing and result screens show the visible states. Automatic drawing at registration close needs no owner interaction; the manual draw is a fallback.
-- The prototype uses sample content; device identity, saved data, alerts, and recommendations still need real application wiring.
+- The prototype uses sample content and does not establish implementation coverage. Saved data, alerts, maps, and communication need verified application wiring; recommendations remain stretch. Do not implement the crossed-out accessibility rows, match badges, or best-match scoring shown in retained images.

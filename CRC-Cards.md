@@ -6,7 +6,7 @@ CRC cards describe classes, their responsibilities, and the classes they work wi
 
 Prepared by [Jixin521](https://github.com/Jixin521) for [issue #7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/7), reviewed and amended by [by-justin](https://github.com/by-justin).
 
-Owner messages and entrant reading share one reservation conversation. Entrant replies are optional; admin inspection is read-only.
+Owner messages, entrant reading, and the selected WOW 7 replies share one reservation conversation. Two-way messaging targets Final; admin inspection is read-only.
 
 ![Amended CRC cards for reservation messaging](https://github.com/user-attachments/assets/7f9657c5-2427-48cc-9fbd-451727d169d5)
 
@@ -36,9 +36,9 @@ Lottery setup, campsite/night offers, waitlist membership, and draw outcomes. Bo
 
 Prepared by [BlerTNN](https://github.com/BlerTNN) for [issue #5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/5).
 
-Booking, cancellation/rejection, full simulated refunds, and exports. The optional reservation map is separate from the required booking flow.
+Booking, cancellation/rejection, full simulated refunds, and exports. The reservation map is selected WOW 1 work for Final, separate from the course-required booking flow.
 
-![CRC cards for reservations, simulated payments, exports, and the optional reservation map](Reservations-Payments-Exports.svg)
+![CRC cards for reservations, simulated payments, exports, and the selected reservation map](Reservations-Payments-Exports.svg)
 
 [Open the full-size SVG](Reservations-Payments-Exports.svg) · [Part 2 draw.io diagram](https://drive.google.com/file/d/1uEKFnlpBeWxFShvDRNmRQ3qlCPMFAUa8/view?usp=drive_link).
 
@@ -56,7 +56,7 @@ Read-only inspection and coordinated removal. Feature repositories supply record
 
 Prepared by [Guy1000](https://github.com/Guy1000) for [issue #11](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/11), reviewed and amended by [by-justin](https://github.com/by-justin).
 
-Search, filters, and campsite maps. Match ranking, device-radius maps, and featured campsites are optional extensions.
+Search, filters, and campsite maps. Device-radius maps are selected WOW 3 work for Final; featured campsites remain stretch. ~~Match ranking~~ is dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback).
 
 ![CRC cards for discovery, filtering, maps, and recommendations](https://github.com/user-attachments/assets/40b5f113-058f-4aee-923d-495a7b4b1b90)
 
@@ -66,7 +66,7 @@ Search, filters, and campsite maps. Match ranking, device-radius maps, and featu
 
 Prepared by [justinjyc1123](https://github.com/justinjyc1123) for [issue #2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/2).
 
-Account data, granted roles, settings, and the bundled policy reader. Personalization and accessibility are optional extensions; booking retains its own accepted terms.
+Account data, granted roles, settings, and the bundled policy reader. Personalization remains stretch; ~~accessibility configuration screens~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Existing theme/settings support remains; booking retains its own accepted terms.
 
 ![CRC cards for accounts, profiles, preferences, and settings](https://github.com/user-attachments/assets/42741e69-c957-49b3-a8c3-a4a857c60a6c)
 
@@ -104,9 +104,11 @@ Saved events, per-recipient read state, and delivery. Lottery/Booking create the
 
 ## Ratings, threaded reviews, and reactions
 
+Review threads and reactions are selected WOW 4 work for Final.
+
 Prepared by [by-justin](https://github.com/by-justin) for [issue #8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/8).
 
-Required ratings and optional replies/reactions. Rating summaries come from reviews; Discovery owns recommendation ranking.
+Course-required ratings and selected replies/reactions. Rating summaries come from reviews; Discovery owns stretch carousel selection. ~~Match-score ranking~~ is dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback).
 
 ![CRC cards for ratings, threaded reviews, and reactions](https://github.com/user-attachments/assets/0a709baf-e144-4ba3-b454-be8adf52055b)
 

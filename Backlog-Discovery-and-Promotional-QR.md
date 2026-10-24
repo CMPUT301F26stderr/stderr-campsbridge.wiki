@@ -14,9 +14,9 @@ Prepared by [Guy1000](https://github.com/Guy1000) for [issue #18](https://github
 | US 01.12.01 | 5 | High | Final |
 | US 02.02.01 | 3 | Medium | Final |
 | Feature 7 Geolocation Support | 3 | Medium | Halfway |
-| WOW 2 Match Score | 3 | Medium | Final |
-| WOW 3 Map View | 5 | High | Final |
-| WOW 5 Featured Carousel | 3 | Medium | Final |
+| ~~WOW 2 Match Score~~ | ~~3~~ | ~~Medium~~ | ~~Final~~ Dropped |
+| WOW 3 Map View (selected) | 5 | High | Final |
+| WOW 5 Featured Carousel (stretch) | 3 | Medium | Final, if time permits |
 
 ## Acceptance criteria
 
@@ -118,21 +118,23 @@ Attach an owner-provided geolocation to a campsite; entrants can view it on a ma
 - The entrant can return from the map to the campsite overview.
 - Viewing a campsite's stored location does not require access to the entrant's current device location.
 
-### WOW 2 Match Score
+### ~~WOW 2 Match Score~~
 
-Entrants can see how well campsites match their search criteria.
+Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback) to reduce WOW workload.
 
-- When the entrant has applied relevant filters, the app calculates or retrieves a match score for eligible campsite results.
-- Scores use an agreed, deterministic formula based on the entrant's selected criteria and available campsite information.
-- The entrant can view results ordered by match score, with higher-scoring campsites first.
-- Displayed scores or match indicators agree with the result ordering.
-- Missing preference or campsite data is handled consistently without crashing or displaying misleading scores.
-- Changing filters or preferences updates the scores and ordering.
-- If no relevant criteria are selected, the app follows an agreed default behavior instead of presenting an arbitrary score as meaningful.
+~~Entrants can see how well campsites match their search criteria.~~
+
+- ~~When the entrant has applied relevant filters, the app calculates or retrieves a match score for eligible campsite results.~~
+- ~~Scores use an agreed, deterministic formula based on the entrant's selected criteria and available campsite information.~~
+- ~~The entrant can view results ordered by match score, with higher-scoring campsites first.~~
+- ~~Displayed scores or match indicators agree with the result ordering.~~
+- ~~Missing preference or campsite data is handled consistently without crashing or displaying misleading scores.~~
+- ~~Changing filters or preferences updates the scores and ordering.~~
+- ~~If no relevant criteria are selected, the app follows an agreed default behavior instead of presenting an arbitrary score as meaningful.~~
 
 ### WOW 3 Map View
 
-Entrants can view campsites on a map within a selected radius from their device location.
+Selected for Final. Entrants can view campsites on a map within a selected radius from their device location.
 
 - The entrant can switch from list discovery to a map view.
 - The app requests device-location permission when nearby discovery requires it.
@@ -147,7 +149,7 @@ Entrants can view campsites on a map within a selected radius from their device 
 
 ### WOW 5 Featured Carousel
 
-Entrants can view a carousel of featured campsites based on their preferences.
+Stretch goal, if time permits. Entrants can view a carousel of featured campsites based on their preferences.
 
 - The discovery screen displays a carousel of featured campsites when eligible results are available.
 - Each carousel item presents identifying campsite information and opens the corresponding campsite details.
@@ -162,10 +164,10 @@ Entrants can view a carousel of featured campsites based on their preferences.
 | Topic | Rule or open choice |
 | --- | --- |
 | Choices to settle | Define searchable fields, text matching, location meaning, date-availability checks, and stable ordering before implementing filters. Every requested stay night must meet the agreed availability rule; campsite capacity must fit the group. |
-| Maps | Required geolocation shows stored campsite coordinates. Device location, selected radius, and nearby map discovery are optional WOW 3. Confirm the map provider and setup. |
+| Maps | Required geolocation shows stored campsite coordinates. Device location, selected radius, and nearby map discovery are selected WOW 3 work for Final. Reuse the shared map integration; keep permission-denied and location-unavailable fallbacks. |
 | QR identity | Encode stable campsite identity or an agreed deep link. Edits must not redirect old codes; missing/removed campsites show an unavailable state. Scanning opens details and does not join or reserve automatically. |
 | Related work | Campsites owns listing/calendar data; Lottery owns participation; Booking owns reservations. Shared result cards/detail routes support QR and optional recommendations. |
-| Optional work | Agree the match formula, weights, tie-breaking, no-preference fallback, and featured-selection rules before implementing WOW 2/5. Use existing preferences; do not count optional work as mandatory coverage. |
+| WOW scope | ~~Match formula, weights, tie-breaking, and match-score ordering (WOW 2).~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). WOW 5 remains stretch: agree featured-selection and no-preference fallback rules before implementation. Existing preferences and ordinary search/filtering remain. |
 
 [Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 

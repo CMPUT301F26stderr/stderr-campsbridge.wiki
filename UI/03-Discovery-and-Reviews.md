@@ -1,3 +1,5 @@
+Nearby discovery, review threads, and reactions are selected Final features. The carousel is stretch. <s>Match scores and best-match ordering</s> are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); retain the normal search/results screen and filters.
+
 These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
 
 ## Explore & campsite details
@@ -17,7 +19,7 @@ Explore or a scanned campsite QR → campsite overview → focused details or a 
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/037c5895-960d-40b2-9202-fa1ddb5dbf7d"><img src="https://github.com/user-attachments/assets/037c5895-960d-40b2-9202-fa1ddb5dbf7d" alt="04.03 E02 Campsite overview with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Browse featured campsites and results, search/filter, switch List/Map, or scan a promotional QR code; a campsite opens its overview.<br /><br />US 01.01.01, US 01.01.04, US 01.12.01, WOW 5</td>
+<td width="33%" valign="top">Browse featured campsites and results, search/filter, switch List/Map, or scan a promotional QR code; a campsite opens its overview.<br /><br />US 01.01.01, US 01.01.04, US 01.12.01, WOW 5 (stretch)</td>
 <td width="33%" valign="top">Set location, dates, guests, and optional preferences; Apply or Reset returns to Explore.<br /><br />US 01.01.02</td>
 <td width="33%" valign="top">Inspect the campsite summary and open About, Map, Availability, Rules, Reviews, or its relevant lottery.<br /><br />US 01.01.05, US 01.01.06</td>
 </tr>
@@ -63,7 +65,7 @@ Explore or a scanned campsite QR → campsite overview → focused details or a 
 <tr>
 <td width="33%" valign="top">Read the current campsite rules and refund policy.<br /><br />US 01.01.05</td>
 <td width="33%" valign="top">Inspect a campsite with moderation actions in place of entrant booking actions.<br /><br />US 03.01.01, US 03.04.01</td>
-<td width="33%" valign="top">Review filtered campsite results and match scores; select a result to open its overview.<br /><br />US 01.01.01, US 01.01.03, US 01.01.04, US 01.12.01, WOW 2</td>
+<td width="33%" valign="top">Review filtered campsite results and <s>match scores</s>; select a result to open its overview. <s>Match badges and best-match sorting</s> are dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.<br /><br />US 01.01.01, US 01.01.03, US 01.01.04, US 01.12.01, <s>WOW 2</s></td>
 </tr>
 </tbody>
 </table>

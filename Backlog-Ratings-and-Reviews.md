@@ -1,4 +1,4 @@
-Rate campsites; optionally add review replies and reactions.
+Rate campsites with threaded replies and reactions selected for Final.
 
 Prepared by [by-justin](https://github.com/by-justin) for [issue #23](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/23). See the [release plan and backlog conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog).
 
@@ -7,8 +7,8 @@ Prepared by [by-justin](https://github.com/by-justin) for [issue #23](https://gi
 | Story / feature | Points | Risk | Release |
 | --- | ---: | --- | --- |
 | US 01.13.01 | 3 | Medium | Final |
-| Optional WOW 4: Threaded replies | 5 | Medium | Final |
-| Optional WOW 4: Review reactions | 3 | Low | Final |
+| WOW 4: Threaded replies (selected) | 5 | Medium | Final |
+| WOW 4: Review reactions (selected) | 3 | Low | Final |
 
 ## Acceptance criteria
 
@@ -23,7 +23,7 @@ As an entrant, I want to give a rating for a campsite.
 - Derive the summary from saved reviews: count each account review once and compute the arithmetic mean of their ratings. Format the mean to one decimal place for display. No reviews is shown as No ratings, not a zero-star score. Editing a review updates the mean without increasing the count.
 - Published review rows identify the author, rating, optional text, and time. Loading, an empty list, and retrieval failure are distinct; reviewing a campsite does not create a reservation or require a previous stay under this proposed initial policy.
 
-### Optional WOW 4: Threaded replies
+### WOW 4: Threaded replies
 
 Entrants can reply to reviews in threads.
 
@@ -32,9 +32,9 @@ Entrants can reply to reviews in threads.
 - Each reply retains its author, text, creation time, and unchangeable parent link. A parent from another review is rejected; a reply is never silently attached to a different thread.
 - Opening the thread again loads saved replies with visible parent/child relationships. Order siblings by creation time ascending and reply ID as a stable tie-breaker; deep branches may use indentation limits plus explicit parent context.
 - Loading, no replies, missing parent/context, and retrieval failure have understandable states. Replies do not change the campsite rating count or average.
-- This optional entry covers creating and reading threaded replies. Editing/deleting replies and reacting to replies are outside its initial scope.
+- This selected WOW entry covers creating and reading threaded replies. Editing/deleting replies and reacting to replies are outside its initial scope.
 
-### Optional WOW 4: Review reactions
+### WOW 4: Review reactions
 
 Entrants can react to reviews.
 
@@ -49,9 +49,9 @@ Entrants can react to reviews.
 | Topic | Rule or open choice |
 | --- | --- |
 | Ratings | One editable 1–5 rating per account/campsite; review text is optional. Count each review once, display the mean to one decimal place, and show No ratings for an empty set. A previous stay is not required by this initial policy. |
-| Replies | A parent belongs to the same review and never changes. Sort siblings by creation time, then reply ID. Creating/reading threads is optional; editing/deleting replies and reacting to replies are outside this scope. |
+| Replies | A parent belongs to the same review and never changes. Sort siblings by creation time, then reply ID. Creating/reading threads is selected for Final; editing/deleting replies and reacting to replies are outside this scope. |
 | Reactions | One LIKE or HELPFUL per account/review; selecting it again removes it, and selecting the other replaces it. Derive counts from saved reactions. |
-| Related work | Discovery/details uses rating summaries. Shared theme supplies non-color selection cues. All entries are Final; replies/reactions remain optional and cannot replace the mandatory rating story. |
+| Related work | Discovery/details uses rating summaries. Shared theme supplies non-color selection cues. All entries target Final; replies/reactions are selected WOW work and do not replace the course-required rating story. |
 
 [Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
