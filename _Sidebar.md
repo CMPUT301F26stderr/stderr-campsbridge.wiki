@@ -1,5 +1,5 @@
 **[Home](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Home)**
- 
+
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
 - [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications)
@@ -34,6 +34,12 @@
 - [06 · Owner workflows](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows)
 - [07 · Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
 
-**[Development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/CONTRIBUTING.md)**
+**[Development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide)**
+
+- [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo)
 
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
+
+- [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
+- [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
+- [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
