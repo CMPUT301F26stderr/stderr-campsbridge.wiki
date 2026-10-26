@@ -37,11 +37,11 @@
 **[Development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide)**
 
 - [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo)
+- [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
 
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
 
 - [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
-- [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
 - [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
 - [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
 - [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development)

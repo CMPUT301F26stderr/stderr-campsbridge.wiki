@@ -46,6 +46,8 @@ git merge origin/main
 
 This incorporates the latest shared work into your personal branch. It preserves your existing commits. Repeat it when another PR merges and before your own PR is merged.
 
+For a helper with a prepared handoff, fetch and merge the issue's named `origin/part3/...` branch into your personal branch next. Android Studio Git > Merge provides the same operation. This supplies the unfinished function, tests, coverage and bindings; do not merge a teammate's unrelated handoff. Keep these supplied changes in your implementation PR, and do not merge it to main while its tests are red.
+
 If Git reports conflicts, read the affected files and preserve both intended changes. Consult the other author when behavior or ownership is unclear. Resolve each conflict, stage the resolved files, and run `git commit` to finish the merge. Test the combined result before pushing. Do not accept every change from one side just to remove conflict markers.
 
 ## 4. Implement, test, and commit

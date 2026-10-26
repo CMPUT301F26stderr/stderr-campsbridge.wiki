@@ -6,7 +6,10 @@ Dates below are planned merge or acceptance targets. [Issues](https://github.com
 
 One shared date axis shows baseline merges, every individual helper, all six UML packages, meetings, and acceptance dates. Each helper bar includes implementation, review, and merge; its baseline must be accepted before work starts. Bars extend to the start of the day after the final working day. Tables below identify dependencies and acceptance criteria.
 
+Green **Done** items are accepted; yellow **Ready** items have their prerequisites and handoff available. Labels include the status; use the issue links in the tables below. Colors reflect the current Project status; dates remain planned targets.
+
 ```mermaid
+%%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207"}}}%%
 gantt
     title Part 3 Halfway checkpoint
     dateFormat YYYY-MM-DD
@@ -14,9 +17,9 @@ gantt
     tickInterval 1day
     todayMarker off
     section Baseline merges - Justin
-    B0 Shared foundation            :milestone, b0, 2026-10-25, 0d
-    B1 Accounts and profiles        :milestone, b1, 2026-10-26, 0d
-    B2 Campsite setup               :milestone, b2, 2026-10-26, 0d
+    B0 Shared foundation (Done) :milestone, done, b0, 2026-10-25, 0d
+    B1 Accounts and profiles (Done) :milestone, done, b1, 2026-10-26, 0d
+    B2 Campsite setup (Done) :milestone, done, b2, 2026-10-26, 0d
     B3 Discovery                    :milestone, b3, 2026-10-27, 0d
     B4 Lotteries                    :milestone, b4, 2026-10-27, 0d
     B5 Inbox and saved reservations :milestone, b5, 2026-10-28, 0d
@@ -26,21 +29,21 @@ gantt
     B9 Administration               :milestone, b9, 2026-10-30, 0d
 
     section Helpers - Jingchao
-    H01 Display name                :h01, 2026-10-26, 2d
-    H02 Email and phone             :h02, 2026-10-27, 2d
+    H01 Display name (Ready) :active, h01, 2026-10-26, 2d
+    H02 Email and phone (Ready) :active, h02, 2026-10-27, 2d
     H20 Image text match            :h20, 2026-10-31, 1d
     H21 Image ordering              :h21, 2026-11-01, 1d
     H22 Audience account IDs        :h22, 2026-11-02, 1d
 
     section Helpers - Yan
-    H03 Availability differences    :h03, 2026-10-26, 3d
+    H03 Availability differences (Ready) :active, h03, 2026-10-26, 3d
     H09 Inbox ordering              :h09, 2026-10-29, 2d
     H17 Event type filter           :h17, 2026-10-31, 1d
     H18 Event text match            :h18, 2026-11-01, 1d
     H19 Event ordering              :h19, 2026-11-02, 1d
 
     section Helpers - Aron
-    H04 Campsite ordering           :h04, 2026-10-26, 2d
+    H04 Campsite ordering (Ready) :active, h04, 2026-10-26, 2d
     H05 Campsite text match         :h05, 2026-10-28, 2d
     H06 Guest capacity              :h06, 2026-10-29, 2d
     H15 Profile role filter         :h15, 2026-10-31, 2d
@@ -59,7 +62,7 @@ gantt
     H24 Audience ordering           :h24, 2026-11-01, 2d
 
     section UML drafts
-    U1 Accounts and session - Justin           :u1, 2026-10-26, 1d
+    U1 Accounts and session - Justin (Ready) :active, u1, 2026-10-26, 1d
     U2 Campsites and images - Jingchao :u2, after u1, 2d
     U3 Discovery and availability - Yan :u3, after u1, 3d
     U4 Lotteries - Yuduo            :u4, after u1, 3d
@@ -73,7 +76,7 @@ gantt
     S2 Full-team rehearsal          :milestone, rehearsal, 2026-11-04, 0d
     S2 Candidate review             :milestone, review, 2026-11-05, 0d
     section Acceptance
-    D1 Feedback review              :milestone, d1, 2026-10-30, 0d
+    D1 Feedback review (Ready) :milestone, active, d1, 2026-10-30, 0d
     Q2 First connected core journey :milestone, core, 2026-10-30, 0d
     All helpers merged              :milestone, helpers, 2026-11-02, 0d
     Q1 Automated checks accepted    :milestone, q1, 2026-11-03, 0d

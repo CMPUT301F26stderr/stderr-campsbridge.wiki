@@ -1,6 +1,6 @@
 ## Start an assigned helper
 
-Follow [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) for branches and PRs. Start after the issue's baseline is accepted and its handoff is supplied. The issue owns the exact contract, permitted files, test cases, example, production caller, and commands.
+Follow [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) for branches and PRs. Start after the issue's baseline is accepted and its handoff is supplied. First update your personal branch from main, then fetch and merge the prepared branch named in the issue into it. In Android Studio use Git > Fetch, then Git > Merge. Keep the supplied wiring/tests and your implementation together in the PR; never merge a handoff whose tests are still failing. The issue owns the exact contract, permitted files, test cases, example, production caller, and commands.
 
 1. Open the specified test class in Android Studio and run it using the gutter button. Confirm the documented starting failures.
 2. Implement only the permitted function body and its agreed KDoc. Keep tests, factory wiring, and coverage configuration intact.
@@ -13,20 +13,18 @@ No Firebase account, cloud records, ADB commands, or completion of another teamm
 
 ## Available examples and placeholders
 
-The debug catalogue has examples for H01–H13, covering the profile editors, owner availability, campsite ordering/search/capacity, lottery windows/participants, Inbox order/count, booking dates, and reservation category/order. Feature scaffolds and helper implementations have separate states:
+The published B1/B2 baseline supplies H01 display-name and H02 contact editors, H03 availability and H04 owner inventory. These use real feature controllers with independent local records. Each prepared handoff supplies only its assigned unfinished function, tests, coverage configuration and production/debug bindings. Later catalogue entries remain explicitly pending their baselines.
 
 | State | Meaning |
 | --- | --- |
-| Feature scaffold available | The example uses implemented feature code or the schedule validator's direct input/result panel. The assigned function may still be pending. |
-| Helper not connected | The lead has not supplied this task's function reference in the handoff. The affected action remains pending; no substitute answer runs. |
-| Assigned function connected | The handoff calls the real assigned function. Passing tests and review are still required. |
-| Example pending baseline B9 | Administration/audience example and contract are placeholders. Wait for its baseline and handoff. |
+| Feature scaffold available | The example uses the implemented feature controller. The assigned function may still be pending. |
+| Helper not connected | The baseline has no function reference for this task. Its affected action stays pending; no substitute answer runs. |
+| Assigned function connected | The prepared handoff calls the same function used by its production factory. Its unfinished body still needs implementation, passing tests and review. |
+| Example pending baseline | Wait for the feature baseline and prepared handoff named in the issue. |
 
-H14 is retired because reservation campsite filtering is already part of the list owner. It is not an unimplemented exercise. H15–H24 are assigned against B9. Their issues define the supplied-value behavior; types, compiling tests, production callers and examples remain pending the B9 handoffs.
+H14 is retired because campsite filtering is already part of its reservation list owner. H15–H24 await B9; their types, contract tests, callers and examples remain pending its handoffs.
 
-Discovery examples give unrelated predicates fixed match outcomes and retain supplied ordering. The reservation-ordering example uses literal per-record category facts. The Inbox examples supply a fixed peer ordering/count. These substitutions live only in the task host; the assigned helper itself is never replaced. Supply example data and inspect it with the task's instructions rather than assuming every fixture decision represents a completed feature.
-
-The lottery-window example calls the real validator on four explicit sets of instants. It does not save or publish a lottery. The booking-night example opens only the real dates step and exposes no reservation submission. Profile and availability saves change local sample state only. Inbox opens its supplied saved draw and updates its local receipt.
+The profile examples save only local sample state. Other helper ports may remain disconnected; completing one task never requires implementing a peer task. The shared green baseline contains the example owners; each separate handoff supplies its own initially failing tests, unfinished function, measured-source coverage and production/debug bindings. Follow the issue's branch link rather than assuming those files are already on main.
 
 ## Acceptance
 
@@ -44,19 +42,19 @@ The issue freezes its test scope before implementation. A review finding is fixe
 
 ## Local commands
 
-Each issue supplies the precise class name. For example, the text-matching handoff uses:
+Each issue supplies the precise class name. For example, the display-name handoff uses:
 
 ```bash
-nix develop --command bash ./gradlew :app:testDebugUnitTest --tests '*CampsiteTextMatchTest'
+bash ./gradlew :app:testDebugUnitTest --tests '*DisplayNameInputTest'
 ```
 
 Then run the full local suite and prepared coverage gate:
 
 ```bash
-nix develop --command bash ./gradlew :app:testDebugUnitTest :app:pureLogicCoverage
+bash ./gradlew :app:testDebugUnitTest :app:pureLogicCoverage
 ```
 
-On Windows, use `gradlew.bat` with the same task arguments. Android Studio can run the named test class without a terminal. The checked-in **Task examples** run configuration opens the debug activity directly; select `debug` before using it. A focused test run alone does not establish coverage for all classes measured by the full gate.
+The Gradle commands require your configured Android Studio JDK/SDK. Nix users may prefix them with `nix develop --command`. On Windows, use `gradlew.bat` with the same task arguments. Android Studio can run the named test class without a terminal. The checked-in **Task examples** run configuration opens the debug activity directly; select `debug` before using it. A focused test run alone does not establish coverage for all classes measured by the full gate.
 
 ## Preparing a handoff
 
@@ -64,9 +62,9 @@ The lead completes these steps before moving an assigned function to Ready:
 
 - Confirm the proposed behavior is genuinely unfinished and has a real production caller. Preserve already working behavior.
 - Refresh the isolated handoff against its accepted baseline. Include only that task's compiling stub, tests, coverage additions, and bindings; preserve previously integrated helpers.
-- In `demo/tasks/TaskExampleBindings.kt`, connect the task's actual function reference in `taskExampleBindings()`. Connect only the relevant port(s), for example `matchesText = ::matchesCampsiteText`. Its production factory must reference that same function. Do not fill peer ports to satisfy the example.
-- Keep completed peers real in production. Debug examples supply only their own documented fixed peer outcomes, so unrelated incomplete tasks do not block this handoff.
+- In `demo/tasks/TaskExampleBindings.kt`, connect the task's actual function reference in `taskExampleBindings()`. Connect only the relevant port(s), for example `parseName = ::parseDisplayName`. Its production factory must reference that same function. Do not fill peer ports to satisfy the example.
+- Preserve completed peer bindings in production when refreshing a handoff. B1/B2 examples need only their own nullable helper ports; do not connect unrelated helpers or add fallback implementations.
 - Supply the task's exact Android Studio/Gradle test entry point and visible example steps. Teammates do not edit factories, Gradle, or demo bindings.
 - Verify compilation and the documented expected test failures without merging the unfinished handoff into the shared green branch.
 
-Current shared bindings intentionally remain null. Preparing an example scaffold does not automatically refresh an isolated task branch or make its handoff ready to assign. Update the issue with the accepted baseline and handoff references before changing it to actionable work.
+On the shared baseline, helper ports remain null; each prepared handoff connects only its assigned port. H01–H04 prepared branches are refreshed against accepted B2, including the persistence operation boundaries. If work has already started, merge the issue's updated handoff into the personal branch and preserve the completed helper body; do not replace it with the supplied placeholder. Preparing an example scaffold does not automatically refresh an isolated task branch or make its handoff ready to assign. Update the issue with the accepted baseline and handoff references before changing it to actionable work.

@@ -71,6 +71,16 @@ When preparing later baselines, confirm the accepted main ancestry and review th
 
 [B0 PR #75](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/75) merged as `f00f9500c09fe4c150b516953a1095d2f0f2fa62`. Its application cutoff is `23a2fad615e3087a4e9d50c2284cc988e6466e8d`; PR head `5c8331ba17441e62bb8cfa602844a0f258ee84e2` adds the isolated emulator-runner script update. This identifies the accepted baseline when selecting later work. Consult the PR and live history for its contents and verification.
 
+## B1 publication reference
+
+[B1 PR #76](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/76) merged as `b9655fcb5679b9171bee050ca187d256e342e096`. Its application cutoff is `ee8845d`; reviewed PR head `09f163262fd3871b773625432d21f5e5956b1c80` adds the local H01/H02 example owners. [PR verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40322829991) passed every mandatory check. The separate handoffs retain unfinished parser bodies and initially failing tests; they must not merge until completed. Current publication and helper readiness belong to the live run/issues/Project.
+
+## B2 publication reference
+
+[B2 PR #77](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/77) merged as `5bcb027fb8d1f50bcaf9265dcd8726593b3e6694` from reviewed head `36d322c11ccb779be8d44cf4868e77124c4df34e`. It publishes campsite setup from application cutoff `53eb750` and the persistence cleanup. [PR verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40334607244) passed every mandatory check; the separate [configured Maps verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40334623755/job/121613418806) passed real SDK interactions. Lottery configuration, membership, draws and cancellation have explicit operation owners; initial removal authorization is separate from recorded cleanup processing. Rules preserve the permission contract and coordinated writes, dispatch operations explicitly and reuse relevant snapshots. The existing schema and public repository interfaces are unchanged.
+
+Rules output, Kotlin integration output, the Firestore emulator log and evaluator reports are uploaded by the Firebase CI job. Expression-budget exhaustion fails verification even if an expected-denial assertion passed. H01–H04 use refreshed handoff branches; each issue supplies its branch and current starting-test evidence. The ongoing lead development branch receives this accepted refactor separately; do not assume unrelated later baselines already contain it.
+
 ## Updating the Wiki
 
 Clone the separate Wiki Git repository, or pull an existing clean clone with `git pull --ff-only`. Edit only the relevant Markdown pages, inspect the diff, commit, and push `master`. If another editor pushes first, integrate their changes before retrying; do not overwrite their work.
