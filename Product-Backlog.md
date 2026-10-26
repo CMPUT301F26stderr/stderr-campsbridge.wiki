@@ -1,4 +1,4 @@
-Use [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) and [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) for assignments, dates, and progress. The pages below record agreed feature behavior; accepting a planning task does not mean the feature is implemented.
+Use [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) and [Project Part 3](https://github.com/orgs/CMPUT301F26stderr/projects/3) for assignments, dates, and progress. The pages below record agreed feature behavior; accepting a planning task does not mean the feature is implemented.
 
 ## Backlog conventions
 

@@ -4,17 +4,19 @@ Start here when taking an assigned issue. Use the [Development guide](https://gi
 
 `main` is the team's shared integration branch. Each member keeps a personal Part 3 branch named `part3/<name>`, such as `part3/justin` or `part3/yuduo`. Create it from the latest `main` and open pull requests into `main`. Everyone uses the same repository; a separate GitHub fork is unnecessary.
 
+Only @by-justin updates `main` and merges pull requests into it. Members push their personal branches, resolve checks/review, and request integration from the lead. The [main update restriction](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/25846677) permits only the one-member `code_review` team.
+
 Keep one focused pull request open per personal branch. Every push to that branch becomes part of its open PR. Finish that PR before starting unrelated work there. Coordinate a temporary task branch with the lead when work needs a separate PR.
 
 Commit with your own Git identity. Push to your own branch and keep it after merging. Coordinate changes to shared files or interfaces with their owners before editing them.
 
 ## 1. Read the issue
 
-- Confirm that you are the assignee and move the issue to **In Progress** in the [Project](https://github.com/orgs/CMPUT301F26stderr/projects/2).
+- Confirm that you are the assignee and check native dependencies and the readiness checklist. Helper work starts after its baseline and handoff are accepted. Move ready work to **In Progress** in the [Project](https://github.com/orgs/CMPUT301F26stderr/projects/3).
 - Read the permitted files, function contract, completed example, acceptance criteria, and exact test command. Ask questions in the issue before changing an unclear contract.
 - Check that the task's scaffold and tests are available on `main`. If the issue specifies additional setup or a prepared task branch, follow those instructions. Do not start from the lead's unfinished development branch by default.
 
-For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
+Use [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development) for the local example and acceptance workflow. For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
 
 ## 2. Create your branch once
 
@@ -92,9 +94,9 @@ Complete the PR template:
 
 For an issue assigned by another person, replace the template's `Closes #...` line with **`Refs #123`**, using the actual issue number. The repository automatically reopens issues closed by someone other than their original author. The author reviews the accepted result and closes the issue. Use a closing keyword only when you are the original issue author and intend the merge to close it.
 
-Keep the issue **In Progress** during review and add the PR link to it. The Project currently has **Todo**, **In Progress**, and **Done** statuses.
+Move the issue to **In Review** and add the PR link. The Project uses **Todo**, **Ready**, **Blocked**, **In Progress**, **In Review**, and **Done**. Dependency links record prerequisites; they do not enforce PR merge rules. Check readiness before starting a helper and keep blocked handoffs explicit.
 
-## 6. Resolve blockers and merge
+## 6. Resolve blockers and request merging
 
 The active `main` ruleset requires:
 
@@ -103,7 +105,7 @@ The active `main` ruleset requires:
 - Resolved review conversations.
 - An up-to-date branch and a successful **CI ready** check.
 
-These are the normal contributor requirements. Configured bypass permissions are an exception, not the team workflow.
+These are the normal contributor requirements. For a self-authored lead PR, @by-justin uses the existing review bypass only after every mandatory check succeeds on the final head. This exception does not provide an approving review and can also bypass checks, so successful verification must be confirmed first. The [GitHub operations reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations#main-and-merge-policy) gives the guarded merge command. Teammate PRs continue to require the normal review.
 
 | GitHub reports | What to do |
 | --- | --- |
@@ -114,11 +116,11 @@ These are the normal contributor requirements. Configured bypass permissions are
 | Changes requested or a conversation is unresolved | Address the feedback, reply in the review thread, and request review again. |
 | Approval was dismissed after a push | Request approval of the updated revision. |
 
-`CI ready` requires all mandatory verification jobs to succeed. The current `main` workflow includes **Repository checks**, **Pre-commit checks**, **Android checks**, and **Firebase contracts**. PRs introducing **Android UI checks** also include that job in the gate. Use the checks listed on the PR to inspect its results.
+`CI ready` requires all mandatory verification jobs to succeed: **Repository checks**, **Pre-commit checks**, **Android checks**, **Firebase contracts**, and **Android UI checks**. Use the checks listed on the PR to inspect its results. Post-merge APK and site publication have their own job results and must be checked separately.
 
 New pushes update the same PR and trigger CI again. Repeat fixes and review until the updated revision passes. Do not disable checks, skip required tests, or remove assertions to make the PR mergeable.
 
-When the work is approved and GitHub allows merging, use **Create a merge commit**. Keep the personal branch. Merge commits preserve shared ancestry for later PRs from that branch; squash merging is reserved for temporary branches that will be deleted after their PR.
+When the work is approved and required checks pass, request merging from @by-justin. The lead uses **Create a merge commit** and keeps the personal branch. Merge commits preserve shared ancestry for later PRs from that branch; squash merging is reserved for temporary branches that will be deleted after their PR.
 
 After the merge, post the PR link and verification results in the issue and ask its original author to accept and close it. Move the Project item to **Done** after acceptance. Completion includes the behavior, verification, review, merged code, and affected documentation.
 

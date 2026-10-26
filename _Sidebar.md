@@ -41,5 +41,8 @@
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
 
 - [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
+- [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
 - [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
 - [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
+- [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development)
+- [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages)

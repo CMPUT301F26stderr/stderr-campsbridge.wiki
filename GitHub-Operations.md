@@ -1,0 +1,78 @@
+Use this reference for repository administration, baseline publication, and issue maintenance. [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) owns the contributor workflow; [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development) owns helper handoffs. Read live GitHub state before making changes; local exports and temporary files are not authoritative.
+
+## Locations
+
+| Resource | Location / identifier |
+| --- | --- |
+| Repository | `CMPUT301F26stderr/stderr-campsbridge`; SSH `git@github.com:CMPUT301F26stderr/stderr-campsbridge.git` |
+| Wiki Git repository | `git@github.com:CMPUT301F26stderr/stderr-campsbridge.wiki.git`; branch `master` |
+| Current tracker | [Project Part 3](https://github.com/orgs/CMPUT301F26stderr/projects/3); organization Project number `3`; node ID `PVT_kwDOE9SFmc4BouBr` |
+| Earlier deliverables | [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) |
+| Verification and publication | [CI workflow](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/workflows/ci.yml) |
+| Installable build | [Beta APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk); [release details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/tag/beta) |
+| Review/check rules | [collab ruleset](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/24857136), ID `24857136` |
+| Main update restriction | [main updates ruleset](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/25846677), ID `25846677` |
+
+## Inspect before editing
+
+These commands read current state without changing the checkout:
+
+```bash
+gh auth status
+gh repo view CMPUT301F26stderr/stderr-campsbridge
+gh project view 3 --owner CMPUT301F26stderr --format json
+gh project field-list 3 --owner CMPUT301F26stderr --format json
+gh project item-list 3 --owner CMPUT301F26stderr --limit 100 --format json
+gh run list --repo CMPUT301F26stderr/stderr-campsbridge --workflow ci.yml --limit 5
+```
+
+Projects uses the current Projects API: use `gh project` or GraphQL `projectV2`, not the classic-project REST endpoints. Obtain field, option, and item IDs from the current Project rather than relying on a temporary manifest. Paginate when a result exceeds the requested limit.
+
+Inspect the target issue or PR before editing it. Change only requested fields, preserve unrelated content and metadata, then read the result back. For multiline issue/PR bodies, write Markdown to a file and use `--body-file`; avoid shell interpolation of prose. Edit existing issues instead of recreating them and breaking links.
+
+## Issue map and dependencies
+
+| Plan identifiers | Issues |
+| --- | --- |
+| B0 through B9: feature baselines | [#25](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/25) through [#34](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/34) |
+| H01 through H13: helper implementations | [#35](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/35) through [#47](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/47) |
+| H15 through H24: administration helpers | [#48](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/48) through [#57](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/57); H14 is retired |
+| U1 through U6: UML packages | [#58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58) through [#63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63) |
+| Q1/Q2: verification | [#64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64), [#65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) |
+| D1 through D5: documentation | [#66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66) through [#70](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/70) |
+| S1/S2: sprint records | [#71](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/71), [#72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) |
+| R1/R2: release preparation | [#73](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/73), [#74](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/74) |
+
+Current assignees, dates, status, and dependencies belong to the issues and Project. The Project has All work, Code, UML, and Deliverables views. **Todo** is unstarted work, **Blocked** has an unmet prerequisite, **Ready** has its prerequisites and handoff available, **In Progress** is active work, **In Review** awaits acceptance, and **Done** is accepted work.
+
+Native blocked-by relationships and Project status are separate. Read or update dependencies explicitly; a body link alone does not create a dependency, and GitHub does not enforce issue dependencies as PR merge rules. Accepting a baseline does not automatically make every helper Ready: its permitted file, runnable contract tests, production binding, and local example must also be available. Keep peer helpers independent.
+
+Helper issues give a beginner-readable function contract, examples, direct file/test links, and Android Studio test steps. Teammates need no Nix setup or factory/coverage changes for the assigned function. UML issues describe associations, multiplicity, navigability, lifecycle ownership, inheritance, and interface implementation using the lecture notation; avoid generic dashed uses-dependency arrows. Each issue owns its exact assignment.
+
+## Main and merge policy
+
+Only `by-justin` integrates PRs into `main`. The `code_review` team, ID `20034844`, has only `by-justin` and supplies the bypass for both rulesets. Organization ownership remains unchanged. Recheck the rulesets and team membership if permissions behave differently.
+
+Normal contributor PRs require review, resolved conversations, an up-to-date branch, and **CI ready**. Use **Create a merge commit** for the long-lived `part3/<name>` branches so later PRs preserve ancestry. Keep those branches after merging.
+
+For a self-authored lead PR, GitHub cannot supply self-approval. After confirming every mandatory check succeeded on the exact head, the lead can use the configured exception:
+
+```bash
+gh pr merge PR_NUMBER --repo CMPUT301F26stderr/stderr-campsbridge --merge --admin --match-head-commit HEAD_SHA
+```
+
+Replace both placeholders with the reviewed PR number and full head SHA. `--admin` may bypass checks as well as review; it is not a substitute for verifying successful CI. Do not remove the team's review requirement to merge a lead PR, and do not force-push `main`.
+
+Mandatory verification comprises Repository checks, Pre-commit checks, Android checks, Firebase contracts, Android UI checks, and the aggregate CI ready gate. Check the post-merge workflow separately: successful PR verification does not establish that APK/site publication succeeded.
+
+When preparing later baselines, confirm the accepted main ancestry and review the complete PR diff. Include the intended baseline and necessary CI changes without unintentionally including later features. Coordinate checkout changes with anyone using the shared working directory.
+
+## B0 publication reference
+
+[B0 PR #75](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/75) merged as `f00f9500c09fe4c150b516953a1095d2f0f2fa62`. Its application cutoff is `23a2fad615e3087a4e9d50c2284cc988e6466e8d`; PR head `5c8331ba17441e62bb8cfa602844a0f258ee84e2` adds the isolated emulator-runner script update. This identifies the accepted baseline when selecting later work. Consult the PR and live history for its contents and verification.
+
+## Updating the Wiki
+
+Clone the separate Wiki Git repository, or pull an existing clean clone with `git pull --ff-only`. Edit only the relevant Markdown pages, inspect the diff, commit, and push `master`. If another editor pushes first, integrate their changes before retrying; do not overwrite their work.
+
+The filename supplies the page title, so omit a duplicate top-level heading. Keep the custom `_Sidebar.md` and the [Team resources](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow) links current. Put schedules, team instructions, and design guidance in the Wiki; executable configuration stays in the application repository.
