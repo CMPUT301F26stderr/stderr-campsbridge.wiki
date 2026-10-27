@@ -1,6 +1,8 @@
 Each member produces two focused UML class diagrams: **A. Domain and persistence** and **B. UI and control**. Reuse the existing [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards), [persistence contract](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/firebase/SCHEMA.md), [code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md), and [screen references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes).
 
-Justin prepares U1 first as the example. Other packages follow its notation and level of detail. Draft against agreed interfaces and models; compare the final diagrams with accepted baselines on November 4. A draft's prerequisite is U1's example, not completion of every helper in the feature.
+Follow [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the agreed lecture-only symbols and reusable draw.io XML. The accepted diagrams use that shared drawing style.
+
+The accepted [U1 diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams) are the example. Other packages follow their notation and level of detail. Draft against agreed interfaces and models; compare the final diagrams with accepted baselines on November 4. A draft's prerequisite is U1's example, not completion of every helper in the feature.
 
 ## Common deliverable
 
@@ -9,7 +11,7 @@ Justin prepares U1 first as the example. Other packages follow its notation and 
 | A. Domain and persistence | Named entities/value objects, key typed fields, relationships/cardinalities, repository interfaces and important operations. Add concise notes mapping identities/attachments to Firestore or Storage. Kotlin repositories run in the Android app; do not invent a separate Kotlin server. |
 | B. UI and control | Named ViewModels/controllers, UI state and drafts, dependency direction, and important action methods. Annotate which existing screen functions consume state and callbacks. A composable function is not a Kotlin class. |
 | Visual UI references | Link the relevant existing mockups and transitions beside B. Redraw only when delivered behavior differs; no second collection of screen illustrations is needed. |
-| Submission | Editable diagram source plus a readable export on the Wiki, short ownership notes, and links to referenced requirements. Update related CRC responsibilities if the design changed. |
+| Submission | Edit your own package page(s) in the [shared Drive document](https://drive.google.com/file/d/18iuiRlERX8_84ta_s8cR4LOujFr72Gfo/view?usp=drive_link) using your `@ualberta.ca` Google account. Save the file, attach SVG exports of A and B to your issue, and tag @by-justin for review. Accepted exports appear on the [UML diagrams page](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams). Update related CRC responsibilities if the design changed. |
 
 Show useful attributes and operations rather than every generated getter, utility, or Compose element. Keep each class's full definition in one owning package; other diagrams use a labelled reference. Use the lecture notation for association, navigability, composition/whole-part decomposition, weak aggregation, inheritance, and interface implementation. Describe multiplicities and lifecycle ownership in words as specified in each issue. A method parameter or result type does not require a separate relationship; do not add generic dashed uses-dependency arrows. Distinguish stored facts, derived values, and local drafts. Do not draw independent documents for embedded reservation payment or historical booking values.
 
@@ -37,141 +39,14 @@ Show useful attributes and operations rather than every generated getter, utilit
 
 Only the agreed Halfway subset is included. Final-only messaging, removal and history controls in reference illustrations do not become Part 3 deliverables.
 
-## U1 example: domain and persistence
+## Shared editing and review
 
-These examples show selected relationships. [U1 #58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58) specifies the complete assignment, including inheritance and interface implementation. Enum-valued attributes stay in class compartments; method input/output types do not create additional associations.
-
-```mermaid
-classDiagram
-    class Account {
-        +String id
-        +String name
-        +String? email
-        +String? phone
-        +Set~Role~ roles
-        +Preferences preferences
-        +AccountSettings settings
-    }
-    class Role {
-        <<enumeration>>
-        ENTRANT
-        OWNER
-        ADMIN
-    }
-    class Preferences {
-        +Set~String~ tags
-        +Set~String~ amenities
-    }
-    class AccountSettings {
-        +Boolean notificationsEnabled
-    }
-    class ProfileUpdate {
-        +String name
-        +String? email
-        +String? phone
-    }
-    class AccountRepository {
-        <<interface>>
-        +get(id) Account?
-        +observe(id) Flow
-        +create(id, profile) Account
-        +updateProfile(id, profile)
-        +enableOwner(id)
-    }
-    class IdentityProvider {
-        <<interface>>
-        +establishIdentity() String
-    }
-    class LocalAccountProgress {
-        +SetupProgress setup
-        +Role? workspace
-    }
-    class LocalAppPreferences {
-        <<interface>>
-        +observe(accountId) Flow
-        +setSetupProgress(accountId, progress)
-        +setWorkspace(accountId, workspace)
-    }
-    Account "1" *-- "1" Preferences
-    Account "1" *-- "1" AccountSettings
-    note for Account "Shared profile document. Roles are capabilities and may coexist. Photo attachment is owned by U2."
-    note for AccountSettings "Selected alert field shown. Existing stored theme fields remain in the model; configuration screens are outside Halfway scope."
-    note for IdentityProvider "Returns an installation-linked account ID. Account loading belongs to AccountRepository."
-    note for ProfileUpdate "Name/contact payload passed to AccountRepository; unrelated account fields are retained."
-    note for LocalAccountProgress "Installation-local progress, separate from Firestore account facts. Workspace selection does not grant a role."
-```
-
-## U1 example: UI and control
-
-```mermaid
-classDiagram
-    class AppViewModel {
-        +StateFlow state
-        +retry()
-        +selectWorkspace(role)
-    }
-    class SessionState {
-        <<sealed interface>>
-        Initializing
-        SetupRequired
-        Ready
-        Unavailable
-        Failure
-    }
-    class OnboardingViewModel {
-        +StateFlow state
-        +chooseIntent(role)
-        +editName(value)
-        +next()
-        +back()
-    }
-    class OnboardingUiState
-    class ProfileViewModel {
-        +StateFlow state
-        +beginPersonalEdit()
-        +beginContactEdit()
-        +saveName()
-        +saveContacts()
-        +enableOwner()
-    }
-    class ProfileUiState
-    class PersonalDetailsDraft {
-        +String nameText
-    }
-    class ContactDetailsDraft {
-        +String emailText
-        +String phoneText
-    }
-    class AccountRepository {
-        <<interface>>
-    }
-    class IdentityProvider {
-        <<interface>>
-    }
-    class LocalAppPreferences {
-        <<interface>>
-    }
-    class ImageSlotController {
-        <<U2 reference>>
-    }
-    AppViewModel --> SessionState : exposes
-    AppViewModel "0..*" --> "1" IdentityProvider : retains
-    AppViewModel "0..*" --> "1" AccountRepository : retains
-    AppViewModel "0..*" --> "1" LocalAppPreferences : retains
-    OnboardingViewModel --> OnboardingUiState : exposes
-    OnboardingViewModel "0..*" --> "1" AccountRepository : retains
-    OnboardingViewModel "0..*" --> "1" LocalAppPreferences : retains
-    ProfileViewModel --> ProfileUiState : exposes
-    ProfileViewModel "1" --> "0..1" PersonalDetailsDraft : retains local input
-    ProfileViewModel "1" --> "0..1" ContactDetailsDraft : retains local input
-    ProfileViewModel "0..*" --> "1" AccountRepository : retains
-    ProfileViewModel "1" *-- "1" ImageSlotController : manages lifecycle
-    note for SessionState "AppRoot observes root state; registered routes connect owners to screen functions."
-    note for OnboardingUiState "Onboarding steps receive state/callbacks. Name validation is an explicit injected helper."
-    note for ProfileUiState "ProfileDetailsScreen and ContactDetailsScreen receive state/callbacks. Saving runs only on an explicit action."
-```
-
-UI reference: [onboarding and account screens](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account). Class/interface names and selected methods follow the account/session ownership boundary. The final reconciliation adds material contract changes and removes stale planned types.
+1. Sign in with your **`@ualberta.ca` Google account** and open the [shared UML draw.io document](https://drive.google.com/file/d/18iuiRlERX8_84ta_s8cR4LOujFr72Gfo/view?usp=drive_link) through Google Drive.
+2. Edit only your own package page(s), labelled U1 through U6. If your package has no page yet, add one clearly labelled with its package identifier. Keep A and B clearly identified, and preserve the other packages.
+3. Follow the accepted [U1 example](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams) and [lecture notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation). Use horizontal and vertical connectors, aligned groups, and readable labels.
+4. Save back to the shared Drive file and confirm the changes are saved. Export A and B as separate readable SVG files.
+5. Attach both SVGs to your issue, include the shared Drive link and page name(s), and tag **@by-justin** for review. Keep the issue open until acceptance; apply corrections in your own page(s) and attach updated exports.
+6. Accepted diagrams are published on the [UML diagrams page](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams).
 
 ## Review checklist
 

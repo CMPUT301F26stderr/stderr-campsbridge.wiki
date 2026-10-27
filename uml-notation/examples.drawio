@@ -1,0 +1,411 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Class box" id="01-class">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="01-class-class" value="Campsite" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="60" width="220" height="32" />
+        </mxCell>
+        <mxCell id="01-class-detail" value="Campsite" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="380" y="60" width="220" height="92" />
+        </mxCell>
+        <mxCell id="01-class-detail-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="01-class-detail">
+          <mxGeometry as="geometry" y="32" width="220" height="30" />
+        </mxCell>
+        <mxCell id="01-class-detail-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="01-class-detail">
+          <mxGeometry as="geometry" y="62" width="220" height="30" />
+        </mxCell>
+        <mxCell id="01-class-detail-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="01-class-detail">
+          <mxGeometry as="geometry" y="62" width="220" height="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Attributes, operations and visibility" id="02-members">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="02-members-frame" value="Frame" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="50" width="500" height="156" />
+        </mxCell>
+        <mxCell id="02-members-frame-attributes" value="- x: Int&lt;br&gt;- y: Int" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="02-members-frame">
+          <mxGeometry as="geometry" y="32" width="500" height="52" />
+        </mxCell>
+        <mxCell id="02-members-frame-operations" value="+ Frame(name: String, x: Int, y: Int)&lt;br&gt;+ moveTo(x: Int, y: Int): Unit&lt;br&gt;# drawText(text: String): Unit" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="02-members-frame">
+          <mxGeometry as="geometry" y="84" width="500" height="72" />
+        </mxCell>
+        <mxCell id="02-members-frame-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="02-members-frame">
+          <mxGeometry as="geometry" y="84" width="500" height="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Association and multiplicity" id="03-association">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="03-association-food" value="Food" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="03-association-food-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="03-association-food">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="03-association-food-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="03-association-food">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="03-association-food-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="03-association-food">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="03-association-wine" value="Wine" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="03-association-wine-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="03-association-wine">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="03-association-wine-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="03-association-wine">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="03-association-wine-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="03-association-wine">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="03-association-edge1" value="goes well with" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="03-association-food" target="03-association-wine">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="03-association-edge1-source" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="03-association-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="03-association-edge1-target" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="03-association-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="One-way navigability" id="04-navigability">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="04-navigability-a" value="ClassA" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="04-navigability-a-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="04-navigability-a">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="04-navigability-a-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="04-navigability-a">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="04-navigability-a-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="04-navigability-a">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="04-navigability-b" value="ClassB" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="04-navigability-b-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="04-navigability-b">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="04-navigability-b-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="04-navigability-b">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="04-navigability-b-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="04-navigability-b">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="04-navigability-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=none;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="04-navigability-a" target="04-navigability-b">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="04-navigability-edge1-source" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="04-navigability-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="04-navigability-edge1-target" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="04-navigability-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Explicit two-way navigability" id="05-two-way">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="05-two-way-a" value="ClassA" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="05-two-way-a-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="05-two-way-a">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="05-two-way-a-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="05-two-way-a">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="05-two-way-a-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="05-two-way-a">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="05-two-way-b" value="ClassB" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="05-two-way-b-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="05-two-way-b">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="05-two-way-b-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="05-two-way-b">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="05-two-way-b-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="05-two-way-b">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="05-two-way-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=open;startFill=0;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="05-two-way-a" target="05-two-way-b">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="05-two-way-edge1-source" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="05-two-way-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="05-two-way-edge1-target" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="05-two-way-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Aggregation with a variable number of parts" id="06-aggregation">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="06-aggregation-section" value="Section" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="06-aggregation-section-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="06-aggregation-section">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="06-aggregation-section-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="06-aggregation-section">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="06-aggregation-section-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="06-aggregation-section">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="06-aggregation-student" value="Student" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="06-aggregation-student-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="06-aggregation-student">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="06-aggregation-student-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="06-aggregation-student">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="06-aggregation-student-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="06-aggregation-student">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="06-aggregation-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=diamond;startFill=0;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="06-aggregation-section" target="06-aggregation-student">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="06-aggregation-edge1-source" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="06-aggregation-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="06-aggregation-edge1-target" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="06-aggregation-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Aggregation with a fixed number of parts" id="07-fixed-aggregation">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="07-fixed-aggregation-frame" value="Frame" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-frame-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="07-fixed-aggregation-frame">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-frame-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="07-fixed-aggregation-frame">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-frame-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="07-fixed-aggregation-frame">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-size" value="Size" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-size-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="07-fixed-aggregation-size">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-size-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="07-fixed-aggregation-size">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-size-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="07-fixed-aggregation-size">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=diamond;startFill=0;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="07-fixed-aggregation-frame" target="07-fixed-aggregation-size">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-edge1-source" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="07-fixed-aggregation-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="07-fixed-aggregation-edge1-target" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="07-fixed-aggregation-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Composition" id="08-composition">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="08-composition-circle" value="Circle" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="08-composition-circle-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="08-composition-circle">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="08-composition-circle-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="08-composition-circle">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="08-composition-circle-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="08-composition-circle">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="08-composition-point" value="Point" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="70" width="170" height="92" />
+        </mxCell>
+        <mxCell id="08-composition-point-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="08-composition-point">
+          <mxGeometry as="geometry" y="32" width="170" height="30" />
+        </mxCell>
+        <mxCell id="08-composition-point-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="08-composition-point">
+          <mxGeometry as="geometry" y="62" width="170" height="30" />
+        </mxCell>
+        <mxCell id="08-composition-point-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="08-composition-point">
+          <mxGeometry as="geometry" y="62" width="170" height="1" />
+        </mxCell>
+        <mxCell id="08-composition-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=diamond;startFill=1;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="08-composition-circle" target="08-composition-point">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="08-composition-edge1-source" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="08-composition-edge1">
+          <mxGeometry as="geometry" x="-1" relative="1">
+            <mxPoint as="offset" x="30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="08-composition-edge1-target" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=14;fontColor=#000000;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="08-composition-edge1">
+          <mxGeometry as="geometry" x="1" relative="1">
+            <mxPoint as="offset" x="-30" y="-18" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Implementation inheritance" id="09-inheritance">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="09-inheritance-base" value="Shape" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="140" y="40" width="220" height="92" />
+        </mxCell>
+        <mxCell id="09-inheritance-base-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="09-inheritance-base">
+          <mxGeometry as="geometry" y="32" width="220" height="30" />
+        </mxCell>
+        <mxCell id="09-inheritance-base-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="09-inheritance-base">
+          <mxGeometry as="geometry" y="62" width="220" height="30" />
+        </mxCell>
+        <mxCell id="09-inheritance-base-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="09-inheritance-base">
+          <mxGeometry as="geometry" y="62" width="220" height="1" />
+        </mxCell>
+        <mxCell id="09-inheritance-sub" value="Circle" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="140" y="240" width="220" height="92" />
+        </mxCell>
+        <mxCell id="09-inheritance-sub-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="09-inheritance-sub">
+          <mxGeometry as="geometry" y="32" width="220" height="30" />
+        </mxCell>
+        <mxCell id="09-inheritance-sub-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="09-inheritance-sub">
+          <mxGeometry as="geometry" y="62" width="220" height="30" />
+        </mxCell>
+        <mxCell id="09-inheritance-sub-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="09-inheritance-sub">
+          <mxGeometry as="geometry" y="62" width="220" height="1" />
+        </mxCell>
+        <mxCell id="09-inheritance-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=none;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="09-inheritance-sub" target="09-inheritance-base">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Boxed interface and implementation" id="10-interface">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="10-interface-contract" value="«interface»&lt;br&gt;Cloneable" style="swimlane;html=1;startSize=52;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="40" width="290" height="114" />
+        </mxCell>
+        <mxCell id="10-interface-contract-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="10-interface-contract">
+          <mxGeometry as="geometry" y="52" width="290" height="30" />
+        </mxCell>
+        <mxCell id="10-interface-contract-operations" value="+ clone(): Cloneable" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="10-interface-contract">
+          <mxGeometry as="geometry" y="82" width="290" height="32" />
+        </mxCell>
+        <mxCell id="10-interface-contract-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="10-interface-contract">
+          <mxGeometry as="geometry" y="82" width="290" height="1" />
+        </mxCell>
+        <mxCell id="10-interface-impl" value="Color" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="280" width="290" height="94" />
+        </mxCell>
+        <mxCell id="10-interface-impl-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="10-interface-impl">
+          <mxGeometry as="geometry" y="32" width="290" height="30" />
+        </mxCell>
+        <mxCell id="10-interface-impl-operations" value="+ clone(): Cloneable" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="10-interface-impl">
+          <mxGeometry as="geometry" y="62" width="290" height="32" />
+        </mxCell>
+        <mxCell id="10-interface-impl-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="10-interface-impl">
+          <mxGeometry as="geometry" y="62" width="290" height="1" />
+        </mxCell>
+        <mxCell id="10-interface-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=none;endArrow=block;endFill=0;dashed=1;dashPattern=6 4;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="10-interface-impl" target="10-interface-contract">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Compact interface notation" id="11-lollipop">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="11-lollipop-impl" value="Color" style="swimlane;html=1;startSize=32;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="180" width="220" height="92" />
+        </mxCell>
+        <mxCell id="11-lollipop-impl-attributes" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="11-lollipop-impl">
+          <mxGeometry as="geometry" y="32" width="220" height="30" />
+        </mxCell>
+        <mxCell id="11-lollipop-impl-operations" value="" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Arial;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;whiteSpace=wrap;overflow=hidden;connectable=0;" vertex="1" parent="11-lollipop-impl">
+          <mxGeometry as="geometry" y="62" width="220" height="30" />
+        </mxCell>
+        <mxCell id="11-lollipop-impl-divider" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;fillColor=none;html=1;connectable=0;" vertex="1" parent="11-lollipop-impl">
+          <mxGeometry as="geometry" y="62" width="220" height="1" />
+        </mxCell>
+        <mxCell id="11-lollipop-interface" value="Cloneable" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#000000;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="60" width="40" height="40" />
+        </mxCell>
+        <mxCell id="11-lollipop-edge1" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=14;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=6;startSize=14;endSize=14;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="11-lollipop-impl" target="11-lollipop-interface">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

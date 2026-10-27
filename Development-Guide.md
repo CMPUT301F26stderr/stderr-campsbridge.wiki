@@ -4,6 +4,10 @@ Follow the [README getting-started instructions](https://github.com/CMPUT301F26s
 
 Use [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) for issue ownership, personal branches, reviews, merging, and synchronization. See [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo) for verification commands and test ownership.
 
+## UML diagrams
+
+Use [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the shared lecture-based style, visual examples and expandable draw.io XML templates. [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) defines the diagram scopes and deliverables.
+
 ## Install local hooks
 
 Run `nix develop` to enter the development shell. It includes pre-commit, Python, Go, Java, Gitleaks, and ktlint 1.8.0. The formatter and hooks use the shared `.editorconfig`: four-space indentation, a 100-character column limit, and expression bodies on a separate line. Pre-commit manages its own hook environments, so the first installation still downloads their dependencies.

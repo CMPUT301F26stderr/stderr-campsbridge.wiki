@@ -62,12 +62,12 @@ gantt
     H24 Audience ordering           :h24, 2026-11-01, 2d
 
     section UML drafts
-    U1 Accounts and session - Justin (Ready) :active, u1, 2026-10-26, 1d
-    U2 Campsites and images - Jingchao :u2, after u1, 2d
-    U3 Discovery and availability - Yan :u3, after u1, 3d
-    U4 Lotteries - Yuduo            :u4, after u1, 3d
-    U5 Booking and payments - Aron  :u5, after u1, 4d
-    U6 Notifications and admin - Jixin :u6, after u1, 4d
+    U1 Accounts and session - Justin (Done) :done, u1, 2026-10-26, 1d
+    U2 Campsites and images - Jingchao (Ready) :active, u2, after u1, 2d
+    U3 Discovery and availability - Yan (Ready) :active, u3, after u1, 3d
+    U4 Lotteries - Yuduo (Ready) :active, u4, after u1, 3d
+    U5 Booking and payments - Aron (Ready) :active, u5, after u1, 4d
+    U6 Notifications and admin - Jixin (Ready) :active, u6, after u1, 4d
 
     section Meetings
     S1 Sprint planning              :milestone, plan1, 2026-10-28, 0d

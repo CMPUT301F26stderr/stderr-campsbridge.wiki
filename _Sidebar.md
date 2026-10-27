@@ -8,6 +8,7 @@
   - [Part 2 TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback)
   - [Part 3 requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-3-Requirements)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
+- [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
 
 **[Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)**
@@ -38,6 +39,7 @@
 
 - [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo)
 - [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
+- [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
 
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
 
