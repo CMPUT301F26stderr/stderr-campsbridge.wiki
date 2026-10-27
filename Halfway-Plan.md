@@ -8,7 +8,7 @@ One shared date axis shows baseline merges, every individual helper, all six UML
 
 Green **Done** items are accepted; yellow **Ready** items have their prerequisites and, for helpers, their handoff available. **Handoff pending** means the baseline is accepted but the prepared task branch is still required. Labels include the status; use the issue links in the tables below. Colors reflect the current Project status; dates remain planned targets.
 
-[B3 #28](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/28) and [B4 #29](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/29) are accepted through [PR #81](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/81) and [PR #82](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/82), with [integrated verification and publication](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40516343100) complete. B5 is Ready; B6 still depends on B5. H05–H08 have cleared their baseline dependencies and await prepared handoffs.
+[B3 #28](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/28) and [B4 #29](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/29) are accepted through [PR #81](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/81) and [PR #82](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/82), with [integrated verification and publication](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40516343100) complete. B5 and B6 are accepted through [PR #85](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/85) and [PR #86](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/86), including their post-merge APK/site publication. B7, B8 and B9 are Ready. H05/H06/H08 retain their published handoffs; H09/H10/H11 are Ready with new independent handoffs based on accepted B6. Each issue links its exact branch, tests and local example. H01/H04/H07 remain integrated.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207"}}}%%
@@ -24,11 +24,11 @@ gantt
     B2 Campsite setup (Done) :milestone, done, b2, 2026-10-26, 0d
     B3 Discovery (Done) :milestone, done, b3, 2026-10-27, 0d
     B4 Lotteries (Done) :milestone, done, b4, 2026-10-27, 0d
-    B5 Inbox and saved reservations (Ready) :milestone, active, b5, 2026-10-28, 0d
-    B6 Booking                      :milestone, b6, 2026-10-28, 0d
-    B7 Reservation management       :milestone, b7, 2026-10-29, 0d
-    B8 Alerts                       :milestone, b8, 2026-10-29, 0d
-    B9 Administration               :milestone, b9, 2026-10-30, 0d
+    B5 Inbox and saved reservations (Done) :milestone, done, b5, 2026-10-28, 0d
+    B6 Booking (Done) :milestone, done, b6, 2026-10-28, 0d
+    B7 Reservation management (Ready) :milestone, active, b7, 2026-10-29, 0d
+    B8 Alerts (Ready) :milestone, active, b8, 2026-10-29, 0d
+    B9 Administration (Ready) :milestone, active, b9, 2026-10-30, 0d
 
     section Helpers - Jingchao
     H01 Display name (Done) :done, h01, 2026-10-26, 2d
@@ -39,27 +39,27 @@ gantt
 
     section Helpers - Yan
     H03 Availability differences (Ready) :active, h03, 2026-10-26, 3d
-    H09 Inbox ordering              :h09, 2026-10-29, 2d
+    H09 Inbox ordering (Ready) :active, h09, 2026-10-29, 2d
     H17 Event type filter           :h17, 2026-10-31, 1d
     H18 Event text match            :h18, 2026-11-01, 1d
     H19 Event ordering              :h19, 2026-11-02, 1d
 
     section Helpers - Aron
     H04 Campsite ordering (Done) :done, h04, 2026-10-26, 2d
-    H05 Campsite text match (Handoff pending) :h05, 2026-10-28, 2d
-    H06 Guest capacity (Handoff pending) :h06, 2026-10-29, 2d
+    H05 Campsite text match (Ready) :active, h05, 2026-10-28, 2d
+    H06 Guest capacity (Ready) :active, h06, 2026-10-29, 2d
     H15 Profile role filter         :h15, 2026-10-31, 2d
     H16 Profile text match          :h16, 2026-11-01, 2d
 
     section Helpers - Yuduo
-    H07 Lottery windows (Handoff pending) :h07, 2026-10-27, 2d
-    H11 Available booking nights    :h11, 2026-10-29, 2d
+    H07 Lottery windows (Done) :done, h07, 2026-10-27, 2d
+    H11 Available booking nights (Ready) :active, h11, 2026-10-29, 2d
     H12 Reservation category        :h12, 2026-10-31, 1d
     H13 Reservation ordering        :h13, 2026-11-01, 1d
 
     section Helpers - Jixin
-    H08 Participant state filter (Handoff pending) :h08, 2026-10-27, 2d
-    H10 Unread count                :h10, 2026-10-29, 2d
+    H08 Participant state filter (Ready) :active, h08, 2026-10-27, 2d
+    H10 Unread count (Ready) :active, h10, 2026-10-29, 2d
     H23 Recipient facts             :h23, 2026-10-31, 2d
     H24 Audience ordering           :h24, 2026-11-01, 2d
 
@@ -69,7 +69,7 @@ gantt
     U3 Discovery and availability - Yan (Ready) :active, u3, after u1, 3d
     U4 Lotteries - Yuduo (Ready) :active, u4, after u1, 3d
     U5 Booking and payments - Aron (Ready) :active, u5, after u1, 4d
-    U6 Notifications and admin - Jixin (Ready) :active, u6, after u1, 4d
+    U6 Notifications and admin - Jixin (Done) :done, u6, after u1, 4d
 
     section Meetings
     S1 Sprint planning              :milestone, plan1, 2026-10-28, 0d
@@ -91,6 +91,8 @@ gantt
 Justin owns baseline delivery and final verification. U1 establishes the UML example for the other five packages; all diagrams are reconciled with merged code on November 4. All six attend meetings and rehearsal; Sprint records and R1 record confirmed lab/demo arrangements and the submission cutoff.
 
 A member can begin the next task while the previous PR is in review only on a separate task branch. Keep unrelated work out of an open PR on the personal branch.
+
+[H07 #41](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/41) is integrated through [PR #84](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/84), with [final PR verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40590487897) passed. [U6 #63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63) is accepted and published with both views on the [UML diagrams page](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams#u6-notifications-inbox-and-administration); its B9 content remains planned until that baseline is accepted.
 
 ## Delivery and dependency rules
 

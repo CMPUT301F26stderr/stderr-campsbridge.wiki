@@ -13,13 +13,13 @@ No Firebase account, cloud records, ADB commands, or completion of another teamm
 
 ## Available examples and placeholders
 
-The published B1/B2 baseline supplies H01 display-name and H02 contact editors, H03 availability and H04 owner inventory. These use real feature controllers with independent local records. Each prepared handoff supplies only its assigned unfinished function, tests, coverage configuration and production/debug bindings. Later catalogue entries remain explicitly pending their baselines.
+The accepted B1–B6 baselines supply H01 display-name and H02 contact editors, H03 availability, H04 owner inventory, H05/H06 discovery, H07 lottery schedule validation, H08 participant filtering, H09 Inbox ordering, H10 unread counting and H11 winning-night selection. They use real feature controllers with independent local records. H01/H04/H07 are integrated into main. H01/H04 handoff branches have been removed; H07 was accepted through PR #84. H02/H03 and H05/H06/H08 retain their published handoffs. H09/H10/H11 have new independent handoffs based on accepted B6, linked from their issues. Each unfinished handoff supplies only its assigned function, original contract tests, coverage configuration and production/debug bindings. H12/H13 await B7; later catalogue entries remain pending their baselines and handoffs.
 
 | State | Meaning |
 | --- | --- |
 | Feature scaffold available | The example uses the implemented feature controller. The assigned function may still be pending. |
 | Helper not connected | The baseline has no function reference for this task. Its affected action stays pending; no substitute answer runs. |
-| Assigned function connected | The prepared handoff calls the same function used by its production factory. Its unfinished body still needs implementation, passing tests and review. |
+| Assigned function connected | The prepared handoff calls the same function used by its production factory. The binding alone does not establish completion; acceptance also requires implemented behavior, passing tests and review. |
 | Example pending baseline | Wait for the feature baseline and prepared handoff named in the issue. |
 
 H14 is retired because campsite filtering is already part of its reservation list owner. H15–H24 await B9; their types, contract tests, callers and examples remain pending its handoffs.
@@ -42,10 +42,10 @@ The issue freezes its test scope before implementation. A review finding is fixe
 
 ## Local commands
 
-Each issue supplies the precise class name. For example, the display-name handoff uses:
+Each issue supplies the precise class name. For example, H05 uses:
 
 ```bash
-bash ./gradlew :app:testDebugUnitTest --tests '*DisplayNameInputTest'
+bash ./gradlew :app:testDebugUnitTest --tests '*CampsiteTextMatchTest'
 ```
 
 Then run the full local suite and prepared coverage gate:
@@ -63,8 +63,8 @@ The lead completes these steps before moving an assigned function to Ready:
 - Confirm the proposed behavior is genuinely unfinished and has a real production caller. Preserve already working behavior.
 - Refresh the isolated handoff against its accepted baseline. Include only that task's compiling stub, tests, coverage additions, and bindings; preserve previously integrated helpers.
 - In `demo/tasks/TaskExampleBindings.kt`, connect the task's actual function reference in `taskExampleBindings()`. Connect only the relevant port(s), for example `parseName = ::parseDisplayName`. Its production factory must reference that same function. Do not fill peer ports to satisfy the example.
-- Preserve completed peer bindings in production when refreshing a handoff. B1/B2 examples need only their own nullable helper ports; do not connect unrelated helpers or add fallback implementations.
+- Preserve completed peer bindings in production when refreshing a handoff. Examples need only their own nullable helper ports; do not connect unrelated helpers or add fallback implementations.
 - Supply the task's exact Android Studio/Gradle test entry point and visible example steps. Teammates do not edit factories, Gradle, or demo bindings.
 - Verify compilation and the documented expected test failures without merging the unfinished handoff into the shared green branch.
 
-On the shared baseline, helper ports remain null; each prepared handoff connects only its assigned port. H01–H04 prepared branches are refreshed against accepted B2, including the persistence operation boundaries. If work has already started, merge the issue's updated handoff into the personal branch and preserve the completed helper body; do not replace it with the supplied placeholder. Preparing an example scaffold does not automatically refresh an isolated task branch or make its handoff ready to assign. Update the issue with the accepted baseline and handoff references before changing it to actionable work.
+On the shared baseline, unfinished helper ports remain null and completed helpers stay connected. Each prepared handoff connects only its assigned unfinished port. H02/H03 retain their accepted B2 handoffs; H05/H06/H08 retain their accepted B3/B4 handoffs. H09/H10/H11 start from accepted B6 and preserve H01/H04/H07; their original initially failing tests remain on the individual handoff branches. If work has already started, merge the issue's updated handoff into the personal branch and preserve the completed helper body; do not replace it with the supplied placeholder. Preparing an example scaffold does not automatically refresh an isolated task branch or make its handoff ready to assign. Update the issue with the accepted baseline and handoff references before changing it to actionable work.
