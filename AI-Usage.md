@@ -3,7 +3,7 @@ AI tools assisted with design ideas, development setup, and document editing. Th
 | Area | Recorded tool/model | Use |
 | --- | --- | --- |
 | UI design | GPT Image 2 | Generate screen-layout references before Figma design. |
-| Development setup | GPT 6.1 SOL | Help with Nix, GitHub Actions, and pre-commit configuration. |
+| Development setup | GPT 6.1 SOL | Help with development environments, GitHub Actions, and pre-commit configuration. |
 | Documentation | GPT 6.1 SOL | Organize notes and requirement tables, check grammar, and format Markdown. |
 
 The examples are preparation records, not current setup instructions or additional requirements. Use the repository configuration and agreed requirements for development.
@@ -40,61 +40,6 @@ The examples are preparation records, not current setup instructions or addition
 > Clean mobile screen aspect ratio 9:16, neutral slate background, high contrast legible typography, no extraneous background noise.
 
 **Output & application:** The generated image served as a layout guide for element spacing, card padding, and badge placement. All final storyboard screens, component hierarchies, typography, Material 3 color roles, and interactive transitions were constructed manually in Figma.
-
-</details>
-
-<details>
-<summary>Nix setup prompt and output</summary>
-
-> Write a declarative Nix flake (`flake.nix`) providing a reproducible `devShell` for Android development on Linux x86_64. The shell must include:
-> - OpenJDK 17 (`pkgs.jdk17`)
-> - Android command-line tools and platform tools
-> - Gradle 8.x compatible build environment
-> - Environment variables configuring `JAVA_HOME`, `ANDROID_HOME`, and `ANDROID_SDK_ROOT` pointing to the Nix derivations
-> - A shell hook outputting the active JDK and SDK tool versions on entry.
-
-**Output:**
-```nix
-{
-  description = "Campsbridge Android development environment";
-
-  inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    flake-utils.url = "github:numtide/flake-utils";
-  };
-
-  outputs = { self, nixpkgs, flake-utils }:
-    flake-utils.lib.eachDefaultSystem (system:
-      let
-        pkgs = import nixpkgs {
-          inherit system;
-          config = {
-            allowUnfree = true;
-            android_sdk.accept_license = true;
-          };
-        };
-      in {
-        devShells.default = pkgs.mkShell {
-          buildInputs = with pkgs; [
-            jdk17
-            android-tools
-            gradle
-          ];
-
-          shellHook = ''
-            export JAVA_HOME="${pkgs.jdk17.home}"
-            export ANDROID_HOME="$HOME/Android/Sdk"
-            export ANDROID_SDK_ROOT="$ANDROID_HOME"
-            export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
-            echo "Loaded Android dev environment with JDK: $(java -version 2>&1 | head -n 1)"
-          '';
-        };
-      }
-    );
-}
-```
-
-The output was adapted into the project's root flake and supplemented with local Android SDK paths, emulator dependencies, and build toolchains. Similar syntax queries were used to check GitHub Actions YAML steps and Git pre-commit script conventions.
 
 </details>
 

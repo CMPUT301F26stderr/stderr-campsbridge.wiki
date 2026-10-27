@@ -54,7 +54,7 @@ Then run the full local suite and prepared coverage gate:
 bash ./gradlew :app:testDebugUnitTest :app:pureLogicCoverage
 ```
 
-The Gradle commands require your configured Android Studio JDK/SDK. Nix users may prefix them with `nix develop --command`. On Windows, use `gradlew.bat` with the same task arguments. Android Studio can run the named test class without a terminal. The checked-in **Task examples** run configuration opens the debug activity directly; select `debug` before using it. A focused test run alone does not establish coverage for all classes measured by the full gate.
+The Gradle commands require your configured Android Studio JDK/SDK. On Windows, use `gradlew.bat` with the same task arguments. Android Studio can run the named test class without a terminal. The checked-in **Task examples** run configuration opens the debug activity directly; select `debug` before using it. A focused test run alone does not establish coverage for all classes measured by the full gate.
 
 ## Preparing a handoff
 

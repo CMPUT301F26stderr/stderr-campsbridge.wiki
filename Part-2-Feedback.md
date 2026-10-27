@@ -41,3 +41,16 @@ Keep it up, and I look forward to your final product!
   - You don't have to do more than 1 WOW factor feature, so maybe reconsider the extra workload
 
 **Score: 4/5**
+
+## Resolution
+
+Reviewed for [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66).
+
+| Feedback | Resolution and evidence |
+| --- | --- |
+| Make the backlog dynamic | [Project Part 3](https://github.com/orgs/CMPUT301F26stderr/projects/3) and its linked [issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) track owners, dates, blockers, reviews, and progress. The [backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) retains feature contracts and release scope. [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) retains the accepted planning submissions. |
+| Add visual storyboard sequences | [Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) links the [vector storyboard](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf) and [interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/). The canvas arranges screen panels into journeys with transition arrows, including onboarding, campsite setup, lottery entry, and booking. Individual screen references include destination labels and requirement IDs. |
+| Reduce Wiki verbosity | The [backlog overview](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) links feature contracts; [prototype pages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) use compact image tables; [team resources](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow) link working guidance. Task status belongs to the Project rather than another Wiki task list. |
+| Reconsider extra WOW workload | [Selected WOW scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features) drops match scoring and accessibility configuration, keeps the featured carousel as stretch, and explicitly retains reservation maps, nearby discovery, review threads/reactions, and two-way messaging for Final. [Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) marks retained dropped illustrations as references. One WOW is sufficient; the selected extras are deliberate team scope, not additional Halfway requirements. |
+
+The [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan) follows the backlog's Halfway/Final boundary. Feedback resolution does not establish feature completion: [D2 #67](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/67) records verified story completion; [D3 #68](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/68) reconciles illustrations and transitions with the delivered app after [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). D3 also owns verification and replacement of unavailable image attachments; the vector PDF and interactive storyboard remain available.

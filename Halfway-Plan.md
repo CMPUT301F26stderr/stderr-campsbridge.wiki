@@ -6,7 +6,9 @@ Dates below are planned merge or acceptance targets. [Issues](https://github.com
 
 One shared date axis shows baseline merges, every individual helper, all six UML packages, meetings, and acceptance dates. Each helper bar includes implementation, review, and merge; its baseline must be accepted before work starts. Bars extend to the start of the day after the final working day. Tables below identify dependencies and acceptance criteria.
 
-Green **Done** items are accepted; yellow **Ready** items have their prerequisites and handoff available. Labels include the status; use the issue links in the tables below. Colors reflect the current Project status; dates remain planned targets.
+Green **Done** items are accepted; yellow **Ready** items have their prerequisites and, for helpers, their handoff available. **Handoff pending** means the baseline is accepted but the prepared task branch is still required. Labels include the status; use the issue links in the tables below. Colors reflect the current Project status; dates remain planned targets.
+
+[B3 #28](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/28) and [B4 #29](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/29) are accepted through [PR #81](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/81) and [PR #82](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/82), with [integrated verification and publication](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40516343100) complete. B5 is Ready; B6 still depends on B5. H05–H08 have cleared their baseline dependencies and await prepared handoffs.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207"}}}%%
@@ -20,16 +22,16 @@ gantt
     B0 Shared foundation (Done) :milestone, done, b0, 2026-10-25, 0d
     B1 Accounts and profiles (Done) :milestone, done, b1, 2026-10-26, 0d
     B2 Campsite setup (Done) :milestone, done, b2, 2026-10-26, 0d
-    B3 Discovery                    :milestone, b3, 2026-10-27, 0d
-    B4 Lotteries                    :milestone, b4, 2026-10-27, 0d
-    B5 Inbox and saved reservations :milestone, b5, 2026-10-28, 0d
+    B3 Discovery (Done) :milestone, done, b3, 2026-10-27, 0d
+    B4 Lotteries (Done) :milestone, done, b4, 2026-10-27, 0d
+    B5 Inbox and saved reservations (Ready) :milestone, active, b5, 2026-10-28, 0d
     B6 Booking                      :milestone, b6, 2026-10-28, 0d
     B7 Reservation management       :milestone, b7, 2026-10-29, 0d
     B8 Alerts                       :milestone, b8, 2026-10-29, 0d
     B9 Administration               :milestone, b9, 2026-10-30, 0d
 
     section Helpers - Jingchao
-    H01 Display name (Ready) :active, h01, 2026-10-26, 2d
+    H01 Display name (Done) :done, h01, 2026-10-26, 2d
     H02 Email and phone (Ready) :active, h02, 2026-10-27, 2d
     H20 Image text match            :h20, 2026-10-31, 1d
     H21 Image ordering              :h21, 2026-11-01, 1d
@@ -43,20 +45,20 @@ gantt
     H19 Event ordering              :h19, 2026-11-02, 1d
 
     section Helpers - Aron
-    H04 Campsite ordering (Ready) :active, h04, 2026-10-26, 2d
-    H05 Campsite text match         :h05, 2026-10-28, 2d
-    H06 Guest capacity              :h06, 2026-10-29, 2d
+    H04 Campsite ordering (Done) :done, h04, 2026-10-26, 2d
+    H05 Campsite text match (Handoff pending) :h05, 2026-10-28, 2d
+    H06 Guest capacity (Handoff pending) :h06, 2026-10-29, 2d
     H15 Profile role filter         :h15, 2026-10-31, 2d
     H16 Profile text match          :h16, 2026-11-01, 2d
 
     section Helpers - Yuduo
-    H07 Lottery windows             :h07, 2026-10-27, 2d
+    H07 Lottery windows (Handoff pending) :h07, 2026-10-27, 2d
     H11 Available booking nights    :h11, 2026-10-29, 2d
     H12 Reservation category        :h12, 2026-10-31, 1d
     H13 Reservation ordering        :h13, 2026-11-01, 1d
 
     section Helpers - Jixin
-    H08 Participant state filter    :h08, 2026-10-27, 2d
+    H08 Participant state filter (Handoff pending) :h08, 2026-10-27, 2d
     H10 Unread count                :h10, 2026-10-29, 2d
     H23 Recipient facts             :h23, 2026-10-31, 2d
     H24 Audience ordering           :h24, 2026-11-01, 2d
@@ -76,7 +78,7 @@ gantt
     S2 Full-team rehearsal          :milestone, rehearsal, 2026-11-04, 0d
     S2 Candidate review             :milestone, review, 2026-11-05, 0d
     section Acceptance
-    D1 Feedback review (Ready) :milestone, active, d1, 2026-10-30, 0d
+    D1 Feedback review (Done) :milestone, done, d1, 2026-10-30, 0d
     Q2 First connected core journey :milestone, core, 2026-10-30, 0d
     All helpers merged              :milestone, helpers, 2026-11-02, 0d
     Q1 Automated checks accepted    :milestone, q1, 2026-11-03, 0d
@@ -93,7 +95,7 @@ A member can begin the next task while the previous PR is in review only on a se
 ## Delivery and dependency rules
 
 - Justin owns the baseline UI, controllers, repository integration, navigation, and tests. Yuduo provides technical review; the relevant feature owner checks its visible behavior.
-- A baseline delivers buildable application paths, themed previews, matching tests, and explicit pending helper boundaries. Mandatory CI passes before merge. Its closure unlocks the dependent helper issues.
+- A baseline delivers buildable application paths, themed previews, matching tests, and explicit pending helper boundaries. Mandatory CI passes before merge. Its closure clears the baseline dependency; each helper becomes Ready after its prepared handoff is supplied.
 - Each helper issue includes the original relevant user-story IDs and descriptions, permitted files, exact contract, completed example, implementation steps, initially failing contract tests, coverage command, and production integration point. Justin prepares the handoff against the accepted baseline and reviews the result.
 - The [task development guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development) defines the local examples and acceptance workflow. Initially failing exercise tests stay on the task branch until the implementation passes. Each small helper's executable source has a 100% line/branch coverage target; application and platform verification use the meaningful behavioral checks in [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo).
 - A helper's baseline dependency prevents implementation from starting early. Documentation can be drafted while its final acceptance depends on later verification. Independent tasks do not acquire dependencies merely because they share an owner.

@@ -4,7 +4,7 @@ Start here when taking an assigned issue. Use the [Development guide](https://gi
 
 `main` is the team's shared integration branch. Each member keeps a personal Part 3 branch named `part3/<name>`, such as `part3/justin` or `part3/yuduo`. Create it from the latest `main` and open pull requests into `main`. Everyone uses the same repository; a separate GitHub fork is unnecessary.
 
-Only @by-justin updates `main` and merges pull requests into it. Members push their personal branches, resolve checks/review, and request integration from the lead. The [main update restriction](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/25846677) permits only the one-member `code_review` team.
+Only @by-justin updates `main` and merges pull requests into it. Members push their personal branches, resolve checks/review, and request integration from the lead. The `main` branch-protection allowlist permits only @by-justin, including administrators; the separate collab ruleset enforces review and checks.
 
 Keep one focused pull request open per personal branch. Every push to that branch becomes part of its open PR. Finish that PR before starting unrelated work there. Coordinate a temporary task branch with the lead when work needs a separate PR.
 
@@ -76,9 +76,9 @@ Use these checks according to the change:
 | --- | --- |
 | Assigned function | Exact test command from the issue. |
 | Android application code | `bash scripts/check.sh` for Android Lint, local unit tests, and the debug build. |
-| Firestore, Storage, or repository behavior | Also run `nix develop --command bash scripts/check-firebase.sh`. |
+| Firestore, Storage, or repository behavior | Also run `bash scripts/check-firebase.sh` after the [Firebase test setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo#firebase-integration-checks). |
 | Compose interactions or Android platform wiring | Also run the relevant instrumented tests; the full UI command is in [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo). |
-| Repository tooling or workflow configuration | Also run `nix develop .#repository --command bash scripts/check-repository.sh`. |
+| Repository tooling or workflow configuration | Run relevant local tooling tests and check the PR's **Repository checks** result; ask the lead about runner setup failures. |
 
 Use the checked-in Gradle wrapper. Windows commands and the coverage checks are in [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo). Record checks you could not run and the reason in the PR. A build alone does not establish that the feature works.
 
@@ -122,7 +122,7 @@ These are the normal contributor requirements. For a self-authored lead PR, @by-
 
 New pushes update the same PR and trigger CI again. Repeat fixes and review until the updated revision passes. Do not disable checks, skip required tests, or remove assertions to make the PR mergeable.
 
-When the work is approved and required checks pass, request merging from @by-justin. The lead uses **Create a merge commit** and keeps the personal branch. Merge commits preserve shared ancestry for later PRs from that branch; squash merging is reserved for temporary branches that will be deleted after their PR.
+When the work is approved and required checks pass, request merging from @by-justin. The lead uses **Create a merge commit** and keeps the personal branch. Merge commits preserve shared ancestry for later PRs from that branch. The repository allows merge commits only; squash and rebase merging are disabled.
 
 After the merge, post the PR link and verification results in the issue and ask its original author to accept and close it. Move the Project item to **Done** after acceptance. Completion includes the behavior, verification, review, merged code, and affected documentation.
 

@@ -12,12 +12,6 @@ From the repository root, run Android Lint, local unit tests, and the debug APK 
 bash scripts/check.sh
 ```
 
-With the pinned Nix environment:
-
-```bash
-nix develop --command bash scripts/check.sh
-```
-
 On Windows PowerShell:
 
 ```powershell
@@ -41,10 +35,10 @@ Keep domain constraints in domain tests and persistence invariants in the owning
 
 ## Firebase integration checks
 
-The ordinary unit-test task excludes Firebase integration tests. Run them separately:
+The ordinary unit-test task excludes Firebase integration tests. For backend work, install Node.js 24.12 or newer and the Firebase CLI (`npm install -g firebase-tools`), and make the project JDK, Android SDK, Bash and Python 3 available to terminal commands. These additional tools are not needed for the assigned pure-function unit tests. Run Firebase tests separately:
 
 ```bash
-nix develop --command bash scripts/check-firebase.sh
+bash scripts/check-firebase.sh
 ```
 
 The script starts disposable Auth, Firestore, and Storage emulators, runs rules and Kotlin repository tests through `:app:firebaseIntegrationTest`, and stops the services. These tests do not require an Android virtual device.
@@ -54,33 +48,32 @@ The script starts disposable Auth, Firestore, and Storage emulators, runs rules 
 Run line/branch reporting and the scoped pure-logic gate:
 
 ```bash
-nix develop --command bash ./gradlew :app:unitCoverageReport :app:pureLogicCoverage
+bash ./gradlew :app:unitCoverageReport :app:pureLogicCoverage
 ```
 
 Reports are under `app/build/reports/jacoco/unitCoverageReport/`. The 100% line/branch gate covers `requireOperation`, `permittedWorkspace`, and image action availability; add new small pure-rule classes deliberately. This is not a module-wide coverage claim.
 
 ## Device and UI checks
 
-Run instrumented tests on a disposable API 35 device:
+Start an Android Studio emulator, then run the relevant test class under `app/src/androidTest` using its green Run triangle. Keep these device tests separate from local unit tests.
+
+On macOS/Linux, the full suite can also run against an already running dedicated test device:
 
 ```bash
-nix develop .#ui --command bash scripts/check-android-ui.sh
+adb devices
+ANDROID_SERIAL=emulator-5554 bash scripts/check-android-ui.sh
 ```
 
-The host must provide usable KVM. To use an already running dedicated test device, set `ANDROID_SERIAL` instead. The script fails if no tests execute or any test is skipped. Content tests do not require Firebase or production bootstrap. Instrumented tests are separate from local unit tests.
+Replace `emulator-5554` with the selected device's serial. On Windows, run `./gradlew.bat --no-daemon --no-configuration-cache :app:connectedDebugAndroidTest -PmapsApiKey=` with a single test device connected, or run tests from Android Studio. The script fails if no tests execute or any test is skipped. Content tests do not require Firebase or production bootstrap. CI provisions its own disposable API 35 device.
 
 ## Repository checks
 
-For workflow or repository configuration changes:
-
-```bash
-nix develop .#repository --command bash scripts/check-repository.sh
-```
+For workflow or repository configuration changes, run the relevant local checks and inspect the **Repository checks** result in the PR. CI supplies the runner-specific configuration tools; ask the lead about infrastructure failures.
 
 For repository command behavior:
 
 ```bash
-nix develop .#hooks --command python3 -m unittest discover -s scripts/tests -v
+python3 -m unittest discover -s scripts/tests -v
 ```
 
 Local file and secret audits are in the [Development guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide#file-and-secret-checks).
@@ -88,3 +81,5 @@ Local file and secret audits are in the [Development guide](https://github.com/C
 ## Manual demo
 
 The [README](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) describes supported debug scenarios and pending integrations. Use the [latest verified APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) to check the shared `main` build. Use previews and human testing to assess visual consistency, long text, system text scaling, and exploratory behavior alongside automated tests.
+
+On Windows, use `gradlew.bat` in place of `bash ./gradlew` for Gradle commands and `py -m unittest discover -s scripts/tests -v` for repository command tests. Local unit tests and coverage tasks can also run from Android Studio's Gradle tool window.

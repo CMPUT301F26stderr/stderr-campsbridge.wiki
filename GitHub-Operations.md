@@ -11,7 +11,7 @@ Use this reference for repository administration, baseline publication, and issu
 | Verification and publication | [CI workflow](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/workflows/ci.yml) |
 | Installable build | [Beta APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk); [release details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/tag/beta) |
 | Review/check rules | [collab ruleset](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/24857136), ID `24857136` |
-| Main update restriction | [main updates ruleset](https://github.com/CMPUT301F26stderr/stderr-campsbridge/rules/25846677), ID `25846677` |
+| Main update restriction | [Branch protection](https://github.com/CMPUT301F26stderr/stderr-campsbridge/settings/branches): `main` push allowlist contains only `by-justin`, including administrators |
 
 ## Inspect before editing
 
@@ -47,13 +47,24 @@ Current assignees, dates, status, and dependencies belong to the issues and Proj
 
 Native blocked-by relationships and Project status are separate. Read or update dependencies explicitly; a body link alone does not create a dependency, and GitHub does not enforce issue dependencies as PR merge rules. Accepting a baseline does not automatically make every helper Ready: its permitted file, runnable contract tests, production binding, and local example must also be available. Keep peer helpers independent.
 
-Helper issues give a beginner-readable function contract, examples, direct file/test links, and Android Studio test steps. Teammates need no Nix setup or factory/coverage changes for the assigned function. UML issues describe associations, multiplicity, navigability, lifecycle ownership, inheritance, and interface implementation using the lecture notation; avoid generic dashed uses-dependency arrows. Each issue owns its exact assignment.
+Helper issues give a beginner-readable function contract, examples, direct file/test links, and Android Studio test steps. Assigned function work runs through Android Studio without factory or coverage-configuration changes. UML issues describe associations, multiplicity, navigability, lifecycle ownership, inheritance, and interface implementation using the lecture notation; avoid generic dashed uses-dependency arrows. Each issue owns its exact assignment.
 
 ## Main and merge policy
 
-Only `by-justin` integrates PRs into `main`. The `code_review` team, ID `20034844`, has only `by-justin` and supplies the bypass for both rulesets. Organization ownership remains unchanged. Recheck the rulesets and team membership if permissions behave differently.
+Only `by-justin` integrates PRs into `main`. Classic branch protection restricts updates to that account, including administrators, and forbids force pushes and deletion. The separate collab ruleset owns PR and check requirements. The `code_review` team, ID `20034844`, contains only `by-justin` and supplies the lead exception to collab. Organization ownership remains unchanged. Recheck branch protection, the collab ruleset, and team membership if permissions behave differently.
 
-Normal contributor PRs require review, resolved conversations, an up-to-date branch, and **CI ready**. Use **Create a merge commit** for the long-lived `part3/<name>` branches so later PRs preserve ancestry. Keep those branches after merging.
+The former blanket update ruleset `25846677` is disabled. Its update prohibition required a ruleset bypass even for a reviewed, passing teammate PR; the allowlist permits the lead to merge those PRs normally without bypassing collab.
+
+Normal contributor PRs require review, resolved conversations, an up-to-date branch, and **CI ready**. Repository settings and the collab ruleset allow **Create a merge commit** only; squash and rebase merging are disabled. Keep the long-lived `part3/<name>` branches after merging so later PRs preserve ancestry.
+
+Configure each local clone to stop when a pull would require integrating diverged history:
+
+```bash
+git config --local pull.rebase false
+git config --local pull.ff only
+```
+
+For a shared feature branch that has diverged from `main`, fetch and explicitly merge `origin/main`, resolve any conflicts, test, and push. These local pull settings preserve existing commits; GitHub creates the PR merge commit.
 
 For a self-authored lead PR, GitHub cannot supply self-approval. After confirming every mandatory check succeeded on the exact head, the lead can use the configured exception:
 

@@ -10,9 +10,9 @@ Use [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/
 
 ## Install local hooks
 
-Run `nix develop` to enter the development shell. It includes pre-commit, Python, Go, Java, Gitleaks, and ktlint 1.8.0. The formatter and hooks use the shared `.editorconfig`: four-space indentation, a 100-character column limit, and expression bodies on a separate line. Pre-commit manages its own hook environments, so the first installation still downloads their dependencies.
+Install the pinned hook runner with `uv tool install pre-commit==4.6.2` or `pipx install pre-commit==4.6.2`. Make Java available on `PATH` for Kotlin checks; the project's JDK 25 works. For the format command, install [ktlint 1.8.0](https://github.com/ktlint/ktlint/releases/tag/1.8.0) on `PATH`; hooks download and verify the same release automatically.
 
-Without Nix, install the pinned runner with `uv tool install pre-commit==4.6.2` or `pipx install pre-commit==4.6.2`. Make Java available on `PATH` for Kotlin checks; the project's JDK 25 works. For the format command, install [ktlint 1.8.0](https://github.com/ktlint/ktlint/releases/tag/1.8.0) on `PATH`; hooks download and verify the same release automatically.
+The formatter and hooks use the shared `.editorconfig`: four-space indentation, a 100-character column limit, and expression bodies on a separate line. Pre-commit manages its own hook environments, so the first installation downloads their dependencies.
 
 After cloning, run from the repository root:
 
@@ -50,10 +50,6 @@ pre-commit run --hook-stage manual --all-files
 
 Manual audits check Kotlin without modifying it, but whitespace and newline hooks can update files. Review the resulting diff.
 
-CI checks YAML/JSON/TOML syntax, conflict markers, and file size in the PR/push diff, and scans the entire checkout for secrets. Manual workflow runs check all tracked files. Run the same file checks with:
-
-```bash
-nix develop .#hooks --command bash scripts/check-hooks.sh
-```
+CI checks YAML/JSON/TOML syntax, conflict markers, and file size in the PR/push diff, and scans the entire checkout for secrets. Manual workflow runs check all tracked files. For local file checks, use the pre-commit audit above. CI supplies the additional tools needed by its read-only runner.
 
 CI file checks omit Kotlin formatting, whitespace, and final-newline checks. Keep local SDK paths, signing keys, credentials, and generated build outputs out of commits.
