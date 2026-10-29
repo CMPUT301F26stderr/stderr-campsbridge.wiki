@@ -40,6 +40,8 @@ The profile examples save only local sample state. Other helper ports may remain
 
 The issue freezes its test scope before implementation. A review finding is fixed against that agreed suite; changing the test contract requires explicit agreement. A screenshot supplements the runnable tests.
 
+Documentation and release preparation can start alongside prerequisite work. Resolve the linked blockers before accepting the final result.
+
 ## Local commands
 
 Each issue supplies the precise class name. For example, H05 uses:
