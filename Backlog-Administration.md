@@ -146,6 +146,6 @@ As an admin, I want to review logs of all messages from campsite owners to entra
 | Logs | Inspection is read-only: do not resend events, change preferences, send messages, or mark participant messages read. Confirm available audience information and retained reservation-message history. |
 | Release boundary | Halfway is campsite/profile/image browsing and notification logs. Removals and message logs are Final. Image inspection is shared with later removal; the read-only Halfway view must not suggest removal already works. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/user-attachments/files/33705030/administration-backlog.md).

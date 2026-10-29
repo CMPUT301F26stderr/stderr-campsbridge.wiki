@@ -53,6 +53,6 @@ Entrants can react to reviews.
 | Reactions | One LIKE or HELPFUL per account/review; selecting it again removes it, and selecting the other replaces it. Derive counts from saved reactions. |
 | Related work | Discovery/details uses rating summaries. Shared theme supplies non-color selection cues. All entries target Final; replies/reactions are selected WOW work and do not replace the course-required rating story. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/23#issuecomment-6291304296).

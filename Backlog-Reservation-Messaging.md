@@ -47,6 +47,6 @@ Selected for Final. Entrants and campsite owners can exchange messages about res
 | Reading and alerts | The recipient records the first-read time; the sender cannot read their own message on the recipient’s behalf. Save the message and new-message event together. Alert opt-out retains messages and Inbox history; queued events do not prove OS delivery. |
 | Course and team scope | Owner sending and entrant reading are course-required. Entrant replies are selected WOW 7 work, estimated once at 2 additional points. Both entries target Final. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/24#issuecomment-6295819005).

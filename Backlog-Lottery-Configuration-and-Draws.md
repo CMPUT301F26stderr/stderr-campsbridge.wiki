@@ -110,6 +110,6 @@ As a campsite owner, I want to view a list of entrants who have joined the waitl
 | Drawing | Automatic processing is required while the owner app is active, with manual fallback. Resume overdue/interrupted draws without changing committed outcomes; closed-app scheduling is not required. No replacement winner is selected after a decline. |
 | Related work | Campsites supply offered nights; participation owns join/leave; booking owns reservations; notifications deliver the result. The actual owner session must be able to run due draws and resume delivery. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/14#issuecomment-6235496112).

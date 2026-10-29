@@ -75,6 +75,6 @@ As a campsite owner, I want to view a list of all notifications I have sent.
 | Ordering and navigation | Newest event first, then notification ID. Opening a loaded entry records its first read and opens the matching saved record; receiving one does not automatically change screens. |
 | Related work | Lottery owns result events and completion; Booking/Messaging own their events and destination behavior. Notifications owns delivery and presentation. Preserve unrelated account settings when saving the alert preference. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/21#issuecomment-6291303777).

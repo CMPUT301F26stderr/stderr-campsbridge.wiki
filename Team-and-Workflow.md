@@ -5,7 +5,7 @@
 | [Project Part 3](https://github.com/orgs/CMPUT301F26stderr/projects/3) | Current baseline, helper, UML, deliverable and release assignments, planned dates, and readiness status. |
 | [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) | Completed CRC and backlog preparation records. |
 | [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) | Scope, progress, blockers, submissions, and review. |
-| [Requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) | Original course requirements and TA Q&A. |
+| [Feedback and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) | Course links, TA feedback, and project Q&A. |
 | [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) | Agreed scope and feature acceptance criteria. |
 | [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards) | Class responsibilities, collaborators, and editable diagrams. |
 | [UI references](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) | Screen illustrations, requirement IDs, and transitions. |

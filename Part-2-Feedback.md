@@ -1,56 +1,43 @@
-## Product Backlog
+Part 2 was originally marked **4/5**. A re-mark was mentioned in the follow-up meeting, so that score may change.
 
-- All User Stories Addressed
-- Each User Story is labeled with size, risk level, expected release, and numbered, additionally with estimate rationale and acceptance criteria
-- The backlog is static in GitHub wiki, instead of in a dynamic form like in GitHub Issues or Github Projects
-- It captures a lot of details, but its verbosity and staticity would make it difficult to assign assignees, internal deadlines, and task progress
+## Original marking
 
-## User Interface Mockup and Storyboard
+The backlog covered all user stories, with estimates, risk, release targets, and acceptance criteria. The mockups were clear and consistent, and the CRC cards covered the key classes, responsibilities, and collaborators. The TA also recognized the team's attendance and use of the Wiki, Issues, and Actions.
 
-- Mockups consistent, clear, and complete: clearly labeled and detailed
-- While there is textual description of the user interaction flow, a storyboard sequence requires panels arranged in order (like a comic strip panel) to visually show transitions between different states of the UI
+The main concern was how much material a reader had to get through:
 
-## Object Oriented Analysis
+> We want to be clear, yet concise.
 
-- Comprehensive list of key classes, grouped by related functionality
-- Responsibilities and collaborators are detailed
-- Separation of concerns was demonstrated
+The TA asked us to track backlog progress through Issues or Projects, shorten the Wiki, and add visual storyboard sequences. Screen descriptions alone don't show a journey: panels need to appear in order, with transitions between them. Only one WOW feature is needed, so extra features should be a deliberate choice about workload.
 
-## Tool Practice
+## Follow-up email
 
-- All team members contributed and were consistently present for TA mentor meetings
-- GitHub used effectively:
-  - Wiki hosts deliverables
-  - Issues used to manage PP2 tasks
-  - GitHub actions used
+The later email raised a stronger concern about participation:
 
-## Comments
+> I need the rest of your team to participate and contribute equally
 
-Great work overall for PP2. I like that Github is already used extensively.
+The TA said the Part 2 activity she saw was mainly Justin's. Uneven participation could lead to an unsatisfactory overall result even if the deliverables meet the technical requirements. Everyone also needs to come to stand-ups having done work and knowing what they will do next. The TA asked us to treat the follow-up as client clarification for marking Part 3.
 
-While capturing detail is great, I felt that there might be a bit too much text that documents more than what was requested for the deliverables. We want to be clear, yet concise.
+Workflow automation was accepted as support for the development process. LLM use in the codebase needs to be cited. For documentation, the email said:
 
-Keep it up, and I look forward to your final product!
+> Don't use LLM for documentation (including UI mockups/storyboard and UML); make the documentation human-readable
 
-## Feedback
+Justin's understanding from the conversation is that verbosity and readability were the main concerns.
 
-- I would suggest making the following updates:
-  - Make backlog dynamic (Github Issues/Project)
-  - Add visual storyboard sequences
-  - Reduce verbosity of GitHub Wiki
-  - You don't have to do more than 1 WOW factor feature, so maybe reconsider the extra workload
+## Meeting and page comments
 
-**Score: 4/5**
+The meeting notes say it was hard to find the important material in the Wiki, and some pages went beyond the requested deliverables. Everyone needs to code. They also mention logging each LLM prompt and a Part 2 re-mark that could lower the original grade.
 
-## Resolution
+Mockups and storyboards should be separate. Each mockup needs a brief description; a storyboard needs navigation sequences, with interaction markers and labelled arrows explaining the transitions. UML should show the important structure clearly, grouping related implementation details where appropriate.
 
-Reviewed for [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66).
+## Our response
 
-| Feedback | Resolution and evidence |
-| --- | --- |
-| Make the backlog dynamic | [Project Part 3](https://github.com/orgs/CMPUT301F26stderr/projects/3) and its linked [issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) track owners, dates, blockers, reviews, and progress. The [backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) retains feature contracts and release scope. [Project Part 2](https://github.com/orgs/CMPUT301F26stderr/projects/2) retains the accepted planning submissions. |
-| Add visual storyboard sequences | [Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) links the [vector storyboard](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf) and [interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/). The canvas arranges screen panels into journeys with transition arrows, including onboarding, campsite setup, lottery entry, and booking. Individual screen references include destination labels and requirement IDs. |
-| Reduce Wiki verbosity | The [backlog overview](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) links feature contracts; [prototype pages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) use compact image tables; [team resources](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow) link working guidance. Task status belongs to the Project rather than another Wiki task list. |
-| Reconsider extra WOW workload | [Selected WOW scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features) drops match scoring and accessibility configuration, keeps the featured carousel as stretch, and explicitly retains reservation maps, nearby discovery, review threads/reactions, and two-way messaging for Final. [Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) marks retained dropped illustrations as references. One WOW is sufficient; the selected extras are deliberate team scope, not additional Halfway requirements. |
+The [Part 3 Project](https://github.com/orgs/CMPUT301F26stderr/projects/3) and [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) now track tasks. The [backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog) keeps the feature descriptions and selected WOW scope. [Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes) links the current screen references, [PDF storyboard](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf), and [interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
-The [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan) follows the backlog's Halfway/Final boundary. Feedback resolution does not establish feature completion: [D2 #67](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/67) records verified story completion; [D3 #68](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/68) reconciles illustrations and transitions with the delivered app after [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). D3 also owns verification and replacement of unavailable image attachments; the vector PDF and interactive storyboard remain available.
+The next work is to:
+
+- Break upcoming implementation into smaller coding tasks teammates can own, test, and explain.
+- Shorten the required Wiki pages and review how mockups and navigation sequences are presented.
+- Prepare stand-ups with completed work, next steps, and blockers from each member.
+
+Related work: [earlier feedback review](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66), [delivery verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/67), and [screen and storyboard review](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/68), including unavailable image attachments.

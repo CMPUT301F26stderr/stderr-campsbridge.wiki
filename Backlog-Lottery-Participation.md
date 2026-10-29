@@ -62,6 +62,6 @@ As an entrant, if I win the lottery, I want to decline a reservation if I change
 | Declining | One unused win may be declined during booking. A reservation, even if later cancelled, consumes the win. Declining does not select a replacement winner. |
 | Related work | Discovery owns the campsite entry screen; this group owns membership. Draws, notifications, booking, and QR scanning are separate features. No optional WOW work is assigned here. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/user-attachments/files/33684660/lottery-participation-backlog.md).

@@ -92,13 +92,22 @@ When preparing later baselines, confirm the accepted main ancestry and review th
 
 Rules output, Kotlin integration output, the Firestore emulator log and evaluator reports are uploaded by the Firebase CI job. Expression-budget exhaustion fails verification even if an expected-denial assertion passed. H01/H04/H07 are integrated; H07 was accepted through PR #84. The completed H01/H04 handoff branches are removed. H02/H03 retain their published handoffs; H05/H06/H08 have separate handoffs based on accepted main after B3/B4. Each unfinished issue supplies its branch and current starting-test evidence. The ongoing lead development branch receives this accepted refactor separately; do not assume unrelated later baselines already contain it.
 
-## B5 and B6 publication references
+## B5 and B6 withdrawal and references
 
-[B5 PR #85](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/85) publishes Inbox and saved reservation/payment/terms readers from reviewed head `e93f6a08a11c80cdb588414379f8cd19f58b4538`, merged as `7089dccd61eeaaa38a69ab5d736a24d854306439`. Its [PR verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40596611302) and [post-merge verification/publication](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40597911467) succeeded.
+[PR #90](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/90) withdraws B6 merge `dfdc4ee3f4eebe9bb92335d9356bf53a1d917d91`, then B5 merge `7089dccd61eeaaa38a69ab5d736a24d854306439`. The restored tree matches accepted pre-B5 main `a130ba5192b415b9fef553fe695b2b140a6578dd`. B1–B4, completed H01/H04/H07, persistence rules, repository tooling and frozen prototypes remain accepted. The earlier B5/B6 verification records describe the withdrawn reference implementations and do not establish current delivery.
 
-[B6 PR #86](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/86) publishes the four-step booking flow and read-only confirmation recovery from reviewed head `4618d6979d18b58ec8d72afe2cd37153da3e9850`, merged as `dfdc4ee3f4eebe9bb92335d9356bf53a1d917d91`. Its [PR verification](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40599108638) and [post-merge verification/publication](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40600639323) succeeded. Both integrations preserve original ancestry, accepted persistence/CI work and completed H01/H04/H07. The beta APK and Pages/API docs were verified after publication.
+The earlier PRs #85/#86 are marked Withdrawn and link the rollback. GitHub rejects archiving an already merged pull request; those records remain historical.
 
-H09/H10/H11 have independent prepared handoffs based on accepted B6; the issues link their unfinished functions, original contract tests and production/debug bindings. Main keeps those ports explicitly pending. B7/B8/B9 are Ready; subsequent helpers remain gated by their own baselines.
+Superseded verification of the retained reference implementations:
+
+| Reference | Earlier PR verification | Earlier publication |
+| --- | --- | --- |
+| [B5 PR #85](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/85) | [Checks](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40596611302) | [APK/site](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40597911467) |
+| [B6 PR #86](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/86) | [Checks](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40599108638) | [APK/site](https://github.com/CMPUT301F26stderr/stderr-campsbridge/actions/runs/40600639323) |
+
+Keep [`part3/b5`](https://github.com/CMPUT301F26stderr/stderr-campsbridge/tree/part3/b5) at `e93f6a08a11c80cdb588414379f8cd19f58b4538` and [`part3/b6`](https://github.com/CMPUT301F26stderr/stderr-campsbridge/tree/part3/b6) at `4618d6979d18b58ec8d72afe2cd37153da3e9850` as reference implementations. B5 is reopened and Ready for decomposition; B6 and dependent B7/B8/B9 are Blocked. H09/H10/H11 are Blocked, and their retained handoffs are reference material rather than branches to merge. Existing unrelated handoffs and teammate PRs remain active.
+
+The revised B5/B6 implementation tasks and ownership are pending agreement. Start those branches from restored main and introduce selected work through new commits. Reverting keeps the original feature commits in ancestry; merging the unchanged reference branches cannot reintroduce them. Do not undo the withdrawal wholesale when integrating a smaller task.
 
 ## Updating the Wiki
 

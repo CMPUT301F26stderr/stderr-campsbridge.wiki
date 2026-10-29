@@ -96,6 +96,6 @@ A calendar view of availability set by a campsite owner for their campsite.
 | Partial saves | Calendar dates may save independently. Refresh confirmed dates after failure, retain unsaved selections, identify affected dates, and offer retry. Never claim the whole range saved if only part succeeded. |
 | Related work | Reuse image selection/upload with Profiles, the calendar with Lottery/Booking, and saved inventory with Discovery. Booked-night viewing and offered-night editing belong to Halfway; general listing editing is Final. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/20#issuecomment-6291422105) · [Submission 2](https://github.com/user-attachments/files/33719382/part-2-campsite-listings-availability-backlog.md).

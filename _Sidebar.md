@@ -2,11 +2,8 @@
 
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
-- [Requirements and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications)
-  - [Project requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Requirements)
-  - [Part 2 requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Requirements)
+- [Feedback and Clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications)
   - [Part 2 TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback)
-  - [Part 3 requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-3-Requirements)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)

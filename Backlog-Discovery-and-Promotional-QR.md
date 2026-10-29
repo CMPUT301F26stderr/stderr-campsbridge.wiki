@@ -169,6 +169,6 @@ Stretch goal, if time permits. Entrants can view a carousel of featured campsite
 | Related work | Campsites owns listing/calendar data; Lottery owns participation; Booking owns reservations. Shared result cards/detail routes support QR and optional recommendations. |
 | WOW scope | ~~Match formula, weights, tie-breaking, and match-score ordering (WOW 2).~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). WOW 5 remains stretch: agree featured-selection and no-preference fallback rules before implementation. Existing preferences and ordinary search/filtering remain. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/user-attachments/files/33699711/discovery-and-promotional-qr-backlog.md).

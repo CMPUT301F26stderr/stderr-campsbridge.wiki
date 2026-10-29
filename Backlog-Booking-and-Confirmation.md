@@ -73,6 +73,6 @@ As a campsite owner, I want entrants to confirm that they have read the campsite
 | Related work | Lottery supplies wins/windows; Campsites supplies availability, limits, price, and rules. Reuse the reservation summary with Reservation management and the alert path with Notifications. |
 | CSV choice | Provide both the notification handoff and CSV export, although the original story permits either. CSV uses saved booking/payment facts; no external payment gateway is needed. |
 
-[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking) · [Requirements and Q&A](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Requirements-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
+[Designs](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking) · [TA clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications) · [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md)
 
 Review history: [Submission 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/15#issuecomment-6235496326).

@@ -1,10 +1,8 @@
-Use the saved course references below for application scope and assignment deliverables. Each page begins with its original website link. Team questions and answers are retained on this page.
+Course requirements: [Project](https://ualberta-cmput301.github.io/projects/project_problem_descr.html) · [Part 2](https://ualberta-cmput301.github.io/projects/project_part2.html) · [Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html)
 
-| Reference | Contents |
-| --- | --- |
-| [Project requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Requirements) | Application description, features, user stories, and optional WOW features. |
-| [Part 2 requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Requirements) | Preparation deliverables: backlog, mockups/storyboards, CRC analysis, and collaboration. |
-| [Part 3 requirements](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-3-Requirements) | Halfway deliverables: working prototype, tests, UML, sprint reviews, and demonstration. |
+## Feedback
+
+[Part 2 TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback)
 
 ## Clarifications
 
