@@ -10,8 +10,10 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
+Yellow marks work in progress; green marks completed work.
+
 ```mermaid
-%%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d"}}}%%
+%%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937"}}}%%
 gantt
     title Halfway implementation and reconciliation
     dateFormat YYYY-MM-DD
@@ -40,7 +42,7 @@ gantt
 
     section Yuduo
     H07 Lottery windows                 :done, h07, 2026-10-27, 1d
-    BK1 Stay inputs and price           :bk1, 2026-10-30, 1d
+    BK1 Stay inputs and price           :active, bk1, 2026-10-30, 1d
     BK2 Calendar                        :bk2, 2026-10-30, 1d
     BK3 Wizard screens                  :bk3, 2026-10-31, 1d
     BK4 Live booking and confirmation   :bk4, 2026-11-01, 1d
@@ -51,7 +53,7 @@ gantt
     section Jingchao
     H01 Display name                    :done, h01, 2026-10-26, 2d
     H02 Email and phone                 :done, h02, 2026-10-27, 2d
-    RS1 Saved reader                    :rs1, 2026-10-30, 1d
+    RS1 Saved reader                    :active, rs1, 2026-10-30, 1d
     RS2 Active reservation lists        :rs2, 2026-10-31, 2d
     RS3 Cancel and reject               :rs3, 2026-11-02, 2d
 
@@ -59,19 +61,19 @@ gantt
     H04 Campsite ordering               :done, h04, 2026-10-26, 2d
     H05 Campsite text match             :done, h05, 2026-10-28, 1d
     H06 Guest capacity                  :done, h06, 2026-10-28, 1d
-    IN1 Receipt state and rules         :in1, 2026-10-30, 2d
+    IN1 Receipt state and rules         :active, in1, 2026-10-30, 2d
     IN2 Inbox interaction               :in2, 2026-11-01, 2d
     IN3 Notification settings           :in3, 2026-11-03, 1d
 
     section Yan
-    Availability helper                 :yanhelper, 2026-10-30, 1d
+    Availability helper                 :active, yanhelper, 2026-10-30, 1d
     AD1 Browse and filters              :ad1, 2026-10-31, 2d
     AD2 Profile inspection              :ad2, 2026-11-02, 1d
     AD3 Image inspection                :ad3, 2026-11-03, 1d
 
     section Jixin
     U6 Notifications and admin UML      :done, u6, 2026-10-27, 1d
-    Participant filter and tests        :jixinhelper, 2026-10-30, 1d
+    Participant filter and tests        :active, jixinhelper, 2026-10-30, 1d
     DOC1 Focus CRC responsibilities     :doc1, 2026-10-31, 1d
     DOC2 Rework UML with feature owners :doc2, 2026-11-01, 3d
     DOC3 Align diagrams with merged code :doc3, 2026-11-04, 1d
