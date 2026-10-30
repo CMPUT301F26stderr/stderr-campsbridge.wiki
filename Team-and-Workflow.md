@@ -13,7 +13,7 @@
 | [Code boundaries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/app/src/main/java/io/github/CMPUT301F26stderr/campsbridge/OWNERSHIP.md) | Which package owns each operation and how they connect. |
 | [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) | Start an assigned issue, update your personal branch, implement, test, open a PR, and synchronize after merging. |
 | [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations) | Repository and Wiki locations, Project identifiers, issue map, native dependencies, and lead merge procedure. |
-| [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan) | Part 3 Gantt chart, baseline schedule, owners, task dependencies, deliverables, and meetings through November 6. |
+| [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan) | Part 3 Gantt chart, feature milestones, documentation review, owners and reconciliation dates through November 6. |
 | [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development) | Helper tests, local task examples, handoff preparation and acceptance. |
 | [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) | Six explicit domain/persistence and UI/control packages, with the U1 example. |
 | [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) | Dated sprint plans, reviews, attendance, decisions, TA feedback, and follow-ups. |
