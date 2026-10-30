@@ -11,22 +11,17 @@ Follow [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbrid
 
 No Firebase account, cloud records, ADB commands, or completion of another teammate's task is needed for a prepared helper example. Local simulations are labelled and do not verify Firestore transactions or cloud delivery.
 
-## Available examples and placeholders
+## Feature assignments
 
-The accepted B1–B4 baselines supply H01 display-name and H02 contact editors, H03 availability, H04 owner inventory, H05/H06 discovery, H07 lottery schedule validation and H08 participant filtering. They use real feature controllers with independent local records. H01/H04/H07 are integrated into main. H01/H04 handoff branches have been removed; H07 was accepted through PR #84. H02/H03 and H05/H06/H08 retain their existing handoffs. B5/B6 are withdrawn and reopened for smaller team-owned implementation tasks. Their H09/H10/H11 handoffs are Blocked and retained as references only; do not merge those branches or start the old assignments. Their contracts and bindings must be reconciled with the revised implementation before new Ready handoffs are supplied. H12/H13 await B7; later catalogue entries remain pending their baselines and handoffs.
+For [#94 through #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan#implementation-and-documentation), start from current `main` and add the milestone's prepared tests to your branch. Add the declarations they need, confirm failures come from missing behavior, then implement. Ask Justin about an unclear contract. You don't need a separate test-handoff branch.
 
-| State | Meaning |
-| --- | --- |
-| Feature scaffold available | The example uses the implemented feature controller. The assigned function may still be pending. |
-| Helper not connected | The baseline has no function reference for this task. Its affected action stays pending; no substitute answer runs. |
-| Assigned function connected | The prepared handoff calls the same function used by its production factory. The binding alone does not establish completion; acceptance also requires implemented behavior, passing tests and review. |
-| Example pending baseline | Wait for the feature baseline and prepared handoff named in the issue. |
+Feature owners handle their own screens, controllers, factories/graphs, rules and tests. Justin reviews shared boundaries and integration. Tests and implementation travel in the same PR; the required checks must pass before merge. Run cross-feature journeys once their real destinations are integrated.
 
-H14 is retired because campsite filtering is already part of its reservation list owner. H15–H24 await B9; their types, contract tests, callers and examples remain pending its handoffs.
+Debug provides local scenarios and previews. Use these while building the screens; Justin helps run the Firebase-connected journeys before release.
 
-The profile examples save only local sample state. Other helper ports may remain disconnected; completing one task never requires implementing a peer task. The shared green baseline contains the example owners; each separate handoff supplies its own initially failing tests, unfinished function, measured-source coverage and production/debug bindings. Follow the issue's branch link rather than assuming those files are already on main.
+The earlier H09 through H13/H15 through H24 assignments are closed Not planned. H03 [#37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37) and H08 [#42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42) still use the small-helper instructions on this page and their named branches.
 
-## Acceptance
+## Helper acceptance
 
 | Check | Required result |
 | --- | --- |
@@ -58,7 +53,7 @@ bash ./gradlew :app:testDebugUnitTest :app:pureLogicCoverage
 
 The Gradle commands require your configured Android Studio JDK/SDK. On Windows, use `gradlew.bat` with the same task arguments. Android Studio can run the named test class without a terminal. The checked-in **Task examples** run configuration opens the debug activity directly; select `debug` before using it. A focused test run alone does not establish coverage for all classes measured by the full gate.
 
-## Preparing a handoff
+## Preparing a small-helper handoff
 
 The lead completes these steps before moving an assigned function to Ready:
 
@@ -69,4 +64,4 @@ The lead completes these steps before moving an assigned function to Ready:
 - Supply the task's exact Android Studio/Gradle test entry point and visible example steps. Teammates do not edit factories, Gradle, or demo bindings.
 - Verify compilation and the documented expected test failures without merging the unfinished handoff into the shared green branch.
 
-On the shared baseline, unfinished helper ports remain null and completed helpers stay connected. Each prepared handoff connects only its assigned unfinished port. H02/H03 retain their accepted B2 handoffs; H05/H06/H08 retain their accepted B3/B4 handoffs. H09/H10/H11 contain the withdrawn B5/B6 code and are reference-only branches; they must not be merged into current main. Their earlier test results are historical evidence for those branches, not current readiness. Prepare replacement handoffs after the relevant baseline is accepted again. If work has already started, merge the issue's updated handoff into the personal branch and preserve the completed helper body; do not replace it with the supplied placeholder. Preparing an example scaffold does not automatically refresh an isolated task branch or make its handoff ready to assign. Update the issue with the accepted baseline and handoff references before changing it to actionable work.
+On the shared baseline, unfinished helper ports remain null and completed helpers stay connected. H03/H08 retain their named handoffs; before starting, merge accepted main and check the documented initial failures. If work has already started, preserve the completed helper body rather than replacing it with a scaffold. Preparing a shared example doesn't establish that an isolated handoff is current: update the issue with actual compilation and failure results before calling a refreshed handoff Ready.
