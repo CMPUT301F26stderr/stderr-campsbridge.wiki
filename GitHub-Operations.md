@@ -78,6 +78,12 @@ Mandatory verification comprises Repository checks, Pre-commit checks, Android c
 
 When preparing later baselines, confirm the accepted main ancestry and review the complete PR diff. Include the intended baseline and necessary CI changes without unintentionally including later features. Coordinate checkout changes with anyone using the shared working directory.
 
+## Shared implementation foundation
+
+[PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) supplies shared repository/platform dependencies, common readers and controls, fixtures, and separate feature graph/factory contracts. It merged into `main` as `363586b216f2ff1a7ee3094edc3cc27c151cadd8`; the reviewed `part3/shared-foundation` branch is retained. All mandatory PR checks passed.
+
+Start new implementation branches from accepted `main`. Booking, reservation readers/lists/actions, Inbox, notification settings and admin inspection still have explicit pending routes. Accepted helper implementations and the existing emulator isolation remain in place. The [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan) describes the feature assignments; their replacement Issues/Project breakdown remains to be published.
+
 ## B0 publication reference
 
 [B0 PR #75](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/75) merged as `f00f9500c09fe4c150b516953a1095d2f0f2fa62`. Its application cutoff is `23a2fad615e3087a4e9d50c2284cc988e6466e8d`; PR head `5c8331ba17441e62bb8cfa602844a0f258ee84e2` adds the isolated emulator-runner script update. This identifies the accepted baseline when selecting later work. Consult the PR and live history for its contents and verification.
