@@ -1,4 +1,4 @@
-[![UI screens with clickable red outlines](https://github.com/user-attachments/assets/f8863b03-88db-464f-9878-5ca81f5bcd01)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf)
+[![UI screens with clickable red outlines](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions-preview.png)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf)
 
 [Open the vector canvas (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Click the red dotted controls to jump to their destinations. Buttons with several destinations have labelled click areas. On completion links advance automatic steps; Back uses each screen’s fixed fallback. Unoutlined controls are static in this PDF.
 
