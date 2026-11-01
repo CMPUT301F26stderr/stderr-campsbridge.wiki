@@ -2,8 +2,7 @@
 
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
-- [Feedback and Clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications)
-  - [Part 2 TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback)
+
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
