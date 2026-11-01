@@ -80,6 +80,18 @@ gantt
     Candidate :milestone, candidate, 2026-11-05, 0d
 ```
 
+Bar labels are short so they fit. The full names are:
+
+| Owner | Milestones |
+| --- | --- |
+| Justin | B0 Shared foundation; B1 Accounts and profiles; B2 Campsite setup; U1 Accounts and session UML; B3 Discovery; B4 Lotteries; D1 Feedback review; Shared base accepted; Review and Merge Commits; Fixes and full-team rehearsal; Submit Part 3 (#74) |
+| Yuduo | H07 Lottery windows; BK1 Stay inputs and price (#110); BK2 Calendar (#111); BK3 Wizard screens (#112); BK4 Live booking and confirmation (#113); NL1 Notification log list (#114); NL2 Event detail (#115); NL3 Recorded audience (#116) |
+| Jingchao | H01 Display name; H02 Email and phone; RS1 Saved reader (#117); RS2 Active reservation lists (#118); RS3 Cancel and reject (#119) |
+| Aron | H04 Campsite ordering; H05 Campsite text match; H06 Guest capacity; IN1 Receipt state and rules (#120); IN2 Inbox interaction (#121); IN3 Notification settings (#122); Combine prototype pages (#104) |
+| Yan | Availability helper (#37); AD1 Browse and filters (#123); AD2 Profile inspection (#124); AD3 Image inspection (#125); Sprint 1 records (#71) |
+| Jixin | U6 Notifications and admin UML; Participant filter (#42); DOC1 Focus CRC responsibilities (#126); DOC2 Rework UML with feature owners (#127); DOC3 Align diagrams with merged code (#128); Sprint 2 records (#72) |
+| Whole team | Feature reviews and backlog updates; Implementation cutoff; Submission candidate |
+
 Yan also owns [meeting notes #91](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/91) and shares [Wiki cleanup #92](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/92) with Jingchao. Both remain open without target dates, so they are not plotted.
 
 ## Implementation and documentation
