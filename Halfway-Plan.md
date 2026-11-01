@@ -13,7 +13,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 Status updated November 1. Red marks unfinished work past its target date; yellow marks current scheduled work; green marks completed work. BK1 to BK3 merged in [PR #107](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/107) and H08 merged in [PR #102](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/102). IN1 is in [PR #105](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/105) and the availability helper is in [PR #106](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/106), both about to merge.
 
 ```mermaid
-%%{init: {"gantt":{"displayMode":"compact"},"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c"}}}%%
+%%{init: {"gantt":{"displayMode":"compact"},"themeVariables":{"sectionBkgColor":"#ffffff","altSectionBkgColor":"#ffffff","sectionBkgColor2":"#ffffff","doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c"}}}%%
 gantt
     title Halfway implementation and reconciliation
     dateFormat YYYY-MM-DD
@@ -25,72 +25,106 @@ gantt
     Feature boundaries and contract checklists :done, prep, 2026-10-29, 1d
 
     section Justin
-    B0 :done, milestone, b0, 2026-10-25, 0d
-    B1 B2 U1 :done, b1, 2026-10-26, 1d
-    B3 B4 D1 :done, b3, 2026-10-27, 1d
-    Shared base :done, base, 2026-10-30, 1d
-    Review and Merge Commits            :active, review, 2026-10-30, 6d
-    Rehearsal :rehearsal, 2026-11-05, 1d
-    Submit #74 :submission, 2026-11-06, 1d
+    B0 Shared foundation :done, milestone, b0, 2026-10-25, 0d
+    Shared base accepted :done, base, 2026-10-30, 1d
+    Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
+
+    section ​​​
+    B1, B2, U1 Accounts, campsite setup, UML :done, b1, 2026-10-26, 1d
+    Fixes and full-team rehearsal :rehearsal, 2026-11-05, 1d
+
+    section ​​​​
+    B3, B4, D1 Discovery, lotteries, feedback :done, b3, 2026-10-27, 1d
+
+    section ​​​​​
+    Review and Merge Commits :active, review, 2026-10-30, 6d
 
     section Yuduo
-    H07 :done, h07, 2026-10-27, 1d
-    BK1 #110 :done, bk1, 2026-10-30, 1d
-    BK2 #111 :done, bk2, 2026-10-30, 1d
-    BK3 #112 :done, bk3, 2026-10-31, 1d
-    BK4 #113 :active, bk4, 2026-11-01, 1d
-    NL1 #114 :nl1, 2026-11-02, 1d
-    NL2 #115 :nl2, 2026-11-03, 1d
-    NL3 #116 :nl3, 2026-11-03, 1d
+    H07 Lottery windows :done, h07, 2026-10-27, 1d
+    BK3 Wizard screens (#112) :done, bk3, 2026-10-31, 1d
+
+    section ​​​​​​​
+    BK1 Stay inputs and price (#110) :done, bk1, 2026-10-30, 1d
+
+    section ​​​​​​​​
+    BK2 Calendar (#111) :done, bk2, 2026-10-30, 1d
+    NL2 Event detail (#115) :nl2, 2026-11-03, 1d
+
+    section ​​​​​​​​​
+    BK4 Live booking and confirmation (#113) :active, bk4, 2026-11-01, 1d
+
+    section ​​​​​​​​​​
+    NL1 Notification log list (#114) :nl1, 2026-11-02, 1d
+
+    section ​​​​​​​​​​​
+    NL3 Recorded audience (#116) :nl3, 2026-11-03, 1d
 
     section Jingchao
-    H01 Display name                    :done, h01, 2026-10-26, 2d
-    H02 Email and phone                 :done, h02, 2026-10-27, 2d
-    RS1 #117 :done, rs1, 2026-10-30, 1d
-    RS2 Lists #118 :active, rs2, 2026-10-31, 2d
-    RS3 Cancel #119 :rs3, 2026-11-02, 2d
+    H01 Display name :done, h01, 2026-10-26, 2d
+    RS1 Saved reader (#117) :done, rs1, 2026-10-30, 1d
+
+    section ​​​​​​​​​​​​​
+    H02 Email and phone :done, h02, 2026-10-27, 2d
+    RS3 Cancel and reject (#119) :rs3, 2026-11-02, 2d
+
+    section ​​​​​​​​​​​​​​
+    RS2 Active reservation lists (#118) :active, rs2, 2026-10-31, 2d
 
     section Aron
-    H04 Campsite ordering               :done, h04, 2026-10-26, 2d
-    H05 :done, h05, 2026-10-28, 1d
-    H06 :done, h06, 2026-10-28, 1d
-    IN1 Rules #120 :done, in1, 2026-10-30, 2d
-    IN2 Inbox #121 :active, in2, 2026-11-01, 2d
-    IN3 #122 :in3, 2026-11-03, 1d
-    Prototypes #104 :active, prototypes, 2026-11-01, 2d
+    H04 Campsite ordering :done, h04, 2026-10-26, 2d
+    IN2 Inbox interaction (#121) :active, in2, 2026-11-01, 2d
+
+    section ​​​​​​​​​​​​​​​​
+    H05 Campsite text match :done, h05, 2026-10-28, 1d
+    Combine prototype pages (#104) :active, prototypes, 2026-11-01, 2d
+
+    section ​​​​​​​​​​​​​​​​​
+    H06 Guest capacity :done, h06, 2026-10-28, 1d
+
+    section ​​​​​​​​​​​​​​​​​​
+    IN1 Receipt state and rules (#120) :done, in1, 2026-10-30, 2d
+
+    section ​​​​​​​​​​​​​​​​​​​
+    IN3 Notification settings (#122) :in3, 2026-11-03, 1d
 
     section Yan
-    H03 #37 :done, yanhelper, 2026-10-30, 1d
-    AD1 Browse #123 :active, ad1, 2026-10-31, 2d
-    AD2 #124 :ad2, 2026-11-02, 1d
-    AD3 #125 :ad3, 2026-11-03, 1d
-    Sprint 1 #71 :active, sprint1, 2026-10-26, 7d
+    Sprint 1 records (#71) :active, sprint1, 2026-10-26, 7d
+    AD3 Image inspection (#125) :ad3, 2026-11-03, 1d
+
+    section ​​​​​​​​​​​​​​​​​​​​​
+    Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​
+    AD1 Browse and filters (#123) :active, ad1, 2026-10-31, 2d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​
+    AD2 Profile inspection (#124) :ad2, 2026-11-02, 1d
 
     section Jixin
-    U6 UML :done, u6, 2026-10-27, 1d
-    H08 #42 :done, jixinhelper, 2026-10-30, 1d
-    DOC1 #126 :crit, doc1, 2026-10-31, 1d
-    DOC2 UML #127 :active, doc2, 2026-11-01, 3d
-    DOC3 #128 :doc3, 2026-11-04, 1d
-    Sprint 2 #72 :sprint2, 2026-11-02, 4d
+    U6 Notifications and admin UML :done, u6, 2026-10-27, 1d
+    Sprint 2 records (#72) :sprint2, 2026-11-02, 4d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​
+    Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​​
+    DOC1 Focus CRC responsibilities (#126) :crit, doc1, 2026-10-31, 1d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​​​
+    DOC2 Rework UML with feature owners (#127) :active, doc2, 2026-11-01, 3d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​​​​
+    DOC3 Align diagrams with merged code (#128) :doc3, 2026-11-04, 1d
 
     section Whole team
     Feature reviews and backlog updates :documents, 2026-10-30, 5d
-    Cutoff :cutoff, 2026-11-03, 1d
-    Candidate :milestone, candidate, 2026-11-05, 0d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​
+    Implementation cutoff :cutoff, 2026-11-03, 1d
+
+    section ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​
+    Submission candidate :milestone, candidate, 2026-11-05, 0d
 ```
-
-Bar labels are short so they fit. The full names are:
-
-| Owner | Milestones |
-| --- | --- |
-| Justin | B0 Shared foundation; B1 Accounts and profiles; B2 Campsite setup; U1 Accounts and session UML; B3 Discovery; B4 Lotteries; D1 Feedback review; Shared base accepted; Review and Merge Commits; Fixes and full-team rehearsal; Submit Part 3 (#74) |
-| Yuduo | H07 Lottery windows; BK1 Stay inputs and price (#110); BK2 Calendar (#111); BK3 Wizard screens (#112); BK4 Live booking and confirmation (#113); NL1 Notification log list (#114); NL2 Event detail (#115); NL3 Recorded audience (#116) |
-| Jingchao | H01 Display name; H02 Email and phone; RS1 Saved reader (#117); RS2 Active reservation lists (#118); RS3 Cancel and reject (#119) |
-| Aron | H04 Campsite ordering; H05 Campsite text match; H06 Guest capacity; IN1 Receipt state and rules (#120); IN2 Inbox interaction (#121); IN3 Notification settings (#122); Combine prototype pages (#104) |
-| Yan | Availability helper (#37); AD1 Browse and filters (#123); AD2 Profile inspection (#124); AD3 Image inspection (#125); Sprint 1 records (#71) |
-| Jixin | U6 Notifications and admin UML; Participant filter (#42); DOC1 Focus CRC responsibilities (#126); DOC2 Rework UML with feature owners (#127); DOC3 Align diagrams with merged code (#128); Sprint 2 records (#72) |
-| Whole team | Feature reviews and backlog updates; Implementation cutoff; Submission candidate |
 
 Yan also owns [meeting notes #91](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/91) and shares [Wiki cleanup #92](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/92) with Jingchao. Both remain open without target dates, so they are not plotted.
 
