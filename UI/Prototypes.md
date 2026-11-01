@@ -1,6 +1,6 @@
 [![UI screens with clickable red outlines](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions-preview.png)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf)
 
-[Open the vector canvas (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Click the red dotted controls to jump to their destinations. Buttons with several destinations have labelled click areas. On completion links advance automatic steps; Back uses each screen’s fixed fallback. Unoutlined controls are static in this PDF.
+[Open the storyboard (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Follow each cursor and arrow to the next screen or a named destination. Click a red dotted control or destination label to jump there. Shared controls use references such as Entrant Home, Owner Home and Admin Home, with matching screen numbers. Automatic state changes are labelled below the screen; unoutlined controls are static.
 
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
