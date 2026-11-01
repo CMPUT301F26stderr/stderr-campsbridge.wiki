@@ -22,12 +22,3 @@
 - [Reservation messaging](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Messaging)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
-
-- [01 · Conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions)
-- [02 · Onboarding and account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account)
-- [03 · Discovery and reviews](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews)
-- [04 · Lotteries and booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking)
-- [05 · Reservations and messaging](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging)
-- [06 · Owner workflows](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows)
-- [07 · Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
-
