@@ -33,15 +33,7 @@ gantt
     B4 Lotteries                        :done, milestone, b4, 2026-10-27, 0d
     D1 Feedback review                  :done, milestone, d1, 2026-10-27, 0d
     Shared base accepted               :done, base, 2026-10-30, 1d
-    Review and integrate member work    :active, integration, 2026-10-30, 5d
-    Automated verification (#64)                 :checks, 2026-10-30, 5d
-    Connected journeys (#65)                     :journeys, 2026-10-30, 5d
-    Debug polish and shared integration :active, polish, 2026-10-31, 4d
-    Demo and sample data (#70)                   :active, demo, 2026-10-28, 8d
-    Backlog and requirement coverage (#67)       :backlog, 2026-11-03, 2d
-    Mockups and storyboard reconciliation (#68)  :storyboard, 2026-11-03, 2d
-    Source, setup and credits audit (#69)        :sourceaudit, 2026-11-03, 2d
-    Final reconciliation and full checks (#73)   :reconcile, 2026-11-04, 1d
+    Review and Merge Commits            :active, review, 2026-10-30, 6d
     Fixes and full-team rehearsal       :rehearsal, 2026-11-05, 1d
     Submit Part 3 (#74)                          :milestone, submission, 2026-11-06, 0d
 
