@@ -10,7 +10,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
-Status updated November 1. Red marks unfinished work past its target date; yellow marks current scheduled work; green marks completed work. BK1 to BK3 merged in [PR #107](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/107) and H08 merged in [PR #102](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/102). IN1 is in [PR #105](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/105) and the availability helper is in [PR #106](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/106), both awaiting review.
+Status updated November 1. Red marks unfinished work past its target date; yellow marks current scheduled work; green marks completed work. BK1 to BK3 merged in [PR #107](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/107) and H08 merged in [PR #102](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/102). IN1 is in [PR #105](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/105) and the availability helper is in [PR #106](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/106), both about to merge.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c"}}}%%
@@ -58,13 +58,13 @@ gantt
     H04 Campsite ordering               :done, h04, 2026-10-26, 2d
     H05 Campsite text match             :done, h05, 2026-10-28, 1d
     H06 Guest capacity                  :done, h06, 2026-10-28, 1d
-    IN1 Receipt state and rules (#120)            :crit, in1, 2026-10-30, 2d
+    IN1 Receipt state and rules (#120)            :done, in1, 2026-10-30, 2d
     IN2 Inbox interaction (#121)                  :active, in2, 2026-11-01, 2d
     IN3 Notification settings (#122)              :in3, 2026-11-03, 1d
     Combine prototype pages (#104)               :active, prototypes, 2026-11-01, 2d
 
     section Yan
-    Availability helper (#37)                    :crit, yanhelper, 2026-10-30, 1d
+    Availability helper (#37)                    :done, yanhelper, 2026-10-30, 1d
     AD1 Browse and filters (#123)                 :active, ad1, 2026-10-31, 2d
     AD2 Profile inspection (#124)                 :ad2, 2026-11-02, 1d
     AD3 Image inspection (#125)                   :ad3, 2026-11-03, 1d
