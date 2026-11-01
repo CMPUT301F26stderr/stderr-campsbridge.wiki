@@ -32,16 +32,3 @@
 - [06 · Owner workflows](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows)
 - [07 · Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
 
-**[Development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide)**
-
-- [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo)
-- [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
-- [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
-
-**[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
-
-- [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
-- [Halfway plan](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
-- [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
-- [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development)
-- [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages)
