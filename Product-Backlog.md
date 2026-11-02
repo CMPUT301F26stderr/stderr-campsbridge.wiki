@@ -29,14 +29,14 @@ Build the Firebase-connected campsite, lottery, and reservation flow, with accou
 
 | Area | Halfway scope |
 | --- | --- |
-| [Accounts and profiles](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Accounts-and-Profiles) | Device-linked identity, profile editing, app policies, and profile images. |
-| [Campsite listings and availability](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Campsite-Listings-and-Availability) | Owner campsite creation/publication, listing and detail views, photo/location entry, and calendar display and offered-night editing. |
-| [Discovery](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Discovery-and-Promotional-QR) | Search, location/date/guest filters, results and summaries, campsite details, and campsite map display. |
-| [Lottery configuration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Configuration-and-Draws) and [participation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Participation) | Single-campsite lottery creation/publication, registration and winner-booking windows, maximum winners, entrant join/leave, owner participant lists, automatic foreground draws, and a manual draw fallback. |
-| [Booking and confirmation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Booking-and-Confirmation) | Winners select available stay dates, acknowledge rules/policies, and confirm a reservation with simulated payment and persistent confirmation. |
-| [Reservation management](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Management) | Entrant and owner active reservation lists, entrant cancellation, owner rejection, and full simulated refunds. |
-| [Notifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Notifications-and-Announcements) | Win/loss notifications, their Inbox presentation and destinations, and the persisted alert preference. |
-| [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Administration) | Read-only browsing of campsites, profiles, images, and notification logs. |
+| [Accounts and profiles](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/129) | Device-linked identity, profile editing, app policies, and profile images. |
+| [Campsite listings and availability](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/132) | Owner campsite creation/publication, listing and detail views, photo/location entry, and calendar display and offered-night editing. |
+| [Discovery](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/133) | Search, location/date/guest filters, results and summaries, campsite details, and campsite map display. |
+| [Lottery configuration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/134) and [participation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/135) | Single-campsite lottery creation/publication, registration and winner-booking windows, maximum winners, entrant join/leave, owner participant lists, automatic foreground draws, and a manual draw fallback. |
+| [Booking and confirmation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/131) | Winners select available stay dates, acknowledge rules/policies, and confirm a reservation with simulated payment and persistent confirmation. |
+| [Reservation management](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/138) | Entrant and owner active reservation lists, entrant cancellation, owner rejection, and full simulated refunds. |
+| [Notifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/136) | Win/loss notifications, their Inbox presentation and destinations, and the persisted alert preference. |
+| [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/130) | Read-only browsing of campsites, profiles, images, and notification logs. |
 
 ### Main demonstration flow
 
@@ -54,14 +54,14 @@ Halfway work may be finished early. Change this release plan and the affected st
 
 | Group | Planning record |
 | --- | --- |
-| Lottery participation | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Participation) |
-| Discovery and promotional QR | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Discovery-and-Promotional-QR) |
-| Administration | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Administration) |
-| Accounts and profiles | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Accounts-and-Profiles) |
-| Lottery configuration and draws | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Lottery-Configuration-and-Draws) |
-| Booking and confirmation | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Booking-and-Confirmation) |
-| Notifications and announcements | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Notifications-and-Announcements) |
-| Ratings and reviews | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Ratings-and-Reviews) |
-| Campsite listings and availability | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Campsite-Listings-and-Availability) |
-| Reservation management | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Management) |
-| Reservation messaging | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Backlog-Reservation-Messaging) |
+| Lottery participation | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/135) |
+| Discovery and promotional QR | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/133) |
+| Administration | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/130) |
+| Accounts and profiles | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/129) |
+| Lottery configuration and draws | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/134) |
+| Booking and confirmation | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/131) |
+| Notifications and announcements | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/136) |
+| Ratings and reviews | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/137) |
+| Campsite listings and availability | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/132) |
+| Reservation management | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/138) |
+| Reservation messaging | [Backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/139) |
