@@ -4,7 +4,6 @@
 
 - [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
-- [CRC review](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cross-Feature-Review)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages)
 - [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
