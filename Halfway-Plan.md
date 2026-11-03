@@ -10,7 +10,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
-Updated November 3. Green marks finished work, yellow marks work scheduled now or waiting for review, red marks overdue implementation, and grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 is shown green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165); its review and merge are still pending.
+Updated November 3. Green marks accepted work. Every unfinished task past its target date is red, including blocked tasks and work awaiting review. Yellow marks work within its planned dates; grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 remains green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165) while review and merge are pending.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af"}}}%%
@@ -58,7 +58,7 @@ gantt
     IN1 Receipt state and rules (#120)            :done, in1, 2026-10-30, 2d
     IN2 Inbox interaction (#121)                  :crit, in2, 2026-11-01, 2d
     IN3 Notification settings (#122)              :active, in3, 2026-11-03, 1d
-    Combine prototype pages (#104)               :done, prototypes, 2026-11-01, 2d
+    Combine prototype pages (#104)               :crit, prototypes, 2026-11-01, 2d
 
     section Yan
     Availability helper (#37)                    :done, yanhelper, 2026-10-30, 1d
@@ -68,10 +68,13 @@ gantt
     Sprint 1 records (#71)                       :done, sprint1, 2026-10-26, 7d
 
     section Jixin
-    U6 Notifications and admin UML      :done, u6, 2026-10-27, 1d
+    U6 Notifications and admin UML (#63)          :done, u6, 2026-10-27, 1d
     Participant filter (#42)                      :done, jixinhelper, 2026-10-30, 1d
-    DOC1 Simplify CRC cards (#126)                :active, doc1, 2026-10-31, 1d
-    DOC2 Finish UML diagrams (#127)               :active, doc2, 2026-11-01, 3d
+    DOC1 Simplify CRC cards (#126)                :crit, doc1, 2026-10-31, 1d
+    U2 Campsite setup and photos (#59)            :active, u2, 2026-11-01, 3d
+    U3 Discovery and availability (#60)           :active, u3, 2026-11-01, 3d
+    U4 Lotteries (#61)                            :active, u4, 2026-11-01, 3d
+    U5 Booking and reservations (#62)             :active, u5, 2026-11-01, 3d
     DOC3 Check diagrams against main (#128)       :doc3, 2026-11-04, 1d
     Sprint 2 records (#72)                       :active, sprint2, 2026-11-02, 4d
 
