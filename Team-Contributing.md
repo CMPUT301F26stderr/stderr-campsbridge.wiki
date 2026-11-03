@@ -16,7 +16,7 @@ Commit with your own Git identity. Push to your own branch and keep it after mer
 - Read the permitted files, function contract, completed example, acceptance criteria, and exact test command. Ask questions in the issue before changing an unclear contract.
 - Check that the task's scaffold and tests are available on `main`. If the issue specifies additional setup or a prepared task branch, follow those instructions. Do not start from the lead's unfinished development branch by default.
 
-Use [Task development](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development) for the local example and acceptance workflow. For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
+Use the assigned issue for the example and acceptance steps. For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
 
 ## 2. Create your branch once
 
