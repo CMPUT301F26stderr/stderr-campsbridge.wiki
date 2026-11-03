@@ -2,7 +2,7 @@ CRC cards describe classes, their responsibilities, and the classes they work wi
 
 Jixin leads the rework to focus on the important model concepts. Original contributors stay credited, and each feature owner reviews the relevant responsibilities and collaborators with him.
 
-[Coverage and shared decisions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cross-Feature-Review) · [Review issue #13](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/13)
+[Original review #13](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/13)
 
 ## Reservation messaging
 

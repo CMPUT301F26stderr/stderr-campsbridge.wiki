@@ -1,6 +1,6 @@
 Accepted UML class diagrams for Part 3. The [shared draw.io document](https://drive.google.com/file/d/18iuiRlERX8_84ta_s8cR4LOujFr72Gfo/view?usp=drive_link) is the editable source; sign in with your **`@ualberta.ca` Google account** and edit only your own package page(s).
 
-[Package assignments and submission instructions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) · [UML notation and drawing style](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation).
+[UML tasks #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127) · [UML notation and drawing style](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation).
 
 ## U1 Accounts, onboarding and session
 

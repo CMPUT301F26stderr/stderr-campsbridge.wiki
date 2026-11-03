@@ -1,8 +1,8 @@
 Plan for the Part 3 Halfway checkpoint on November 6, 2026. The [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#part-3-halfway-checkpoint-november-6) defines feature scope; the [Part 3 requirements](https://ualberta-cmput301.github.io/projects/project_part3.html) define submission deliverables.
 
-Start from `main`, which has the shared foundation. Yuduo, Jingchao, Aron and Yan own the remaining features. Jixin handles CRC/UML after his participant filter; Justin handles shared code, integration and debug polish.
+Start from `main`, which has the shared foundation. Yuduo, Jingchao, Aron and Yan own the remaining features. Jixin handles CRC/UML; Justin handles shared code, integration and debug polish.
 
-Each feature owner adds the milestone's prepared tests before implementing it. No separate handoff branch is needed. Use the [issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) and [Project](https://github.com/orgs/CMPUT301F26stderr/projects/3) to track progress. The old assignments are closed Not planned.
+The teammate building each feature adds the milestone's prepared tests before implementing it. No separate handoff branch is needed. Use the [issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) and [Project](https://github.com/orgs/CMPUT301F26stderr/projects/3) to track progress. The old assignments are closed Not planned.
 
 ## Timeline
 
@@ -12,7 +12,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 remains green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165) while review and merge are pending.
 
-UML tasks #59–#62 have separate work slots below; all four remain due by the end of November 3.
+Bars show planned work slots. Project target dates are submission deadlines; UML tasks #59–#62 are all due by the end of November 3.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -27,12 +27,22 @@ gantt
     Agree on tasks and tests :done, prep, 2026-10-29, 1d
 
     section Justin
-    Shared foundation :done, milestone, b0, 2026-10-25, 0d
-    Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
+    Shared foundation (#25) :done, milestone, b0, 2026-10-25, 0d
+    Accounts and profiles (#26) :done, milestone, b1, 2026-10-26, 0d
+    Campsite setup (#27) :done, milestone, b2, 2026-10-26, 0d
     Account UML (#58) :done, u1, 2026-10-26, 1d
-    Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
+    Discovery (#28) :done, milestone, b3, 2026-10-27, 0d
+    Lotteries (#29) :done, milestone, b4, 2026-10-27, 0d
+    Part 2 feedback (#66) :done, milestone, feedback, 2026-10-27, 0d
     Accept shared base :done, base, 2026-10-30, 1d
     Review and merge PRs :active, review, 2026-10-30, 6d
+    Final automated checks (#64) :q1, 2026-11-04, 1d
+    Connected Firebase journey (#65) :q2, 2026-11-04, 1d
+    Update backlog status (#67) :d2, 2026-11-04, 1d
+    Check mockups and storyboard (#68) :d3, 2026-11-04, 1d
+    Check docs, setup and credits (#69) :d4, 2026-11-04, 1d
+    Prepare demo and sample data (#70) :d5, 2026-11-04, 1d
+    Check deliverables and release (#73) :r1, 2026-11-04, 2d
     Fixes and team rehearsal :rehearsal, 2026-11-05, 1d
     Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
 
@@ -60,7 +70,7 @@ gantt
     Inbox controller (#120) :done, in1, 2026-10-30, 2d
     Inbox screens (#121) :crit, in2, 2026-11-01, 2d
     Notification settings (#122) :active, in3, 2026-11-03, 1d
-    Combine prototype pages (#104) :crit, prototypes, 2026-11-01, 2d
+    Check combined prototype page (#104) :crit, prototypes, 2026-11-01, 2d
 
     section Yan
     Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
@@ -90,37 +100,35 @@ Yan has completed [meeting notes #91](https://github.com/CMPUT301F26stderr/stder
 
 ## Implementation and documentation
 
-Each feature owner handles its screens, controller, navigation/factory and tests. Work through the milestones in order, making small commits at your own pace. Ask Justin before changing shared interfaces.
+The teammate building each feature handles its screens, controller, navigation/factory and tests. Work through the milestones in order, making small commits at your own pace. Ask Justin before changing shared interfaces.
 
 | Owner | Assignment and milestones |
 | --- | --- |
 | Yuduo, @BlerTNN | [Booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94): BK1 stay validation/pricing, BK2 calendar, BK3 wizard screens, BK4 live confirmation. Then [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95): NL1 list, NL2 detail, NL3 audience. |
 | Jingchao, @justinjyc1123 | [Reservations #96](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/96): RS1 saved reservation/payment/terms reader, RS2 Active lists and rules, RS3 cancellation/rejection. |
 | Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): IN1 receipt state and rules, IN2 Inbox interaction, IN3 notification settings. Also [combine the prototype pages #104](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/104), due Nov 2. |
-| Yan, @SheepishYan | Finish [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37), then [admin browse #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): AD1 lists/filters, AD2 profiles, AD3 images. |
-| Jixin, @Jixin521 | Finish [participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42), then [CRC/UML revision #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): DOC1 focused cards, DOC2 diagrams with owners, DOC3 merged-code comparison. |
+| Yan, @SheepishYan | [Availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37) is finished. [Admin pages #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): AD1 lists/filters, AD2 profiles, AD3 images. |
+| Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): review the cards in #126, finish U2–U5 in #59–#62, then check all diagrams against merged code in #128. Participant filtering #42 is finished. |
 | Justin, @by-justin | Shared code/platform, central navigation, debug polish, reviews, integration and release. |
 
-Booking, saved reservations and Inbox can start independently. Prioritize Jingchao's saved reader so booking and Inbox can open it when integrated. Before then, use fixtures for local work. Yuduo builds booking before notification inspection. Yan finishes #37 and Jixin finishes #42 before their next assignments.
+Booking, saved reservations and Inbox can start independently. Prioritize Jingchao's saved reader so booking and Inbox can open it when integrated. Before then, use fixtures for local work. Yuduo builds booking before notification inspection. Yan’s availability helper and Jixin’s participant filter are accepted.
 
 Add the prepared tests and declarations for each milestone, run them to see the missing behavior, then implement. Ask Justin if a contract is unclear. A peer reviews the behavior and Justin reviews integration. [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) covers branches and PRs.
 
-Check progress on October 31 and before the November 3 cutoff. Raise delays early. November 4 is for comparing the merged app with the deliverables and running the full acceptance checks; keep testing and integrating before then.
+Raise delays in the relevant issue before the November 3 cutoff. November 4 is for comparing the merged app with the deliverables and running the full acceptance checks; keep testing and integrating before then.
 
 ## CRC and UML
 
-Jixin leads [#99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99), starting from the existing cards and diagrams. Each feature owner reviews their section with him. Keep the original author credits and check all packages against merged code on November 4.
+Jixin prepares the diagrams and reviews each part with the teammates below. Use [#127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127) for the drawing tasks and [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the drawing style. Keep the original author credits. The final comparison with `main` is [#128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) on November 4.
 
-Use [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) for scope and [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for drawing conventions. The original package assignments are linked below.
-
-| Package | Original assignment |
-| --- | --- |
-| Accounts and session | Justin, [#58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58) |
-| Campsite setup and images | Jingchao, [#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59) |
-| Discovery and availability | Yan, [#60](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/60) |
-| Lotteries | Yuduo, [#61](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/61) |
-| Booking and reservations | Aron, [#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62) |
-| Notifications and admin | Jixin, [#63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63) |
+| Package | Current task | Review with | Original contributor |
+| --- | --- | --- | --- |
+| Accounts and session | Existing [U1 #58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58), check in #128 | Justin | Justin |
+| Campsite setup and photos | [U2 #59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59) | Jingchao and Justin | Jingchao |
+| Discovery and availability | [U3 #60](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/60) | Yan and Justin | Yan |
+| Lotteries | [U4 #61](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/61) | Yuduo and Justin | Yuduo |
+| Booking and reservations | [U5 #62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62) | Yuduo and Jingchao | Aron |
+| Notifications and admin | Existing [U6 #63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63), update in #128 | Aron, Yan and Yuduo | Jixin |
 
 ## Deliverables and verification
 

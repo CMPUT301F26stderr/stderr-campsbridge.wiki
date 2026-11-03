@@ -616,4 +616,4 @@ Lecture reference: PDF page 61 / printed slide 63.
 
 Check that each triangle points to the superclass/interface, each diamond sits beside the whole, and each open arrow matches actual reference direction. Read multiplicities aloud in both directions. Check that composition really implies exclusive parts and linked lifetimes. Keep detailed class definitions in one owning diagram and use name-only references elsewhere. Save the editable `.drawio` source alongside a readable export and a short explanation of responsibilities.
 
-[UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) owns diagram scope, package assignments and delivery. This page owns notation and reusable drawing examples. Page numbers above count PDF pages; printed slide numbers differ later in the lecture.
+[UML tasks #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127) owns diagram scope, package assignments and delivery. This page owns notation and reusable drawing examples. Page numbers above count PDF pages; printed slide numbers differ later in the lecture.

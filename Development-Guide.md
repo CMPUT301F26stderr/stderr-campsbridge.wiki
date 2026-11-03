@@ -6,7 +6,7 @@ Use [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/
 
 ## UML diagrams
 
-Use [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the shared lecture-based style, visual examples and expandable draw.io XML templates. [UML packages](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Packages) defines the diagram scopes and deliverables.
+Use [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the shared lecture-based style, visual examples and expandable draw.io XML templates. [UML tasks #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127) defines the diagram scopes and deliverables.
 
 ## Install local hooks
 
