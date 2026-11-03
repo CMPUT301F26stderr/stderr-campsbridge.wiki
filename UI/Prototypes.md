@@ -6,7 +6,7 @@
 
 Screen numbers match the interactive prototype. On the individual screen pages, red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
 
-Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions) and [selected scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features). ~~Match scores and accessibility settings~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Their images, links, and crossed-out descriptions remain as references. WOW 1/3/4/7 target Final; WOW 5 is stretch. The Halfway commitment is unchanged.
+Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes) and [selected scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features). ~~Match scores and accessibility settings~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Their images, links, and crossed-out descriptions remain as references. WOW 1/3/4/7 target Final; WOW 5 is stretch. The Halfway commitment is unchanged.
 
 | Workspace | Main destinations |
 | --- | --- |
@@ -33,7 +33,7 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | [Owner lottery workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#owner-lottery-workspace) | Manage participants, draw results, reservations, and announcements. |
 | [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration#administration) | Inspect and remove content, switch granted roles, and review logs. |
 
-[Shared UI conventions and component reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+[Shared UI conventions and component reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Design notes
 
@@ -74,7 +74,7 @@ Use Material 3 and one shared visual style across all workspaces. Screen images 
 </tr>
 </tbody>
 </table>
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Onboarding
 
@@ -281,7 +281,7 @@ Settings → preferences / notifications / ~~accessibility~~ / account / policie
 </table>
 Nearby discovery, review threads, and reactions are selected Final features. The carousel is stretch. <s>Match scores and best-match ordering</s> are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); retain the normal search/results screen and filters.
 
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Explore & campsite details
 
@@ -418,7 +418,7 @@ Campsite → reviews → review thread; the review editor returns to reviews, an
 </tr>
 </tbody>
 </table>
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Entrant lotteries
 
@@ -667,7 +667,7 @@ Winning opportunity → campsite choice when needed → dates → guests → rul
 </table>
 Reservation maps (WOW 1) and two-way reservation messaging (WOW 7) are selected for Final. Owner sending and entrant reading remain course-required behavior; entrant replies are the selected WOW extension. The Halfway scope is unchanged.
 
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Reservations & payments
 
@@ -892,7 +892,7 @@ Inbox → related lottery / reservation / announcement / conversation; conversat
 </tr>
 </tbody>
 </table>
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Owner campsite workspace
 
@@ -1187,7 +1187,7 @@ My lotteries → management → configuration / participants / reservations / an
 </tr>
 </tbody>
 </table>
-These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions).
+These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
 ## Administration
 

@@ -14,7 +14,6 @@
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
-- [UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/01-Conventions)
 - [Onboarding and account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account)
 - [Discovery and reviews](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews)
 - [Lotteries and booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking)
