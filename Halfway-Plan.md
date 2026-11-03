@@ -27,22 +27,12 @@ gantt
     Agree on tasks and tests :done, prep, 2026-10-29, 1d
 
     section Justin
-    Shared foundation (#25) :done, milestone, b0, 2026-10-25, 0d
-    Accounts and profiles (#26) :done, milestone, b1, 2026-10-26, 0d
-    Campsite setup (#27) :done, milestone, b2, 2026-10-26, 0d
+    Shared foundation :done, milestone, b0, 2026-10-25, 0d
+    Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
     Account UML (#58) :done, u1, 2026-10-26, 1d
-    Discovery (#28) :done, milestone, b3, 2026-10-27, 0d
-    Lotteries (#29) :done, milestone, b4, 2026-10-27, 0d
-    Part 2 feedback (#66) :done, milestone, feedback, 2026-10-27, 0d
+    Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
     Accept shared base :done, base, 2026-10-30, 1d
     Review and merge PRs :active, review, 2026-10-30, 6d
-    Final automated checks (#64) :q1, 2026-11-04, 1d
-    Connected Firebase journey (#65) :q2, 2026-11-04, 1d
-    Update backlog status (#67) :d2, 2026-11-04, 1d
-    Check mockups and storyboard (#68) :d3, 2026-11-04, 1d
-    Check docs, setup and credits (#69) :d4, 2026-11-04, 1d
-    Prepare demo and sample data (#70) :d5, 2026-11-04, 1d
-    Check deliverables and release (#73) :r1, 2026-11-04, 2d
     Fixes and team rehearsal :rehearsal, 2026-11-05, 1d
     Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
 
@@ -70,7 +60,6 @@ gantt
     Inbox controller (#120) :done, in1, 2026-10-30, 2d
     Inbox screens (#121) :crit, in2, 2026-11-01, 2d
     Notification settings (#122) :active, in3, 2026-11-03, 1d
-    Check combined prototype page (#104) :crit, prototypes, 2026-11-01, 2d
 
     section Yan
     Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
@@ -106,7 +95,7 @@ The teammate building each feature handles its screens, controller, navigation/f
 | --- | --- |
 | Yuduo, @BlerTNN | [Booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94): BK1 stay validation/pricing, BK2 calendar, BK3 wizard screens, BK4 live confirmation. Then [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95): NL1 list, NL2 detail, NL3 audience. |
 | Jingchao, @justinjyc1123 | [Reservations #96](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/96): RS1 saved reservation/payment/terms reader, RS2 Active lists and rules, RS3 cancellation/rejection. |
-| Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): IN1 receipt state and rules, IN2 Inbox interaction, IN3 notification settings. Also [combine the prototype pages #104](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/104), due Nov 2. |
+| Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): IN1 receipt state and rules, IN2 Inbox interaction, IN3 notification settings. |
 | Yan, @SheepishYan | [Availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37) is finished. [Admin pages #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): AD1 lists/filters, AD2 profiles, AD3 images. |
 | Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): review the cards in #126, finish U2–U5 in #59–#62, then check all diagrams against merged code in #128. Participant filtering #42 is finished. |
 | Justin, @by-justin | Shared code/platform, central navigation, debug polish, reviews, integration and release. |
