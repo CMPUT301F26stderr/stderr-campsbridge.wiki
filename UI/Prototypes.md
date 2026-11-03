@@ -1,6 +1,6 @@
 [![UI screens with clickable red outlines](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions-preview.png)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf)
 
-[Open the storyboard (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Follow the arrows between screens. A destination uses a tag only when more than five different screens link to it. Small repeated screens keep crowded branches and longer transitions together. Click a red dotted control, destination screen or tag to jump there. Automatic state changes are labelled; unoutlined controls are static.
+[Open the storyboard (PDF)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/Campsbridge-UI-Transitions.pdf). Follow the labeled arrows from each cursor. A line bridge marks a crossing, not a connection. Each screen appears once; destination tags are used only when more than five different screens lead to it. Click a red dotted control or arrow label to jump to its destination. Automatic state changes are marked explicitly.
 
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
