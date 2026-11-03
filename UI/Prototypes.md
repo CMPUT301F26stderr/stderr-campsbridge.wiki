@@ -21,8 +21,8 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | [Onboarding](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#onboarding) | Choose an entrant or owner experience and set up a profile. |
 | [Profile & account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#profile--account) | Edit personal details, switch workspaces, and remove an account. |
 | [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
-| [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
-| [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#reviews--replies) | Ratings, reactions, and review threads. |
+| [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
+| [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#reviews--replies) | Ratings, reactions, and review threads. |
 | [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |
 | [Booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#booking-flow) | Choose a campsite and dates, accept rules, and confirm a stay. |
 | [Reservations & payments](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging#reservations--payments) | Reservation history, cancellation, owner rejection, and simulated refunds. |
