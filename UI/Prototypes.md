@@ -18,9 +18,9 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 
 | Functionality | What it shows |
 | --- | --- |
-| [Onboarding](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#onboarding) | Choose an entrant or owner experience and set up a profile. |
-| [Profile & account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#profile--account) | Edit personal details, switch workspaces, and remove an account. |
-| [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
+| [Onboarding](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#onboarding) | Choose an entrant or owner experience and set up a profile. |
+| [Profile & account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#profile--account) | Edit personal details, switch workspaces, and remove an account. |
+| [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
 | [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
 | [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/03-Discovery-and-Reviews#reviews--replies) | Ratings, reactions, and review threads. |
 | [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |

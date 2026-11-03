@@ -18,7 +18,7 @@ Account identity, roles, embedded preferences/settings, profile updates, and the
 
 ### B. UI and control
 
-Startup, onboarding, and profile controllers with their state, drafts, and service relationships. Workspace selection never grants a role; profile edits and photo saves are explicit actions. Existing [onboarding and account illustrations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/02-Onboarding-and-Account) provide the UI references.
+Startup, onboarding, and profile controllers with their state, drafts, and service relationships. Workspace selection never grants a role; profile edits and photo saves are explicit actions. Existing [onboarding and account illustrations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#onboarding) provide the UI references.
 
 ![U1 B: Session, onboarding and profile control](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/U1-B-UI-and-Control.svg)
 
