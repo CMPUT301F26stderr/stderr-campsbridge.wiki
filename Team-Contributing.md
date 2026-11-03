@@ -107,7 +107,7 @@ The active `main` ruleset requires:
 - Resolved review conversations.
 - An up-to-date branch and a successful **CI ready** check.
 
-These are the normal contributor requirements. For a self-authored lead PR, @by-justin uses the existing review bypass only after every mandatory check succeeds on the final head. This exception does not provide an approving review and can also bypass checks, so successful verification must be confirmed first. The [GitHub operations reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations#main-and-merge-policy) gives the guarded merge command. Teammate PRs continue to require the normal review.
+These are the normal contributor requirements. For a self-authored lead PR, @by-justin uses the existing review bypass only after every mandatory check succeeds on the final head. This exception does not provide an approving review and can also bypass checks, so successful verification must be confirmed first. Teammate PRs continue to require the normal review.
 
 | GitHub reports | What to do |
 | --- | --- |
