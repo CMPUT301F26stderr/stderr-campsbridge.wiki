@@ -10,7 +10,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
-Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 remains green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165) while review and merge are pending.
+Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 is merged in [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165).
 
 UML deadlines: U2 #59 on Nov 1, U3 #60 on Nov 2, and U4 #61 and U5 #62 on Nov 3.
 
@@ -60,7 +60,7 @@ gantt
 
     section Yan
     H03 Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
-    AD1 Admin lists and filters (#123) :crit, ad1, 2026-10-31, 2d
+    AD1 Admin lists and filters (#123) :done, ad1, 2026-10-31, 2d
     AD2 Profile inspection (#124) :crit, ad2, 2026-11-02, 1d
     AD3 Image inspection (#125) :active, ad3, 2026-11-03, 1d
     S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
