@@ -27,10 +27,10 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | [Booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#booking-flow) | Choose a campsite and dates, accept rules, and confirm a stay. |
 | [Reservations & payments](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#reservations--payments) | Reservation history, cancellation, owner rejection, and simulated refunds. |
 | [Inbox & conversations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#inbox--conversations) | Notifications, announcements, and reservation messages. |
-| [Owner campsite workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#owner-campsite-workspace) | Manage listings, view availability, and share a promotional QR code. |
-| [Campsite setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#campsite-setup) | Enter campsite details, upload a photo, offer nights, and publish. |
-| [Lottery setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#lottery-setup) | Allocate campsites and nights, set windows and capacity, and publish. |
-| [Owner lottery workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#owner-lottery-workspace) | Manage participants, draw results, reservations, and announcements. |
+| [Owner campsite workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#owner-campsite-workspace) | Manage listings, view availability, and share a promotional QR code. |
+| [Campsite setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#campsite-setup) | Enter campsite details, upload a photo, offer nights, and publish. |
+| [Lottery setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#lottery-setup) | Allocate campsites and nights, set windows and capacity, and publish. |
+| [Owner lottery workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#owner-lottery-workspace) | Manage participants, draw results, reservations, and announcements. |
 | [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration#administration) | Inspect and remove content, switch granted roles, and review logs. |
 
 [Shared UI conventions and component reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).

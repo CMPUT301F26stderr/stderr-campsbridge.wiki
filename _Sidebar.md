@@ -14,7 +14,6 @@
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
-- [Owner workflows](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows)
 - [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
 
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
