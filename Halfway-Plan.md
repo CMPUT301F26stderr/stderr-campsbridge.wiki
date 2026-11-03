@@ -75,8 +75,8 @@ gantt
     Simplify CRC cards (#126) :crit, doc1, 2026-10-31, 1d
     Campsite and photo UML (#59) :active, u2, 2026-11-01, 1d
     Discovery and calendar UML (#60) :active, u3, 2026-11-02, 1d
-    Lottery UML (#61) :active, u4, 2026-11-03, 12h
-    Booking and reservation UML (#62) :active, u5, after u4, 12h
+    Lottery UML (#61) :active, u4, 2026-11-03, 1d
+    Booking and reservation UML (#62) :active, u5, 2026-11-03, 1d
     Check diagrams against code (#128) :doc3, 2026-11-04, 1d
     Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
 
