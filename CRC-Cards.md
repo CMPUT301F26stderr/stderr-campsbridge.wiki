@@ -4,8 +4,8 @@ Jixin leads the rework to focus on the important model concepts. Original contri
 
 [Original review #13](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/13)
 We revised the CRC cards so now it groups the related classes and combine repeated responsibilities so it's easier to follow. The shared Firebase and storage responsibilities are put in the Database card. Also, we standardized the card names, collaborator labels, and formatting across the diagrams.
-<img width="1674" height="4072" alt="Part2_Drawings-Put togetherPage drawio (1)" src="https://github.com/user-attachments/assets/0a988d65-4068-4702-b374-3067a2c48728" />
 
+![Revised CRC cards](https://github.com/user-attachments/assets/9238b313-f7b0-42e7-93b7-737cc4b764bd)
 
 ## Updating cards
 
