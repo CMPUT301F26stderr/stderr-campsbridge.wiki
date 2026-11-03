@@ -4,7 +4,7 @@
 
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
-Screen numbers match the interactive prototype. On the individual screen pages, red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
+Screen numbers match the interactive prototype. Red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
 
 Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes) and [selected scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features). ~~Match scores and accessibility settings~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Their images, links, and crossed-out descriptions remain as references. WOW 1/3/4/7 target Final; WOW 5 is stretch. The Halfway commitment is unchanged.
 
@@ -31,7 +31,7 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | [Campsite setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#campsite-setup) | Enter campsite details, upload a photo, offer nights, and publish. |
 | [Lottery setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#lottery-setup) | Allocate campsites and nights, set windows and capacity, and publish. |
 | [Owner lottery workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#owner-lottery-workspace) | Manage participants, draw results, reservations, and announcements. |
-| [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration#administration) | Inspect and remove content, switch granted roles, and review logs. |
+| [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#administration) | Inspect and remove content, switch granted roles, and review logs. |
 
 [Shared UI conventions and component reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 

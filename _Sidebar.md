@@ -14,8 +14,6 @@
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
-- [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
-
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
 
 - [Halfway plan and Gantt chart](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
