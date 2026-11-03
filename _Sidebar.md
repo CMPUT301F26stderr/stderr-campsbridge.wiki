@@ -34,7 +34,6 @@
 
 - [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
 - [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo)
-- [Persistence](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Persistence)
 - [Design decisions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Design-Decisions)
 - [Helper tasks](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Task-Development)
 - [GitHub operations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/GitHub-Operations)
