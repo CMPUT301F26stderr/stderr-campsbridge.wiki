@@ -23,8 +23,8 @@ Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-c
 | [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
 | [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
 | [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#reviews--replies) | Ratings, reactions, and review threads. |
-| [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |
-| [Booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking#booking-flow) | Choose a campsite and dates, accept rules, and confirm a stay. |
+| [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |
+| [Booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#booking-flow) | Choose a campsite and dates, accept rules, and confirm a stay. |
 | [Reservations & payments](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging#reservations--payments) | Reservation history, cancellation, owner rejection, and simulated refunds. |
 | [Inbox & conversations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging#inbox--conversations) | Notifications, announcements, and reservation messages. |
 | [Owner campsite workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows#owner-campsite-workspace) | Manage listings, view availability, and share a promotional QR code. |

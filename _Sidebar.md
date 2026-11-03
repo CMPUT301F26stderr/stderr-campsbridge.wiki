@@ -14,7 +14,6 @@
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
-- [Lotteries and booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/04-Lotteries-and-Booking)
 - [Reservations and messaging](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging)
 - [Owner workflows](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/06-Owner-Workflows)
 - [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration)
