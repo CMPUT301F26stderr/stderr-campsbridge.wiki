@@ -6,7 +6,7 @@ Course requirements: [Project](https://ualberta-cmput301.github.io/projects/proj
 
 ## Clarifications
 
-The questions and answers below are reproduced from the project notes. When an answer leaves a choice to the team, record the chosen behavior in [Design decisions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Design-Decisions); the answer itself does not settle that choice.
+The questions and answers below are reproduced from the project notes. When an answer leaves a choice to the team, record the decision in the relevant issue; the answer itself does not settle that choice.
 
 ### Lottery and Booking
 
