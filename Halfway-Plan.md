@@ -12,7 +12,7 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 remains green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165) while review and merge are pending.
 
-Bars show planned work slots. Project target dates are submission deadlines; UML tasks #59–#62 are all due by the end of November 3.
+UML deadlines: U2 #59 on Nov 1, U3 #60 on Nov 2, and U4 #61 and U5 #62 on Nov 3.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -27,57 +27,54 @@ gantt
     Agree on tasks and tests :done, prep, 2026-10-29, 1d
 
     section Justin
-    Shared foundation :done, milestone, b0, 2026-10-25, 0d
-    Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
-    Account UML (#58) :done, u1, 2026-10-26, 1d
-    Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
-    Accept shared base :done, base, 2026-10-30, 1d
-    Review and merge PRs :active, review, 2026-10-30, 6d
-    Fixes and team rehearsal :rehearsal, 2026-11-05, 1d
-    Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
+    B0 Shared foundation :done, milestone, b0, 2026-10-25, 0d
+    B1, B2 Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
+    B3, B4, D1 Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
+    U1 (#58), shared work, reviews and release :active, lead, 2026-10-26, 11d
+    R2 Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
 
     section Yuduo
-    Lottery windows (#41) :done, h07, 2026-10-27, 1d
-    Stay inputs and price (#110) :done, bk1, 2026-10-30, 1d
-    Booking calendar (#111) :done, bk2, 2026-10-30, 1d
-    Booking wizard (#112) :done, bk3, 2026-10-31, 1d
-    Booking confirmation (#113) :done, bk4, 2026-11-01, 1d
-    Notification list (#114) :crit, nl1, 2026-11-02, 1d
-    Notification details (#115) :active, nl2, 2026-11-03, 1d
-    Notification recipients (#116) :active, nl3, 2026-11-03, 1d
+    H07 Lottery windows (#41) :done, h07, 2026-10-27, 1d
+    BK1 Stay inputs and price (#110) :done, bk1, 2026-10-30, 1d
+    BK2 Booking calendar (#111) :done, bk2, 2026-10-30, 1d
+    BK3 Booking wizard (#112) :done, bk3, 2026-10-31, 1d
+    BK4 Booking confirmation (#113) :done, bk4, 2026-11-01, 1d
+    NL1 Notification list (#114) :crit, nl1, 2026-11-02, 1d
+    NL2 Notification details (#115) :active, nl2, 2026-11-03, 1d
+    NL3 Notification recipients (#116) :active, nl3, 2026-11-03, 1d
 
     section Jingchao
-    Display name (#35) :done, h01, 2026-10-26, 2d
-    Email and phone (#36) :done, h02, 2026-10-27, 2d
-    Saved reservation (#117) :done, rs1, 2026-10-30, 1d
-    Active reservations (#118) :done, rs2, 2026-10-31, 2d
-    Cancel and reject (#119) :active, rs3, 2026-11-02, 2d
+    H01 Display name (#35) :done, h01, 2026-10-26, 2d
+    H02 Email and phone (#36) :done, h02, 2026-10-27, 2d
+    RS1 Saved reservation (#117) :done, rs1, 2026-10-30, 1d
+    RS2 Active reservations (#118) :done, rs2, 2026-10-31, 2d
+    RS3 Cancel and reject (#119) :active, rs3, 2026-11-02, 2d
 
     section Aron
-    Campsite ordering (#38) :done, h04, 2026-10-26, 2d
-    Campsite text search (#39) :done, h05, 2026-10-28, 1d
-    Guest capacity (#40) :done, h06, 2026-10-28, 1d
-    Inbox controller (#120) :done, in1, 2026-10-30, 2d
-    Inbox screens (#121) :crit, in2, 2026-11-01, 2d
-    Notification settings (#122) :active, in3, 2026-11-03, 1d
+    H04 Campsite ordering (#38) :done, h04, 2026-10-26, 2d
+    H05 Campsite text search (#39) :done, h05, 2026-10-28, 1d
+    H06 Guest capacity (#40) :done, h06, 2026-10-28, 1d
+    IN1 Inbox controller (#120) :done, in1, 2026-10-30, 2d
+    IN2 Inbox screens (#121) :crit, in2, 2026-11-01, 2d
+    IN3 Notification settings (#122) :active, in3, 2026-11-03, 1d
 
     section Yan
-    Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
-    Admin lists and filters (#123) :crit, ad1, 2026-10-31, 2d
-    Profile inspection (#124) :crit, ad2, 2026-11-02, 1d
-    Image inspection (#125) :active, ad3, 2026-11-03, 1d
-    Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
+    H03 Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
+    AD1 Admin lists and filters (#123) :crit, ad1, 2026-10-31, 2d
+    AD2 Profile inspection (#124) :crit, ad2, 2026-11-02, 1d
+    AD3 Image inspection (#125) :active, ad3, 2026-11-03, 1d
+    S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
 
     section Jixin
-    Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
-    Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
-    Simplify CRC cards (#126) :crit, doc1, 2026-10-31, 1d
-    Campsite and photo UML (#59) :active, u2, 2026-11-01, 1d
-    Discovery and calendar UML (#60) :active, u3, 2026-11-02, 1d
-    Lottery UML (#61) :active, u4, 2026-11-03, 1d
-    Booking and reservation UML (#62) :active, u5, 2026-11-03, 1d
-    Check diagrams against code (#128) :doc3, 2026-11-04, 1d
-    Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
+    U6 Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
+    H08 Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
+    DOC1 Simplify CRC cards (#126) :crit, doc1, 2026-10-31, 1d
+    U2 Campsite and photo UML (#59) :crit, u2, 2026-11-01, 1d
+    U3 Discovery and calendar UML (#60) :crit, u3, 2026-11-02, 1d
+    U4 Lottery UML (#61) :active, u4, 2026-11-03, 1d
+    U5 Booking and reservation UML (#62) :active, u5, 2026-11-03, 1d
+    DOC3 Check diagrams against code (#128) :doc3, 2026-11-04, 1d
+    S2 Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
 
     section Whole team
     Review features and backlog :active, documents, 2026-10-30, 5d
