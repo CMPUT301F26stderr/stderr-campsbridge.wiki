@@ -12,6 +12,8 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 remains green for [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165) while review and merge are pending.
 
+UML tasks #59–#62 have separate work slots below; all four remain due by the end of November 3.
+
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
 gantt
@@ -71,10 +73,10 @@ gantt
     Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
     Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
     Simplify CRC cards (#126) :crit, doc1, 2026-10-31, 1d
-    Campsite and photo UML (#59) :active, u2, 2026-11-01, 3d
-    Discovery and calendar UML (#60) :active, u3, 2026-11-01, 3d
-    Lottery UML (#61) :active, u4, 2026-11-01, 3d
-    Booking and reservation UML (#62) :active, u5, 2026-11-01, 3d
+    Campsite and photo UML (#59) :active, u2, 2026-11-01, 1d
+    Discovery and calendar UML (#60) :active, u3, 2026-11-02, 1d
+    Lottery UML (#61) :active, u4, 2026-11-03, 12h
+    Booking and reservation UML (#62) :active, u5, after u4, 12h
     Check diagrams against code (#128) :doc3, 2026-11-04, 1d
     Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
 
