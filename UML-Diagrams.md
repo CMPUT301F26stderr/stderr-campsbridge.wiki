@@ -40,7 +40,7 @@ Notifications contain shared immutable content and embedded subject/announcement
 
 ### B. UI and control
 
-Inbox controllers expose presentation state and resolve event content through shared repository contracts. Only Inbox actions acknowledge read state; administrator browsing, logs and audience inspection remain read-only. The separate screen sketch shows navigation without treating screens as model classes. See the existing [Inbox](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/05-Reservations-and-Messaging) and [administration illustrations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration).
+Inbox controllers expose presentation state and resolve event content through shared repository contracts. Only Inbox actions acknowledge read state; administrator browsing, logs and audience inspection remain read-only. The separate screen sketch shows navigation without treating screens as model classes. See the existing [Inbox](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#inbox--conversations) and [administration illustrations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/07-Administration).
 
 ![U6 B: Inbox and administration screens and controllers](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/U6-B-UI-and-Control.svg)
 
