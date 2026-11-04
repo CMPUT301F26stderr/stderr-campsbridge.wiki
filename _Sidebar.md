@@ -6,8 +6,6 @@
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
-- [Feedback and clarifications](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Feedback-and-Clarifications)
-- [Part 2 feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
