@@ -1,6 +1,6 @@
 **[Home](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Home)**
 
-**[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
+**Project**
 
 
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
