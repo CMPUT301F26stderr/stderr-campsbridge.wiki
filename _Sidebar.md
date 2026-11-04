@@ -5,13 +5,13 @@
 
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
-- [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
 
 **[Prototypes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)**
 
 **[Team](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-and-Workflow)**
 
+- [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
 - [Halfway plan and Gantt chart](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
 - [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
 - [Meeting 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-1)
