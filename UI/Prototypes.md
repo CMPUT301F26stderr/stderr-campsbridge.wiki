@@ -4,55 +4,6 @@
 
 [Open the interactive storyboard](https://cmput301f26stderr.github.io/stderr-campsbridge/).
 
-Screen numbers match the interactive prototype. Red dotted outlines and destination labels show the linked controls. Requirement IDs appear under each image.
-
-Follow the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes) and [selected scope](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#selected-wow-features). ~~Match scores and accessibility settings~~ are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). Their images, links, and crossed-out descriptions remain as references. WOW 1/3/4/7 target Final; WOW 5 is stretch. The Halfway commitment is unchanged.
-
-| Workspace | Main destinations |
-| --- | --- |
-| Entrant | Explore · My lotteries · Reservations · Inbox · Profile |
-| Owner | Campsites · Lotteries · Reservations · Inbox · Profile |
-| Administrator | Browse · Logs · Profile |
-
-## Screen groups
-
-| Functionality | What it shows |
-| --- | --- |
-| [Onboarding](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#onboarding) | Choose an entrant or owner experience and set up a profile. |
-| [Profile & account](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#profile--account) | Edit personal details, switch workspaces, and remove an account. |
-| [Settings & policies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#settings--policies) | Camping preferences, notifications, ~~accessibility~~ (dropped per TA feedback), and policies. |
-| [Explore & campsite details](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#explore--campsite-details) | Search, filters, maps, campsite information, and lottery entry. |
-| [Reviews & replies](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#reviews--replies) | Ratings, reactions, and review threads. |
-| [Entrant lotteries](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#entrant-lotteries) | Join or leave a waitlist, check results, and accept or decline an opportunity. |
-| [Booking](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#booking-flow) | Choose a campsite and dates, accept rules, and confirm a stay. |
-| [Reservations & payments](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#reservations--payments) | Reservation history, cancellation, owner rejection, and simulated refunds. |
-| [Inbox & conversations](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#inbox--conversations) | Notifications, announcements, and reservation messages. |
-| [Owner campsite workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#owner-campsite-workspace) | Manage listings, view availability, and share a promotional QR code. |
-| [Campsite setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#campsite-setup) | Enter campsite details, upload a photo, offer nights, and publish. |
-| [Lottery setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#lottery-setup) | Allocate campsites and nights, set windows and capacity, and publish. |
-| [Owner lottery workspace](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#owner-lottery-workspace) | Manage participants, draw results, reservations, and announcements. |
-| [Administration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#administration) | Inspect and remove content, switch granted roles, and review logs. |
-
-[Shared UI conventions and component reference](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
-
-## Design notes
-
-- QR scanning, photo picking, and file sharing use Android or library surfaces. Their controls do not introduce another app screen.
-- Drawing and result screens show the visible states. Automatic drawing at registration close needs no owner interaction; the manual draw is a fallback.
-- The prototype uses sample content and does not establish implementation coverage. Saved data, alerts, maps, and communication need verified application wiring; recommendations remain stretch. Do not implement the crossed-out accessibility rows, match badges, or best-match scoring shown in retained images.
-
-Use Material 3 and one shared visual style across all workspaces. Screen images guide content and flow; they do not define separate styles.
-
-| Area | Shared rule |
-| --- | --- |
-| Theme | White surfaces, Inter, green #00874A, supporting green #006E3B, text #18231D, and error/destructive reference #A83836. Check readable contrast. |
-| Headers | Resting app bar and content share a white surface. No permanent title divider or contrasting header band; row/section dividers are fine. |
-| Controls | Reuse actions, fields, navigation, summaries, status labels, dialogs, and progress where useful. Prefer standard Material controls; avoid custom-drawn ordinary controls and overly complex wrappers. |
-| Calendars | Use Material date/range/time pickers for ordinary input. Share one availability calendar for viewing, offering nights, lottery allocation, and booking; screenshot grids are illustrative. |
-| Layout | Fill the available window, including short source frames. Allow scrolling for small screens, keyboards, and enlarged text. |
-| Feedback | Preserve input after failure, prevent repeated submission, and confirm success only after saving succeeds. |
-| Text, status, and integrations | Keep status meaningful without color alone and preserve system-text scaling. <s>Color-blind and font/control-size settings screens</s> are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); existing theme behavior and tests remain. Maps, photos, QR, and system pickers use suitable integrations. |
-
 ## Shared controls
 
 <table>
