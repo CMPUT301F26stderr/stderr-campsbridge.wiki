@@ -2,7 +2,7 @@
 
 **[Project](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Project-Overview)**
 
-- [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog)
+
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
 - [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
