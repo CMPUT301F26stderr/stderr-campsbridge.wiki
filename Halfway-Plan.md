@@ -30,7 +30,7 @@ gantt
     B0 Shared foundation :done, milestone, b0, 2026-10-25, 0d
     B1, B2 Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
     B3, B4, D1 Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
-    U1 (#58), shared work, reviews and release :active, lead, 2026-10-26, 11d
+    U1 (#58), shared work, reviews and release :lead, 2026-10-26, 11d
     R2 Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
 
     section Yuduo
@@ -40,15 +40,15 @@ gantt
     BK3 Booking wizard (#112) :done, bk3, 2026-10-31, 1d
     BK4 Booking confirmation (#113) :done, bk4, 2026-11-01, 1d
     NL1 Notification list (#114) :crit, nl1, 2026-11-02, 1d
-    NL2 Notification details (#115) :active, nl2, 2026-11-03, 1d
-    NL3 Notification recipients (#116) :active, nl3, 2026-11-03, 1d
+    NL2 Notification details (#115) :crit, nl2, 2026-11-03, 1d
+    NL3 Notification recipients (#116) :crit, nl3, 2026-11-03, 1d
 
     section Jingchao
     H01 Display name (#35) :done, h01, 2026-10-26, 2d
     H02 Email and phone (#36) :done, h02, 2026-10-27, 2d
     RS1 Saved reservation (#117) :done, rs1, 2026-10-30, 1d
     RS2 Active reservations (#118) :done, rs2, 2026-10-31, 2d
-    RS3 Cancel and reject (#119) :active, rs3, 2026-11-02, 2d
+    RS3 Cancel and reject (#119) :done, rs3, 2026-11-02, 2d
 
     section Aron
     H04 Campsite ordering (#38) :done, h04, 2026-10-26, 2d
@@ -56,29 +56,29 @@ gantt
     H06 Guest capacity (#40) :done, h06, 2026-10-28, 1d
     IN1 Inbox controller (#120) :done, in1, 2026-10-30, 2d
     IN2 Inbox screens (#121) :crit, in2, 2026-11-01, 2d
-    IN3 Notification settings (#122) :active, in3, 2026-11-03, 1d
+    IN3 Notification settings (#122) :crit, in3, 2026-11-03, 1d
 
     section Yan
     H03 Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
     AD1 Admin lists and filters (#123) :done, ad1, 2026-10-31, 2d
     AD2 Profile inspection (#124) :crit, ad2, 2026-11-02, 1d
-    AD3 Image inspection (#125) :active, ad3, 2026-11-03, 1d
+    AD3 Image inspection (#125) :crit, ad3, 2026-11-03, 1d
     S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
-    S2 Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
+    S2 Sprint 2 records (#72) :sprint2, 2026-11-02, 4d
 
     section Jixin
     U6 Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
     H08 Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
-    DOC1 Simplify CRC cards (#126) :crit, doc1, 2026-10-31, 1d
+    DOC1 Simplify CRC cards (#126) :done, doc1, 2026-10-31, 1d
     U2 Campsite and photo UML (#59) :crit, u2, 2026-11-01, 1d
     U3 Discovery and calendar UML (#60) :crit, u3, 2026-11-02, 1d
-    U4 Lottery UML (#61) :active, u4, 2026-11-03, 1d
-    U5 Booking and reservation UML (#62) :active, u5, 2026-11-03, 1d
-    DOC3 Check diagrams against code (#128) :doc3, 2026-11-04, 1d
+    U4 Lottery UML (#61) :crit, u4, 2026-11-03, 1d
+    U5 Booking and reservation UML (#62) :crit, u5, 2026-11-03, 1d
+    DOC3 Check diagrams against code (#128) :active, doc3, 2026-11-04, 1d
 
     section Whole team
-    Review features and backlog :active, documents, 2026-10-30, 5d
-    Implementation cutoff :active, cutoff, 2026-11-03, 1d
+    Review features and backlog :crit, documents, 2026-10-30, 5d
+    Implementation cutoff :crit, cutoff, 2026-11-03, 1d
     Submission candidate :milestone, candidate, 2026-11-05, 0d
 ```
 
