@@ -10,7 +10,9 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
-Updated November 3. Green marks accepted work. Unfinished work due before November 3 is red, including blocked tasks and pending reviews. Work due by the end of November 3 stays yellow. Grey marks later work. RS2 is merged in [PR #164](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/164). BK4 is merged in [PR #165](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/165). AD1 is merged in [PR #168](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/168).
+Updated November 5. Green marks accepted work. Unfinished work whose scheduled final day has passed is red, including blocked tasks and pending reviews. Work due today stays yellow; later work is grey. Dates use Edmonton time.
+
+NL1–NL3 are accepted through [PR #175](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/175), [PR #176](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/176) and [PR #179](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/179). IN2 is accepted in [PR #172](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/172), and AD2 in [PR #174](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/174). RS3 is merged in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170); its Firebase cancellation/rejection check remains pending, so #119 stays open and red.
 
 UML deadlines: U2 #59 on Nov 1, U3 #60 on Nov 2, and U4 #61 and U5 #62 on Nov 3.
 
@@ -30,7 +32,7 @@ gantt
     B0 Shared foundation :done, milestone, b0, 2026-10-25, 0d
     B1, B2 Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
     B3, B4, D1 Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
-    U1 (#58), shared work, reviews and release :lead, 2026-10-26, 11d
+    U1 (#58), shared work, reviews and release :active, lead, 2026-10-26, 11d
     R2 Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
 
     section Yuduo
@@ -39,32 +41,32 @@ gantt
     BK2 Booking calendar (#111) :done, bk2, 2026-10-30, 1d
     BK3 Booking wizard (#112) :done, bk3, 2026-10-31, 1d
     BK4 Booking confirmation (#113) :done, bk4, 2026-11-01, 1d
-    NL1 Notification list (#114) :crit, nl1, 2026-11-02, 1d
-    NL2 Notification details (#115) :crit, nl2, 2026-11-03, 1d
-    NL3 Notification recipients (#116) :crit, nl3, 2026-11-03, 1d
+    NL1 Notification list (#114) :done, nl1, 2026-11-02, 1d
+    NL2 Notification details (#115) :done, nl2, 2026-11-03, 1d
+    NL3 Notification recipients (#116) :done, nl3, 2026-11-03, 1d
 
     section Jingchao
     H01 Display name (#35) :done, h01, 2026-10-26, 2d
     H02 Email and phone (#36) :done, h02, 2026-10-27, 2d
     RS1 Saved reservation (#117) :done, rs1, 2026-10-30, 1d
     RS2 Active reservations (#118) :done, rs2, 2026-10-31, 2d
-    RS3 Cancel and reject (#119) :done, rs3, 2026-11-02, 2d
+    RS3 Cancel and reject (#119) :crit, rs3, 2026-11-02, 2d
 
     section Aron
     H04 Campsite ordering (#38) :done, h04, 2026-10-26, 2d
     H05 Campsite text search (#39) :done, h05, 2026-10-28, 1d
     H06 Guest capacity (#40) :done, h06, 2026-10-28, 1d
     IN1 Inbox controller (#120) :done, in1, 2026-10-30, 2d
-    IN2 Inbox screens (#121) :crit, in2, 2026-11-01, 2d
+    IN2 Inbox screens (#121) :done, in2, 2026-11-01, 2d
     IN3 Notification settings (#122) :crit, in3, 2026-11-03, 1d
 
     section Yan
     H03 Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
     AD1 Admin lists and filters (#123) :done, ad1, 2026-10-31, 2d
-    AD2 Profile inspection (#124) :crit, ad2, 2026-11-02, 1d
+    AD2 Profile inspection (#124) :done, ad2, 2026-11-02, 1d
     AD3 Image inspection (#125) :crit, ad3, 2026-11-03, 1d
     S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
-    S2 Sprint 2 records (#72) :sprint2, 2026-11-02, 4d
+    S2 Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
 
     section Jixin
     U6 Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
@@ -74,15 +76,15 @@ gantt
     U3 Discovery and calendar UML (#60) :crit, u3, 2026-11-02, 1d
     U4 Lottery UML (#61) :crit, u4, 2026-11-03, 1d
     U5 Booking and reservation UML (#62) :crit, u5, 2026-11-03, 1d
-    DOC3 Check diagrams against code (#128) :active, doc3, 2026-11-04, 1d
+    DOC3 Check diagrams against code (#128) :crit, doc3, 2026-11-04, 1d
 
     section Whole team
     Review features and backlog :crit, documents, 2026-10-30, 5d
     Implementation cutoff :crit, cutoff, 2026-11-03, 1d
-    Submission candidate :milestone, candidate, 2026-11-05, 0d
+    Submission candidate :active, milestone, candidate, 2026-11-05, 0d
 ```
 
-Yan has completed [meeting notes #91](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/91). [Wiki cleanup #92](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/92) remains with Yan and Jingchao; it has no target date and is not plotted.
+Yan has completed [meeting notes #91](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/91). [Wiki cleanup #92](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/92) is accepted and awaits closure by its original author, Yan; it has no target date and is not plotted.
 
 ## Implementation and documentation
 
@@ -90,14 +92,14 @@ The teammate building each feature handles its screens, controller, navigation/f
 
 | Owner | Work still to finish | Accepted work |
 | --- | --- | --- |
-| Yuduo, @BlerTNN | [Notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95): [NL1 #114](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/114) event list, then [NL2 #115](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/115) details and [NL3 #116](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/116) recipients. | BK1–BK4, [booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94). |
-| Jingchao, @justinjyc1123 | [Reservations #96](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/96): [RS3 #119](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/119) cancellation/rejection is submitted in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170) and awaits review. | [RS1 #117](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/117) saved reservation reader and [RS2 #118](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/118) Active lists. |
-| Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): finish [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation, then [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller and receipt rules. |
-| Yan, @SheepishYan | [Admin pages #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection and [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection. Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
-| Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): Publish the reviewed CRC cards in [DOC1 #126](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/126). Finish U2–U5 in [#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59)–[#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62), tracked by [DOC2 #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127), then [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) checks the diagrams against merged code. | [Participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42). |
+| Yuduo, @BlerTNN | Review the notification diagrams with Jixin and join the final connected verification and rehearsal. | BK1–BK4, [booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94); NL1–NL3, [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95). |
+| Jingchao, @justinjyc1123 | [Reservations #96](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/96): complete the Firebase cancellation/rejection check with Justin for [RS3 #119](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/119). Its implementation is merged in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170). | [RS1 #117](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/117) saved reservation reader and [RS2 #118](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/118) Active lists. |
+| Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): finish [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller/receipt rules and [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation. |
+| Yan, @SheepishYan | [Admin pages #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): finish [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection. Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters, [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
+| Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): finish and obtain review for U2–U5 in [#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59)–[#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62), tracked by [DOC2 #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127), then [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) checks the diagrams against merged code. | [DOC1 #126](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/126) simplified CRC cards and [participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42). |
 | Justin, @by-justin | Shared code/platform, central navigation, debug polish, reviews, integration and release. Finish the verification and deliverables listed below. | Shared foundation and earlier feature milestones; [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66) Part 2 feedback review. |
 
-Booking, the saved reservation reader and both Active lists are on `main`. Remaining booking and Inbox journeys should open these saved pages. Yuduo continues with notification inspection; the full Firebase journey is still checked in Q2.
+Booking, the saved reservation reader, both Active lists, cancellation/rejection, Inbox, notification inspection and admin profile inspection are on `main`. Notification settings and admin image inspection remain unfinished. The full Firebase journey is still checked in Q2.
 
 Add the prepared tests and declarations for each milestone, run them to see the missing behavior, then implement. Ask Justin if a contract is unclear. A peer reviews the behavior and Justin reviews integration. [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) covers branches and PRs.
 
