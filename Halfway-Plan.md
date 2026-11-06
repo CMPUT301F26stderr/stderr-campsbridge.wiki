@@ -10,11 +10,11 @@ Implementation and milestone reviews run through November 3. Final reconciliatio
 
 [PR #93](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93) added the shared foundation. Dates below are targets. Finish BK1 before BK2 and NL2 before NL3, even where they share a date. Review and merge milestones as they're ready.
 
-Updated November 5. Green marks accepted work. Unfinished work whose scheduled final day has passed is red, including blocked tasks and pending reviews. Work due today stays yellow; later work is grey. Dates use Edmonton time.
+Updated November 6. Green marks accepted work. Unfinished work whose scheduled final day has passed is red, including blocked tasks and pending reviews. Work due today stays yellow; later work is grey. Grey rows marked superseded retain the original plan. Dates use Edmonton time.
 
-NL1–NL3 are accepted through [PR #175](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/175), [PR #176](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/176) and [PR #179](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/179). IN2 is accepted in [PR #172](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/172), and AD2 in [PR #174](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/174). RS3's implementation is accepted in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170) and is green. The shared Firebase cancellation/rejection walkthrough remains pending under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65).
+NL1–NL3 are accepted through [PR #175](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/175), [PR #176](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/176) and [PR #179](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/179). IN2 is accepted in [PR #172](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/172), and AD2 in [PR #174](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/174). RS3's implementation is accepted in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170) and is green. [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) is closed.
 
-UML deadlines: U2 #59 on Nov 1, U3 #60 on Nov 2, and U4 #61 and U5 #62 on Nov 3.
+U2–U5 ([#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59)–[#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62)) were superseded by the [published UML overview](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams), accepted in [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128). Their original dates remain in the chart.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -32,8 +32,8 @@ gantt
     B0 Shared foundation :done, milestone, b0, 2026-10-25, 0d
     B1, B2 Accounts and campsite setup :done, milestone, b1, 2026-10-26, 0d
     B3, B4, D1 Discovery, lotteries and feedback :done, milestone, b3, 2026-10-27, 0d
-    U1 (#58), shared work, reviews and release :active, lead, 2026-10-26, 11d
-    R2 Submit Part 3 (#74) :milestone, submission, 2026-11-06, 0d
+    U1 (#58), shared work, reviews and release :crit, lead, 2026-10-26, 11d
+    R2 Submit Part 3 (#74) :active, milestone, submission, 2026-11-06, 0d
 
     section Yuduo
     H07 Lottery windows (#41) :done, h07, 2026-10-27, 1d
@@ -66,22 +66,22 @@ gantt
     AD2 Profile inspection (#124) :done, ad2, 2026-11-02, 1d
     AD3 Image inspection (#125) :done, ad3, 2026-11-03, 1d
     S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
-    S2 Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
+    S2 Sprint 2 records (#72) :crit, sprint2, 2026-11-02, 4d
 
     section Jixin
     U6 Notification and admin UML (#63) :done, u6, 2026-10-27, 1d
     H08 Participant filter (#42) :done, jixinhelper, 2026-10-30, 1d
     DOC1 Simplify CRC cards (#126) :done, doc1, 2026-10-31, 1d
-    U2 Campsite and photo UML (#59) :crit, u2, 2026-11-01, 1d
-    U3 Discovery and calendar UML (#60) :crit, u3, 2026-11-02, 1d
-    U4 Lottery UML (#61) :crit, u4, 2026-11-03, 1d
-    U5 Booking and reservation UML (#62) :crit, u5, 2026-11-03, 1d
-    DOC3 Check diagrams against code (#128) :crit, doc3, 2026-11-04, 1d
+    U2 Campsite and photo UML (#59, superseded) :u2, 2026-11-01, 1d
+    U3 Discovery and calendar UML (#60, superseded) :u3, 2026-11-02, 1d
+    U4 Lottery UML (#61, superseded) :u4, 2026-11-03, 1d
+    U5 Booking and reservation UML (#62, superseded) :u5, 2026-11-03, 1d
+    DOC3 Check diagrams against code (#128) :done, doc3, 2026-11-04, 1d
 
     section Whole team
     Review features and backlog :crit, documents, 2026-10-30, 5d
     Implementation cutoff :crit, cutoff, 2026-11-03, 1d
-    Submission candidate :active, milestone, candidate, 2026-11-05, 0d
+    Submission candidate :crit, milestone, candidate, 2026-11-05, 0d
 ```
 
 Yan has completed [meeting notes #91](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/91). [Wiki cleanup #92](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/92) is accepted and awaits closure by its original author, Yan; it has no target date and is not plotted.
@@ -92,14 +92,14 @@ The teammate building each feature handles its screens, controller, navigation/f
 
 | Owner | Work still to finish | Accepted work |
 | --- | --- | --- |
-| Yuduo, @BlerTNN | Review the notification diagrams with Jixin and join the final connected verification and rehearsal. | BK1–BK4, [booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94); NL1–NL3, [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95). |
-| Jingchao, @justinjyc1123 | Join the shared Firebase cancellation/rejection walkthrough with Justin under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). | [RS1 #117](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/117) saved reservation reader, [RS2 #118](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/118) Active lists and [RS3 #119](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/119) cancellation/rejection, merged in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170). |
-| Aron, @Guy1000 | Join the connected notification preference and permission walkthrough under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller/receipt rules, [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation, and [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. Jingchao’s follow-up recovery/settings work is integrated alongside Aron’s commits in [PR #185](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/185) and [PR #186](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/186). |
-| Yan, @SheepishYan | Join the connected admin inspection walkthrough under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters, [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection, [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection in [PR #181](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/181), and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
-| Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): finish and obtain review for U2–U5 in [#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59)–[#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62), tracked by [DOC2 #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127), then [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) checks the diagrams against merged code. | [DOC1 #126](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/126) simplified CRC cards and [participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42). |
+| Yuduo, @BlerTNN | Join the team demo rehearsal. | BK1–BK4, [booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94); NL1–NL3, [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95). |
+| Jingchao, @justinjyc1123 | Join the team demo rehearsal. | [RS1 #117](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/117) saved reservation reader, [RS2 #118](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/118) Active lists and [RS3 #119](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/119) cancellation/rejection, merged in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170). |
+| Aron, @Guy1000 | Join the team demo rehearsal. | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller/receipt rules, [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation, and [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. Jingchao’s follow-up recovery/settings work is integrated alongside Aron’s commits in [PR #185](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/185) and [PR #186](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/186). |
+| Yan, @SheepishYan | Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters, [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection, [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection in [PR #181](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/181), and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
+| Jixin, @Jixin521 | Join the team demo rehearsal. | [DOC1 #126](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/126) simplified CRC cards, the UML overview accepted in [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128), and [participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42). |
 | Justin, @by-justin | Shared code/platform, central navigation, debug polish, reviews, integration and release. Finish the verification and deliverables listed below. | Shared foundation and earlier feature milestones; [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66) Part 2 feedback review. |
 
-Booking, the saved reservation reader, both Active lists, cancellation/rejection, Inbox, notification inspection and admin profile inspection are on `main`. Notification settings and admin image inspection are also merged. The full Firebase journey is still checked in Q2.
+Booking, the saved reservation reader, both Active lists, cancellation/rejection, Inbox, notification inspection and admin profile inspection are on `main`. Notification settings and admin image inspection are also merged. Q2 is closed.
 
 Add the prepared tests and declarations for each milestone, run them to see the missing behavior, then implement. Ask Justin if a contract is unclear. A peer reviews the behavior and Justin reviews integration. [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) covers branches and PRs.
 
@@ -107,16 +107,16 @@ Raise delays in the relevant issue before the November 3 cutoff. November 4 is f
 
 ## CRC and UML
 
-Jixin prepares the diagrams and reviews each part with the teammates below. Use [#127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127) for the drawing tasks and [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation) for the drawing style. Keep the original author credits. The final comparison with `main` is [#128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) on November 4.
+Jixin's [CRC and UML work #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99) and [final comparison #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) are accepted. The published overview replaces the separate U2–U5 tasks in [#127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127). Original contributors and planned review partners remain listed below.
 
-| Package | Current task | Review with | Original contributor |
+| Package | Task | Planned review partners | Original contributor |
 | --- | --- | --- | --- |
-| Accounts and session | Existing [U1 #58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58), check in #128 | Justin | Justin |
-| Campsite setup and photos | [U2 #59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59) | Jingchao and Justin | Jingchao |
-| Discovery and availability | [U3 #60](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/60) | Yan and Justin | Yan |
-| Lotteries | [U4 #61](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/61) | Yuduo and Justin | Yuduo |
-| Booking and reservations | [U5 #62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62) | Yuduo and Jingchao | Aron |
-| Notifications and admin | Existing [U6 #63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63), update in #128 | Aron, Yan and Yuduo | Jixin |
+| Accounts and session | Accepted [U1 #58](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/58) | Justin | Justin |
+| Campsite setup and photos | Superseded [U2 #59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59) | Jingchao and Justin | Jingchao |
+| Discovery and availability | Superseded [U3 #60](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/60) | Yan and Justin | Yan |
+| Lotteries | Superseded [U4 #61](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/61) | Yuduo and Justin | Yuduo |
+| Booking and reservations | Superseded [U5 #62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62) | Yuduo and Jingchao | Aron |
+| Notifications and admin | Accepted [U6 #63](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/63) | Aron, Yan and Yuduo | Jixin |
 
 ## Deliverables and verification
 
@@ -129,9 +129,9 @@ The assigned issues and Project provide the task register. Course-date confirmat
 | [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66) | Done | Oct 30 | Verify evidence addressing Part 2 feedback: dynamic tracking, visual storyboard sequences, concise Wiki, and selected WOW scope. | Existing feedback and supporting deliverable references. |
 | [D2 #67](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/67) | Open | Nov 4 | Update story-level Halfway completion, remaining work, and acceptance evidence in the backlog. Confirm verified coverage of about half the requirements. | [Q1 #64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64) and [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) for final acceptance. |
 | [D3 #68](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/68) | Open | Nov 4 | Reconcile existing mockups and ordered storyboard sequences with delivered UI, transitions, requirement IDs, and shared style decisions. | Delivered feature tracks and [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). |
-| [D4 #69](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/69) | Open | Nov 4 | Audit source-file introductions, KDoc, outstanding issues, realistic test data, verification instructions, software credits, and applicable library approvals. | [Q1 #64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64) and final merged source/tests. |
+| [D4 #69](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/69) | Done | Nov 4 | Audit source-file introductions, KDoc, outstanding issues, realistic test data, verification instructions, software credits, and applicable library approvals. | [Q1 #64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64) and final merged source/tests. |
 | [Q1 #64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64) | Open | Continuous checks; final run Nov 4 | Record passing lint/build, model/controller tests, Firebase invariants, Compose/platform and relevant intent tests, and scoped helper coverage. Report unavailable checks. | Reviewed common base, all five integrated feature tracks and required helpers. |
-| [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) | Open | Connected paths throughout; full run Nov 4 | Run the real Firebase-connected, multi-account device journey, including configured maps and confirmed saved records. | Integrated booking, saved reader, reservation actions, Inbox/settings, shared platform wiring and required helpers. |
+| [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) | Closed | Connected paths throughout; full run Nov 4 | Run the real Firebase-connected, multi-account device journey, including configured maps and confirmed saved records. | Integrated booking, saved reader, reservation actions, Inbox/settings, shared platform wiring and required helpers. |
 | [D5 #70](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/70) | Open | Walkthrough Nov 4; rehearsal Nov 5 | Prepare demo steps, sample records, actor handoffs, and setup/recovery instructions. All six rehearse and understand their contribution. | Prepare from the agreed screens and feature milestones; [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) for final rehearsal. |
 | [R1 #73](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/73) | Open | Reconcile Nov 4; accept Nov 5 | Reconcile final UML, backlog, storyboard, documentation, feedback, tests and sprint records; accept the candidate APK/revision and clean-build instructions. Confirm submission, lab/demo and assessment arrangements from published information or the TA. | [DOC #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99), accepted U1/U6 material, [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66)–[D5 #70](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/70), [Q1 #64](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/64), [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65) and required sprint/rehearsal records. |
 | [R2 #74](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/74) | Open | Nov 6, by course cutoff | Submit and verify the intended source version and deliverable links are available to the TA. | [R1 #73](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/73) and confirmed course cutoff. |
