@@ -21,3 +21,11 @@ Jixin | Participant filter coding. Going to refine UML / CRC designs.
 </body></html><!--EndFragment-->
 </body>
 </html>
+
+## Sprint outcome through November 1
+
+The shared foundation for accounts, campsite setup, discovery and lotteries was merged. Input/search helpers, booking date and price logic, booking screens, and saved reservation details were also integrated. See the [shared foundation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/93), [booking work](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94) and [reservation work](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/96).
+
+Booking confirmation, reservation actions, Inbox/settings, admin inspection and UML updates carried into Sprint 2 with their existing owners: Yuduo for booking, Jingchao for reservations, Aron for Inbox/settings, Yan for admin inspection, Jixin for diagrams, and Justin for shared integration and reviews.
+
+The actual TA review date, attendees, demonstrated or accepted stories, feedback and follow-up actions still need recording in [#71](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/71).

@@ -21,3 +21,11 @@ Jixin | Completing UML and CRC cards, ask other members to review
 </body></html><!--EndFragment-->
 </body>
 </html>
+
+## Checkpoint outcome — November 6
+
+The remaining Halfway feature implementations are merged. Integration fixes connected the screens into one offline walkthrough, resolved overlapping contributions, and improved navigation and error recovery. The Firebase release build, declarative setup and seed data are available. Code documentation, UML and UI styling were updated for the checkpoint. See the [release integration](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/191), [UI updates](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/193), [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams) and [Firebase setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/blob/main/firebase/tooling/README.md).
+
+Following the TA's guidance, the product backlog is tracked in [GitHub Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues), with completed Halfway stories distinguished from remaining Final work.
+
+The actual TA review date, attendees, demonstrated or accepted stories, feedback and follow-up actions still need recording in [#72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72). Final demo arrangements and team rehearsal outcomes remain to be recorded in [#70](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/70).
