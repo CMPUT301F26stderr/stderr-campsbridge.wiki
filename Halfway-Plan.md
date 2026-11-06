@@ -58,13 +58,13 @@ gantt
     H06 Guest capacity (#40) :done, h06, 2026-10-28, 1d
     IN1 Inbox controller (#120) :done, in1, 2026-10-30, 2d
     IN2 Inbox screens (#121) :done, in2, 2026-11-01, 2d
-    IN3 Notification settings (#122) :crit, in3, 2026-11-03, 1d
+    IN3 Notification settings (#122) :done, in3, 2026-11-03, 1d
 
     section Yan
     H03 Availability helper (#37) :done, yanhelper, 2026-10-30, 1d
     AD1 Admin lists and filters (#123) :done, ad1, 2026-10-31, 2d
     AD2 Profile inspection (#124) :done, ad2, 2026-11-02, 1d
-    AD3 Image inspection (#125) :crit, ad3, 2026-11-03, 1d
+    AD3 Image inspection (#125) :done, ad3, 2026-11-03, 1d
     S1 Sprint 1 records (#71) :done, sprint1, 2026-10-26, 7d
     S2 Sprint 2 records (#72) :active, sprint2, 2026-11-02, 4d
 
@@ -94,12 +94,12 @@ The teammate building each feature handles its screens, controller, navigation/f
 | --- | --- | --- |
 | Yuduo, @BlerTNN | Review the notification diagrams with Jixin and join the final connected verification and rehearsal. | BK1–BK4, [booking #94](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/94); NL1–NL3, [notification inspection #95](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/95). |
 | Jingchao, @justinjyc1123 | Join the shared Firebase cancellation/rejection walkthrough with Justin under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). | [RS1 #117](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/117) saved reservation reader, [RS2 #118](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/118) Active lists and [RS3 #119](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/119) cancellation/rejection, merged in [PR #170](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/170). |
-| Aron, @Guy1000 | [Inbox/settings #97](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/97): finish [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller/receipt rules and [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation. |
-| Yan, @SheepishYan | [Admin pages #98](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/98): finish [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection. Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters, [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
+| Aron, @Guy1000 | Join the connected notification preference and permission walkthrough under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). | [IN1 #120](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/120) Inbox controller/receipt rules, [IN2 #121](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/121) Inbox screens/navigation, and [IN3 #122](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/122) notification settings. Jingchao’s follow-up recovery/settings work is integrated alongside Aron’s commits in [PR #185](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/185) and [PR #186](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/186). |
+| Yan, @SheepishYan | Join the connected admin inspection walkthrough under [Q2 #65](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/65). Record [S2 #72](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/72) Sprint 2 meetings and reviews. | [AD1 #123](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/123) admin lists/filters, [AD2 #124](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/124) profile inspection, [AD3 #125](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/125) image inspection in [PR #181](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/181), and [availability #37](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/37). |
 | Jixin, @Jixin521 | [CRC and UML #99](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/99): finish and obtain review for U2–U5 in [#59](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/59)–[#62](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/62), tracked by [DOC2 #127](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/127), then [DOC3 #128](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/128) checks the diagrams against merged code. | [DOC1 #126](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/126) simplified CRC cards and [participant filtering #42](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/42). |
 | Justin, @by-justin | Shared code/platform, central navigation, debug polish, reviews, integration and release. Finish the verification and deliverables listed below. | Shared foundation and earlier feature milestones; [D1 #66](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/66) Part 2 feedback review. |
 
-Booking, the saved reservation reader, both Active lists, cancellation/rejection, Inbox, notification inspection and admin profile inspection are on `main`. Notification settings and admin image inspection remain unfinished. The full Firebase journey is still checked in Q2.
+Booking, the saved reservation reader, both Active lists, cancellation/rejection, Inbox, notification inspection and admin profile inspection are on `main`. Notification settings and admin image inspection are also merged. The full Firebase journey is still checked in Q2.
 
 Add the prepared tests and declarations for each milestone, run them to see the missing behavior, then implement. Ask Justin if a contract is unclear. A peer reviews the behavior and Justin reviews integration. [Team contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing) covers branches and PRs.
 
