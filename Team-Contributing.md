@@ -1,5 +1,11 @@
 Start here when taking an assigned issue. Use the [Development guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide) for local setup and [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo) for test commands and boundaries.
 
+**Final task setup**
+
+Story wording, acceptance criteria, estimates and risks live in the parent backlog. Read that parent before starting; each child gives the files, starting example, steps and integration point.
+
+Final work waits for [Part 3 submission #74](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/74). For new screens, @by-justin will prepare the route, empty factory and resource file before you start. Coordinate changes to `AppDestination`, `AppNavigation`, `AppRepositories`, `ViewModelFactories` and `TaskExampleBindings` with @by-justin; work in the feature files listed in your task.
+
 ## Branch convention
 
 `main` is the team's shared integration branch. Each member keeps a personal Part 3 branch named `part3/<name>`, such as `part3/justin` or `part3/yuduo`. Create it from the latest `main` and open pull requests into `main`. Everyone uses the same repository; a separate GitHub fork is unnecessary.
@@ -13,10 +19,10 @@ Commit with your own Git identity. Push to your own branch and keep it after mer
 ## 1. Read the issue
 
 - Confirm that you are the assignee and check native dependencies and the readiness checklist. Helper work starts after its baseline and handoff are accepted. Move ready work to **In Progress** in the [Project](https://github.com/orgs/CMPUT301F26stderr/projects/3).
-- Read the permitted files, function contract, completed example, acceptance criteria, and exact test command. Ask questions in the issue before changing an unclear contract.
+- Read the parent story criteria and your task’s permitted files, starting example and steps. The [testing guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo) has the test commands. Ask in the issue if a contract is unclear.
 - Check that the task's scaffold and tests are available on `main`. If the issue specifies additional setup or a prepared task branch, follow those instructions. Do not start from the lead's unfinished development branch by default.
 
-Use the assigned issue for the example and acceptance steps. For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
+Use the parent backlog for acceptance criteria and the assigned task for implementation notes. For a small implementation exercise, implement the assigned function and keep the supplied tests and production integration intact. Do not complete other members' reserved functions as incidental cleanup.
 
 ## 2. Create your branch once
 
@@ -74,7 +80,7 @@ Use these checks according to the change:
 
 | Change | Verification |
 | --- | --- |
-| Assigned function | Exact test command from the issue. |
+| Assigned function | Focused contract tests; commands are in [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo). |
 | Android application code | `bash scripts/check.sh` for Android Lint, local unit tests, and the debug build. |
 | Firestore, Storage, or repository behavior | Also run `bash scripts/check-firebase.sh` after the [Firebase test setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo#firebase-integration-checks). |
 | Compose interactions or Android platform wiring | Also run the relevant instrumented tests; the full UI command is in [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo). |
