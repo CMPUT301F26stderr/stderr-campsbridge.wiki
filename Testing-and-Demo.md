@@ -1,6 +1,6 @@
 ## Verification workflow
 
-An implementation issue specifies its bounded test contract and exact command. Run those tests before implementation and again after implementing the behavior. For new features, agree on controller tests with fake repository interfaces and device/UI acceptance tests before implementing them. Keep that scope fixed; changes to the agreed test contract require explicit agreement with the lead.
+Each implementation issue points to its bounded test contract. Use the commands below for the relevant test layer, and run the selected checks before implementation and again after the behavior is in place. For new features, agree on controller tests with fake repository interfaces and device/UI acceptance tests before implementing them. Keep that scope fixed; changes to the agreed test contract require explicit agreement with the lead.
 
 Acceptance requires the relevant local checks, passing mandatory CI, and human review. Report unavailable checks in the PR. Do not treat a successful preview or debug build as proof of repository or UI correctness.
 
