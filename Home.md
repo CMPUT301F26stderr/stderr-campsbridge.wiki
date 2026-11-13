@@ -1,6 +1,6 @@
 Team documentation and project deliverables for the Campsbridge Android application.
 
-> Please check the Project page and [Halfway Gantt Chart](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan#timeline) Regularly for any updates.
+Check the [Project board](https://github.com/orgs/CMPUT301F26stderr/projects/3) and [Final timeline](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Final-Plan) for current work and dates.
 
 [Application repository](https://github.com/CMPUT301F26stderr/stderr-campsbridge) · [Issues](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues) · [Projects](https://github.com/orgs/CMPUT301F26stderr/projects)
 

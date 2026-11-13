@@ -12,7 +12,8 @@
 **Team References**
 
 - [UML notation](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Notation)
-- [Halfway plan and Gantt chart](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
+- [Final plan and Gantt chart](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Final-Plan)
+- [Halfway plan (archive)](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Halfway-Plan)
 - [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
 - [Meeting 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-1)
 - [Meeting 2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-2)
