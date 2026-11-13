@@ -52,13 +52,15 @@ gantt
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
     section Whole team
-    Team meeting (Sun Nov 15) :milestone, meeting15, 2026-11-15 00:00, 0d
-    Team meeting (Tue Nov 17) :milestone, meeting17, 2026-11-17 00:00, 0d
-    Features merged (Nov 24 EOD) :milestone, features, 2026-11-24 23:59, 0d
-    Integrated checks complete (Nov 26 EOD) :milestone, checked, 2026-11-26 23:59, 0d
+    Team meeting :milestone, meeting15, 2026-11-15 00:00, 0d
+    Team meeting :milestone, meeting17, 2026-11-17 00:00, 0d
+    Team meeting :milestone, meeting24, 2026-11-24 00:00, 0d
+    Features merged :milestone, features, 2026-11-24 23:59, 0d
+    Team meeting :milestone, meeting26, 2026-11-26 00:00, 0d
+    Integrated checks complete :milestone, checked, 2026-11-26 23:59, 0d
     Demo rehearsal :rehearsal, 2026-11-27 00:00, 1d
-    Team complete (Nov 28 EOD) :milestone, complete, 2026-11-28 23:59, 0d
-    Course deadline (Nov 30, 5 pm) :milestone, deadline, 2026-11-30 17:00, 0d
+    Team complete :milestone, complete, 2026-11-28 23:59, 0d
+    Course deadline (5 pm) :milestone, deadline, 2026-11-30 17:00, 0d
 
     click cs1 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/146"
     click lot13 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/151"
@@ -81,6 +83,8 @@ gantt
     click baseline href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/202"
     click meeting15 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
     click meeting17 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
+    click meeting24 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
+    click meeting26 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
 ```
 
 **Tasks**
@@ -108,7 +112,7 @@ gantt
 
 **Team meetings**
 
-Meet as a team on Sunday, November 15 and Tuesday, November 17. The chart marks the dates; times are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
+Meet as a team on November 15, 17, 24 and 26. The chart marks the dates; times are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
 
 **Dependencies and shared work**
 
