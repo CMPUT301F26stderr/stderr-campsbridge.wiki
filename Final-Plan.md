@@ -52,6 +52,8 @@ gantt
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
     section Whole team
+    Team meeting (Sun Nov 15) :milestone, meeting15, 2026-11-15 00:00, 0d
+    Team meeting (Tue Nov 17) :milestone, meeting17, 2026-11-17 00:00, 0d
     Features merged (Nov 24 EOD) :milestone, features, 2026-11-24 23:59, 0d
     Integrated checks complete (Nov 26 EOD) :milestone, checked, 2026-11-26 23:59, 0d
     Demo rehearsal :rehearsal, 2026-11-27 00:00, 1d
@@ -77,6 +79,8 @@ gantt
     click acc2 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141"
     click doc4 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203"
     click baseline href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/202"
+    click meeting15 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
+    click meeting17 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
 ```
 
 **Tasks**
@@ -101,6 +105,10 @@ gantt
 | Yan | [AD7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200) / [AD8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/201): Moderate feedback | Nov 19–20 |
 | Yan | [ACC2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141): Shared-account workspaces | Nov 21 |
 | Jixin | [DOC4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203): Final CRC and UML | Nov 25–26 |
+
+**Team meetings**
+
+Meet as a team on Sunday, November 15 and Tuesday, November 17. The chart marks the dates; times are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
 
 **Dependencies and shared work**
 
