@@ -44,9 +44,9 @@ gantt
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
     section Yan
-    AD4 / AD5#58; Remove records and images (#142, #143) :ad45, 2026-11-19 00:00, 2d
-    AD7 / AD8#58; Moderate feedback (#200, #201) :ad78, 2026-11-21 00:00, 2d
-    ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-23 00:00, 1d
+    AD4 / AD5#58; Remove records and images (#142, #143) :ad45, 2026-11-16 00:00, 2d
+    AD7 / AD8#58; Moderate feedback (#200, #201) :ad78, 2026-11-19 00:00, 2d
+    ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-21 00:00, 1d
 
     section Jixin
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
@@ -97,9 +97,9 @@ gantt
 | Aron | [QR1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/147) / [QR2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/148): Display and scan QR codes | Nov 14–15 |
 | Aron | [ANN1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/155): Send announcements | Nov 17–18 |
 | Aron | [ANN2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/156): Sent history | Nov 22–23 |
-| Yan | [AD4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142) / [AD5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143): Remove records and images | Nov 19–20 |
-| Yan | [AD7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200) / [AD8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/201): Moderate feedback | Nov 21–22 |
-| Yan | [ACC2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141): Shared-account workspaces | Nov 23 |
+| Yan | [AD4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142) / [AD5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143): Remove records and images | Nov 16–17 |
+| Yan | [AD7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200) / [AD8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/201): Moderate feedback | Nov 19–20 |
+| Yan | [ACC2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141): Shared-account workspaces | Nov 21 |
 | Jixin | [DOC4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203): Final CRC and UML | Nov 25–26 |
 
 **Dependencies and shared work**
