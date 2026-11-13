@@ -9,9 +9,9 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 Green means accepted, grey means scheduled later, yellow means due today, and red means unfinished after its target day. Dates below use whole calendar days, including weekends. Paired task codes form one milestone.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Arial, sans-serif", "doneTaskBkgColor": "#bbf7d0", "doneTaskBorderColor": "#15803d", "activeTaskBkgColor": "#fef08a", "activeTaskBorderColor": "#a16207", "critBkgColor": "#fecaca", "critBorderColor": "#b91c1c", "taskBkgColor": "#e5e7eb", "taskBorderColor": "#9ca3af", "taskTextColor": "#1f2937", "taskTextDarkColor": "#1f2937", "taskTextOutsideColor": "#1f2937"}, "gantt": {"barHeight": 25, "barGap": 10, "topPadding": 64, "leftPadding": 100, "rightPadding": 270, "fontSize": 13, "sectionFontSize": 15, "topAxis": true}}}%%
+%%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
 gantt
-    title Final delivery target: November 28
+    title Final implementation and reconciliation
     dateFormat YYYY-MM-DD HH:mm
     axisFormat %b %d
     tickInterval 1day
@@ -24,34 +24,34 @@ gantt
     Shared integration, Firebase and release :lead, 2026-11-14 00:00, 15d
 
     section Yuduo
-    CS1#58; Edit campsite details :cs1, 2026-11-14 00:00, 2d
-    LOT1 / LOT3#58; Multi-site setup and capacity :lot13, 2026-11-16 00:00, 2d
-    LOT2#58; Edit saved lotteries :lot2, 2026-11-18 00:00, 2d
-    LOT4#58; Collaborating owners :lot4, 2026-11-20 00:00, 2d
-    BK5#58; Winner campsite choice :bk5, 2026-11-22 00:00, 1d
-    LP1#58; Decline a win :lp1, 2026-11-23 00:00, 1d
-    AD6#58; Read-only message logs :ad6, 2026-11-24 00:00, 1d
+    CS1#58; Edit campsite details (#146) :cs1, 2026-11-14 00:00, 2d
+    LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :lot13, 2026-11-16 00:00, 2d
+    LOT2#58; Edit saved lotteries (#152) :lot2, 2026-11-18 00:00, 2d
+    LOT4#58; Collaborating owners (#199) :lot4, 2026-11-20 00:00, 2d
+    BK5#58; Winner campsite choice (#145) :bk5, 2026-11-22 00:00, 1d
+    LP1#58; Decline a win (#154) :lp1, 2026-11-23 00:00, 1d
+    AD6#58; Read-only message logs (#144) :ad6, 2026-11-24 00:00, 1d
 
     section Jingchao
-    ACC1 / ACC3#58; Removal and profile photos :acc13, 2026-11-14 00:00, 2d
-    RS4#58; Reservation history :rs4, 2026-11-16 00:00, 1d
-    REV1 / REV4#58; Ratings and written reviews :rev14, 2026-11-17 00:00, 2d
-    MSG1 / MSG2#58; Reservation conversations :msg12, 2026-11-19 00:00, 3d
+    ACC1 / ACC3#58; Removal and profile photos (#140, #196) :acc13, 2026-11-14 00:00, 2d
+    RS4#58; Reservation history (#160) :rs4, 2026-11-16 00:00, 1d
+    REV1 / REV4#58; Ratings and written reviews (#157, #197) :rev14, 2026-11-17 00:00, 2d
+    MSG1 / MSG2#58; Reservation conversations (#163, #198) :msg12, 2026-11-19 00:00, 3d
 
     section Aron
-    QR1 / QR2#58; Display and scan QR codes :qr12, 2026-11-14 00:00, 2d
-    ANN1#58; Send announcements :ann1, 2026-11-17 00:00, 2d
-    ANN2#58; Sent history :ann2, 2026-11-22 00:00, 2d
+    QR1 / QR2#58; Display and scan QR codes (#147, #148) :qr12, 2026-11-14 00:00, 2d
+    ANN1#58; Send announcements (#155) :ann1, 2026-11-17 00:00, 2d
+    ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
     section Yan
-    AD4 / AD5#58; Remove records and images :ad45, 2026-11-19 00:00, 2d
-    AD7 / AD8#58; Moderate feedback :ad78, 2026-11-21 00:00, 2d
-    ACC2#58; Shared-account workspaces :acc2, 2026-11-23 00:00, 1d
+    AD4 / AD5#58; Remove records and images (#142, #143) :ad45, 2026-11-19 00:00, 2d
+    AD7 / AD8#58; Moderate feedback (#200, #201) :ad78, 2026-11-21 00:00, 2d
+    ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-23 00:00, 1d
 
     section Jixin
-    DOC4#58; Final CRC and UML :doc4, 2026-11-25 00:00, 2d
+    DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
-    section Team targets
+    section Whole team
     Features merged (Nov 24 EOD) :milestone, features, 2026-11-24 23:59, 0d
     Integrated checks complete (Nov 26 EOD) :milestone, checked, 2026-11-26 23:59, 0d
     Demo rehearsal :rehearsal, 2026-11-27 00:00, 1d
