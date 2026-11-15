@@ -6,7 +6,9 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Green means accepted, grey means scheduled later, yellow means due today, and red means unfinished after its target day. Dates below use whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 15. Green means ready for review or accepted; yellow means the scheduled start has arrived; grey means scheduled later. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+
+CS1 is submitted in [PR #204](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/204); review and merge-conflict resolution are still pending.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -21,10 +23,10 @@ gantt
 
     section Justin
     Shared baseline accepted :done, milestone, baseline, 2026-11-13 00:00, 0d
-    Shared integration, Firebase and release :lead, 2026-11-14 00:00, 15d
+    Shared integration, Firebase and release :active, lead, 2026-11-14 00:00, 15d
 
     section Yuduo
-    CS1#58; Edit campsite details (#146) :cs1, 2026-11-14 00:00, 2d
+    CS1#58; Edit campsite details (#146) :done, cs1, 2026-11-14 00:00, 2d
     LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :lot13, 2026-11-16 00:00, 2d
     LOT2#58; Edit saved lotteries (#152) :lot2, 2026-11-18 00:00, 2d
     LOT4#58; Collaborating owners (#199) :lot4, 2026-11-20 00:00, 2d
@@ -33,13 +35,13 @@ gantt
     AD6#58; Read-only message logs (#144) :ad6, 2026-11-24 00:00, 1d
 
     section Jingchao
-    ACC1 / ACC3#58; Removal and profile photos (#140, #196) :acc13, 2026-11-14 00:00, 2d
+    ACC1 / ACC3#58; Removal and profile photos (#140, #196) :active, acc13, 2026-11-14 00:00, 2d
     RS4#58; Reservation history (#160) :rs4, 2026-11-16 00:00, 1d
     REV1 / REV4#58; Ratings and written reviews (#157, #197) :rev14, 2026-11-17 00:00, 2d
     MSG1 / MSG2#58; Reservation conversations (#163, #198) :msg12, 2026-11-19 00:00, 3d
 
     section Aron
-    QR1 / QR2#58; Display and scan QR codes (#147, #148) :qr12, 2026-11-14 00:00, 2d
+    QR1 / QR2#58; Display and scan QR codes (#147, #148) :active, qr12, 2026-11-14 00:00, 2d
     ANN1#58; Send announcements (#155) :ann1, 2026-11-17 00:00, 2d
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
@@ -52,7 +54,7 @@ gantt
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
     section Whole team
-    Team meeting :milestone, meeting15, 2026-11-15 00:00, 0d
+    Team meeting :active, milestone, meeting15, 2026-11-15 00:00, 0d
     Team meeting :milestone, meeting17, 2026-11-17 00:00, 0d
     Team meeting :milestone, meeting24, 2026-11-24 00:00, 0d
     Features merged :milestone, features, 2026-11-24 23:59, 0d
