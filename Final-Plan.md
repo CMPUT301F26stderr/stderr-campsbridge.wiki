@@ -8,7 +8,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 Updated November 19. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
-CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). LOT1 and LOT3 are accepted through [PR #216](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/216) and [PR #217](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/217). The November 15 meeting still needs a published record.
+CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). LOT1 and LOT3 are accepted through [PR #216](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/216) and [PR #217](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/217). AD4’s controller is merged through [PR #212](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/212); inspection wiring remains in [#142](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142). The November 15 meeting is recorded in [Meeting Record 3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Record-3).
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -45,12 +45,13 @@ gantt
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
     section Yan
-    AD4 / AD5#58; Remove records and images (#142, #143) :crit, ad45, 2026-11-16 00:00, 2d
+    AD4#58; Remove campsites and profiles (#142) :done, ad4, 2026-11-16 00:00, 1d
+    AD5#58; Remove images (#143) :crit, ad5, 2026-11-17 00:00, 1d
     AD7 / AD8#58; Moderate feedback (#200, #201) :active, ad78, 2026-11-19 00:00, 2d
     ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-21 00:00, 1d
 
     section Jixin
-    AD6#58; Read-only message logs (#144) :active, ad6, 2026-11-19 00:00, 1d
+    AD6#58; Read-only message logs (#144) :active, ad6, 2026-11-19 00:00, 3d
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
     section Whole team
@@ -78,7 +79,8 @@ gantt
     click qr12 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/147"
     click ann1 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/155"
     click ann2 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/156"
-    click ad45 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142"
+    click ad4 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142"
+    click ad5 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143"
     click ad78 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200"
     click acc2 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141"
     click doc4 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203"
@@ -106,10 +108,11 @@ gantt
 | Aron | [QR1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/147) / [QR2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/148): Display and scan QR codes | Nov 14–15 |
 | Aron | [ANN1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/155): Send announcements | Nov 17–18 |
 | Aron | [ANN2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/156): Sent history | Nov 22–23 |
-| Yan | [AD4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142) / [AD5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143): Remove records and images | Nov 16–17 |
+| Yan | [AD4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142): Remove campsites and profiles | Nov 16 |
+| Yan | [AD5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143): Remove images | Nov 17 |
 | Yan | [AD7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200) / [AD8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/201): Moderate feedback | Nov 19–20 |
 | Yan | [ACC2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141): Shared-account workspaces | Nov 21 |
-| Jixin | [AD6](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/144): Read-only message logs | Nov 19 |
+| Jixin | [AD6](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/144): Read-only message logs | Nov 19–21 |
 | Jixin | [DOC4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203): Final CRC and UML | Nov 25–26 |
 
 **Team meetings**
