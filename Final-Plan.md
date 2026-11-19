@@ -6,9 +6,9 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Updated November 16. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 18. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
-CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). The November 15 meeting still needs a published record.
+CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). The November 15 meeting still needs a published record.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -36,8 +36,8 @@ gantt
 
     section Jingchao
     ACC1 / ACC3#58; Removal and profile photos (#140, #196) :done, acc13, 2026-11-14 00:00, 2d
-    RS4#58; Reservation history (#160) :active, rs4, 2026-11-16 00:00, 1d
-    REV1 / REV4#58; Ratings and written reviews (#157, #197) :rev14, 2026-11-17 00:00, 2d
+    RS4#58; Reservation history (#160) :done, rs4, 2026-11-16 00:00, 1d
+    REV1 / REV4#58; Ratings and written reviews (#157, #197) :done, rev14, 2026-11-17 00:00, 2d
     MSG1 / MSG2#58; Reservation conversations (#163, #198) :msg12, 2026-11-19 00:00, 3d
 
     section Aron
