@@ -8,7 +8,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 Updated November 19. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
-CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). The November 15 meeting still needs a published record.
+CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). LOT1 and LOT3 are accepted through [PR #216](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/216) and [PR #217](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/217). The November 15 meeting still needs a published record.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -27,7 +27,7 @@ gantt
 
     section Yuduo
     CS1#58; Edit campsite details (#146) :done, cs1, 2026-11-14 00:00, 2d
-    LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :crit, lot13, 2026-11-16 00:00, 2d
+    LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :done, lot13, 2026-11-16 00:00, 2d
     LOT2#58; Edit saved lotteries (#152) :active, lot2, 2026-11-18 00:00, 2d
     LOT4#58; Collaborating owners (#199) :lot4, 2026-11-20 00:00, 2d
     BK5#58; Winner campsite choice (#145) :bk5, 2026-11-22 00:00, 1d
