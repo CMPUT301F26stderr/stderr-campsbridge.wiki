@@ -27,8 +27,8 @@ gantt
 
     section Yuduo
     CS1#58; Edit campsite details (#146) :done, cs1, 2026-11-14 00:00, 2d
-    LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :active, lot13, 2026-11-16 00:00, 2d
-    LOT2#58; Edit saved lotteries (#152) :lot2, 2026-11-18 00:00, 2d
+    LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :crit, lot13, 2026-11-16 00:00, 2d
+    LOT2#58; Edit saved lotteries (#152) :active, lot2, 2026-11-18 00:00, 2d
     LOT4#58; Collaborating owners (#199) :lot4, 2026-11-20 00:00, 2d
     BK5#58; Winner campsite choice (#145) :bk5, 2026-11-22 00:00, 1d
     LP1#58; Decline a win (#154) :lp1, 2026-11-23 00:00, 1d
@@ -42,11 +42,11 @@ gantt
 
     section Aron
     QR1 / QR2#58; Display and scan QR codes (#147, #148) :crit, qr12, 2026-11-14 00:00, 2d
-    ANN1#58; Send announcements (#155) :ann1, 2026-11-17 00:00, 2d
+    ANN1#58; Send announcements (#155) :active, ann1, 2026-11-17 00:00, 2d
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
     section Yan
-    AD4 / AD5#58; Remove records and images (#142, #143) :active, ad45, 2026-11-16 00:00, 2d
+    AD4 / AD5#58; Remove records and images (#142, #143) :crit, ad45, 2026-11-16 00:00, 2d
     AD7 / AD8#58; Moderate feedback (#200, #201) :ad78, 2026-11-19 00:00, 2d
     ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-21 00:00, 1d
 
@@ -55,7 +55,7 @@ gantt
 
     section Whole team
     Team meeting :done, milestone, meeting15, 2026-11-15 00:00, 0d
-    Team meeting :milestone, meeting17, 2026-11-17 00:00, 0d
+    Team meeting :crit, milestone, meeting17, 2026-11-17 00:00, 0d
     Team meeting :milestone, meeting24, 2026-11-24 00:00, 0d
     Features merged :milestone, features, 2026-11-24 23:59, 0d
     Team meeting :milestone, meeting26, 2026-11-26 00:00, 0d
