@@ -6,7 +6,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Updated November 18. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 19. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
 CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). The November 15 meeting still needs a published record.
 
@@ -32,25 +32,25 @@ gantt
     LOT4#58; Collaborating owners (#199) :lot4, 2026-11-20 00:00, 2d
     BK5#58; Winner campsite choice (#145) :bk5, 2026-11-22 00:00, 1d
     LP1#58; Decline a win (#154) :lp1, 2026-11-23 00:00, 1d
-    AD6#58; Read-only message logs (#144) :ad6, 2026-11-24 00:00, 1d
 
     section Jingchao
     ACC1 / ACC3#58; Removal and profile photos (#140, #196) :done, acc13, 2026-11-14 00:00, 2d
     RS4#58; Reservation history (#160) :done, rs4, 2026-11-16 00:00, 1d
     REV1 / REV4#58; Ratings and written reviews (#157, #197) :done, rev14, 2026-11-17 00:00, 2d
-    MSG1 / MSG2#58; Reservation conversations (#163, #198) :msg12, 2026-11-19 00:00, 3d
+    MSG1 / MSG2#58; Reservation conversations (#163, #198) :active, msg12, 2026-11-19 00:00, 3d
 
     section Aron
     QR1 / QR2#58; Display and scan QR codes (#147, #148) :crit, qr12, 2026-11-14 00:00, 2d
-    ANN1#58; Send announcements (#155) :active, ann1, 2026-11-17 00:00, 2d
+    ANN1#58; Send announcements (#155) :crit, ann1, 2026-11-17 00:00, 2d
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
     section Yan
     AD4 / AD5#58; Remove records and images (#142, #143) :crit, ad45, 2026-11-16 00:00, 2d
-    AD7 / AD8#58; Moderate feedback (#200, #201) :ad78, 2026-11-19 00:00, 2d
+    AD7 / AD8#58; Moderate feedback (#200, #201) :active, ad78, 2026-11-19 00:00, 2d
     ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-21 00:00, 1d
 
     section Jixin
+    AD6#58; Read-only message logs (#144) :active, ad6, 2026-11-19 00:00, 1d
     DOC4#58; Final CRC and UML (#203) :doc4, 2026-11-25 00:00, 2d
 
     section Whole team
@@ -99,7 +99,6 @@ gantt
 | Yuduo | [LOT4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/199): Collaborating owners | Nov 20–21 |
 | Yuduo | [BK5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/145): Winner campsite choice | Nov 22 |
 | Yuduo | [LP1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/154): Decline a win | Nov 23 |
-| Yuduo | [AD6](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/144): Read-only message logs | Nov 24 |
 | Jingchao | [ACC1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/140) / [ACC3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/196): Removal and profile photos | Nov 14–15 |
 | Jingchao | [RS4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/160): Reservation history | Nov 16 |
 | Jingchao | [REV1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/157) / [REV4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/197): Ratings and written reviews | Nov 17–18 |
@@ -110,6 +109,7 @@ gantt
 | Yan | [AD4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/142) / [AD5](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/143): Remove records and images | Nov 16–17 |
 | Yan | [AD7](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/200) / [AD8](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/201): Moderate feedback | Nov 19–20 |
 | Yan | [ACC2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141): Shared-account workspaces | Nov 21 |
+| Jixin | [AD6](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/144): Read-only message logs | Nov 19 |
 | Jixin | [DOC4](https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203): Final CRC and UML | Nov 25–26 |
 
 **Team meetings**
