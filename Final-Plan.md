@@ -8,7 +8,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 Updated November 19. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
-CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). The November 15 meeting still needs a published record.
+CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). The November 15 meeting still needs a published record.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -40,7 +40,7 @@ gantt
     MSG1 / MSG2#58; Reservation conversations (#163, #198) :active, msg12, 2026-11-19 00:00, 3d
 
     section Aron
-    QR1 / QR2#58; Display and scan QR codes (#147, #148) :crit, qr12, 2026-11-14 00:00, 2d
+    QR1 / QR2#58; Display and scan QR codes (#147, #148) :done, qr12, 2026-11-14 00:00, 2d
     ANN1#58; Send announcements (#155) :crit, ann1, 2026-11-17 00:00, 2d
     ANN2#58; Sent history (#156) :ann2, 2026-11-22 00:00, 2d
 
