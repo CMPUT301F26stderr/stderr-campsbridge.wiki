@@ -6,9 +6,9 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Updated November 20. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 21. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
-CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). LOT1 and LOT3 are accepted through [PR #216](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/216) and [PR #217](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/217). AD4 and AD5 are accepted through [PR #212](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/212), [PR #218](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/218) and the [shared inspection wiring](https://github.com/CMPUT301F26stderr/stderr-campsbridge/commit/1d2a59284a8b3bb5d519fb106fae48a3eaac6403). The November 15 meeting is recorded in [Meeting Record 3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Record-3).
+CS1 is accepted through [PR #205](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/205). ACC1 and ACC3 are accepted through [PR #206](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/206). RS4 is accepted through [PR #208](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/208). REV1 and REV4 are accepted through [PR #209](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/209). QR1 and QR2 are accepted through [PR #207](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/207) and [PR #213](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/213). LOT1 and LOT3 are accepted through [PR #216](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/216) and [PR #217](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/217). LOT2 is accepted through [PR #219](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/219). AD4 and AD5 are accepted through [PR #212](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/212), [PR #218](https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/218) and the [shared inspection wiring](https://github.com/CMPUT301F26stderr/stderr-campsbridge/commit/1d2a59284a8b3bb5d519fb106fae48a3eaac6403). The November 15 meeting is recorded in [Meeting Record 3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Record-3).
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -28,7 +28,7 @@ gantt
     section Yuduo
     CS1#58; Edit campsite details (#146) :done, cs1, 2026-11-14 00:00, 2d
     LOT1 / LOT3#58; Multi-site setup and capacity (#151, #153) :done, lot13, 2026-11-16 00:00, 2d
-    LOT2#58; Edit saved lotteries (#152) :crit, lot2, 2026-11-18 00:00, 2d
+    LOT2#58; Edit saved lotteries (#152) :done, lot2, 2026-11-18 00:00, 2d
     LOT4#58; Collaborating owners (#199) :active, lot4, 2026-11-20 00:00, 2d
     BK5#58; Winner campsite choice (#145) :bk5, 2026-11-22 00:00, 1d
     LP1#58; Decline a win (#154) :lp1, 2026-11-23 00:00, 1d
@@ -47,8 +47,8 @@ gantt
     section Yan
     AD4#58; Remove campsites and profiles (#142) :done, ad4, 2026-11-16 00:00, 1d
     AD5#58; Remove images (#143) :done, ad5, 2026-11-17 00:00, 1d
-    AD7 / AD8#58; Moderate feedback (#200, #201) :active, ad78, 2026-11-19 00:00, 2d
-    ACC2#58; Shared-account workspaces (#141) :acc2, 2026-11-21 00:00, 1d
+    AD7 / AD8#58; Moderate feedback (#200, #201) :crit, ad78, 2026-11-19 00:00, 2d
+    ACC2#58; Shared-account workspaces (#141) :active, acc2, 2026-11-21 00:00, 1d
 
     section Jixin
     AD6#58; Read-only message logs (#144) :active, ad6, 2026-11-19 00:00, 3d
