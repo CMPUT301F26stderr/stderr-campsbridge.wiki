@@ -20,7 +20,7 @@
 - [Meeting 3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-3)
 - [Sprint 1 record](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-1-%28Oct-28%29)
 - [Sprint 2 record](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-2-(Nov-3))
-
+- [Sprint 3 record](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-3-(Nov-17))
 **Development**
 
 - [Contributing](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Team-Contributing)
