@@ -17,6 +17,7 @@
 - [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes)
 - [Meeting 1](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-1)
 - [Meeting 2](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-2)
+- [Meeting 3](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-3)
 - [Sprint 1 record](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-1-%28Oct-28%29)
 - [Sprint 2 record](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-2-(Nov-3))
 
