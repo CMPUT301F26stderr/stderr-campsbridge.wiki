@@ -26,3 +26,7 @@ Meet up when:  11/17/2026, 5:00 pm during lab
 - Just: Finished cancel and reject reservations, works on account edits such as removal of profile photos and reservation history.
 - Yuduo: Finished Booking implementations, works on lottery's multi-site set up and more lottery implementations
 - Yan: Finished admin views, works on actual admin powers such as removing reviews / ratings.
+
+# Extra notes
+
+- Rehearse for the demo, shouldn't be reading off of scripts
