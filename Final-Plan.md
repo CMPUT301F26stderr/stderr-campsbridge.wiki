@@ -6,7 +6,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Updated November 22. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 23. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -54,8 +54,8 @@ gantt
 
     section Whole team
     Team meeting :done, milestone, meeting15, 2026-11-15 00:00, 0d
-    Team meeting :crit, milestone, meeting17, 2026-11-17 00:00, 0d
-    Team meeting :active, milestone, meeting22, 2026-11-22 00:00, 0d
+    Team meeting :done, milestone, meeting17, 2026-11-17 00:00, 0d
+    Team meeting :done, milestone, meeting22, 2026-11-22 00:00, 0d
     Team meeting :milestone, meeting24, 2026-11-24 00:00, 0d
     Features merged :milestone, features, 2026-11-24 23:59, 0d
     Team meeting :milestone, meeting26, 2026-11-26 00:00, 0d
@@ -84,9 +84,9 @@ gantt
     click acc2 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/141"
     click doc4 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/issues/203"
     click baseline href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/pull/202"
-    click meeting15 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
-    click meeting17 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
-    click meeting22 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
+    click meeting15 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-3"
+    click meeting17 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-3-(Nov-17)"
+    click meeting22 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-4"
     click meeting24 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
     click meeting26 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
 ```
@@ -117,7 +117,7 @@ gantt
 
 **Team meetings**
 
-Meet as a team on November 15, 17, 22, 24 and 26. The chart marks the dates; times are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
+Meet as a team on November 15, 17, 22, 24 and 26. The chart marks the dates and links the recorded meetings; times for November 24 and 26 are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
 
 **Dependencies and shared work**
 
