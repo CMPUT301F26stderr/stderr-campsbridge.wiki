@@ -693,6 +693,28 @@ Reservation list or map → reservation detail → payment / accepted terms / co
 <table>
 <tbody>
 <tr>
+<th width="33%" align="left">App · Reservation map</th>
+<th width="33%" align="left"></th>
+<th width="33%" align="left"></th>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/reservation-map.png"><img src="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/reservation-map.png" alt="App · Reservation map" width="240" /></a></td>
+<td width="33%" valign="top" align="center"></td>
+<td width="33%" valign="top" align="center"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">The implemented 08.08: Active and Past stays as pins on a Google map; selecting a pin lists its stays.<br /><br />WOW 1</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</tbody>
+</table>
+
+<br />
+
+<table>
+<tbody>
+<tr>
 <th width="33%" align="left"><a id="screen-08-10" name="screen-08-10"></a>08.10 · Reservations Load failure</th>
 <th width="33%" align="left"><a id="screen-08-11" name="screen-08-11"></a>08.11 · E10c Cancel reservation confirmation</th>
 <th width="33%" align="left"><a id="screen-08-12" name="screen-08-12"></a>08.12 · E10d Reject reservation confirmation</th>
@@ -796,6 +818,28 @@ Inbox → related lottery / reservation / announcement / conversation; conversat
 <td width="33%" valign="top">Exchange messages about one reservation; the stay header opens the existing reservation.<br /><br />US 02.12.01, WOW 7</td>
 <td width="33%" valign="top">Read a reservation conversation for moderation without a message composer.<br /><br />US 03.12.01</td>
 <td width="33%" valign="top">Open an existing reservation conversation from its message preview.<br /><br />WOW 7</td>
+</tr>
+</tbody>
+</table>
+
+<br />
+
+<table>
+<tbody>
+<tr>
+<th width="33%" align="left">App · Camper messages</th>
+<th width="33%" align="left">App · Owner messages</th>
+<th width="33%" align="left"></th>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/inbox-messages-camper.png"><img src="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/inbox-messages-camper.png" alt="App · Camper messages" width="240" /></a></td>
+<td width="33%" valign="top" align="center"><a href="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/inbox-messages-owner.png"><img src="https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UI/app-screenshots/inbox-messages-owner.png" alt="App · Owner messages" width="240" /></a></td>
+<td width="33%" valign="top" align="center"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">The implemented 13.06: conversations newest first with the other person, campsite, stay dates and unread count.<br /><br />WOW 7, US 01.14.01</td>
+<td width="33%" valign="top">The owner Inbox keeps Received and Sent and adds Messages, as in 13.08.<br /><br />WOW 7, US 02.12.01</td>
+<td width="33%" valign="top"></td>
 </tr>
 </tbody>
 </table>
