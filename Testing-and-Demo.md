@@ -76,8 +76,6 @@ For repository command behavior:
 python3 -m unittest discover -s scripts/tests -v
 ```
 
-Local file and secret audits are in the [Development guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide#file-and-secret-checks).
-
 ## Manual demo
 
 The [README](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) describes supported debug scenarios and pending integrations. Use the [latest verified APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) to check the shared `main` build. Use previews and human testing to assess visual consistency, long text, system text scaling, and exploratory behavior alongside automated tests.

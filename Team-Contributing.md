@@ -1,4 +1,4 @@
-Start here when taking an assigned issue. Use the [Development guide](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide) for local setup and [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo) for test commands and boundaries.
+Start here when taking an assigned issue. Use the [README](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) for local setup and [Testing and demo](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Testing-and-Demo) for test commands and boundaries.
 
 **Final task setup**
 
@@ -38,7 +38,7 @@ git switch -c part3/your-name
 
 Replace `part3/your-name` throughout this guide with your agreed personal branch name. If the branch already exists locally, switch to it instead of creating it again. If it exists only on GitHub, use `git fetch origin` followed by `git switch --track origin/part3/your-name`.
 
-Complete the [local setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Development-Guide) and install the pre-commit hooks before making your first commit.
+Complete the [local setup](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) and install the pre-commit hooks before making your first commit.
 
 ## 3. Start each task from the latest main
 

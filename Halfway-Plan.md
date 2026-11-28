@@ -1,4 +1,4 @@
-Plan for the Part 3 Halfway checkpoint on November 6, 2026. The [Product backlog](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Product-Backlog#part-3-halfway-checkpoint-november-6) defines feature scope; the [Part 3 requirements](https://ualberta-cmput301.github.io/projects/project_part3.html) define submission deliverables.
+Plan for the Part 3 Halfway checkpoint on November 6, 2026. The [Product backlog](https://github.com/orgs/CMPUT301F26stderr/projects/3) defines feature scope; the [Part 3 requirements](https://ualberta-cmput301.github.io/projects/project_part3.html) define submission deliverables.
 
 Start from `main`, which has the shared foundation. Yuduo, Jingchao, Aron and Yan own the remaining features. Jixin handles CRC/UML; Justin handles shared code, integration and debug polish.
 
