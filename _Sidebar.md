@@ -6,7 +6,7 @@
 - [Product backlog](https://github.com/orgs/CMPUT301F26stderr/projects/3)
 - [Mockups and Storyboard](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
-- [UML diagrams](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/UML-Diagrams)
+- [Final UML](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Final-UML)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
 
 **Team References**

@@ -1,1 +1,0 @@
-[![Campsbridge UML overview](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UML-Overview.svg)](https://raw.githubusercontent.com/wiki/CMPUT301F26stderr/stderr-campsbridge/UML-Overview.svg)
