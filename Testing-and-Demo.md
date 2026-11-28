@@ -28,7 +28,7 @@ On Windows PowerShell:
 | `app/src/test/.../ui/` | ViewModel/controller contracts with fake dependencies and controlled coroutine scheduling. |
 | `app/src/test/.../testsupport/` | JUnit rules, fixtures, and emulator setup, without business assertions. |
 | `app/src/debug/.../testsupport/` | Shared debug fakes and controllable time, without JUnit dependencies. |
-| `app/src/androidTest/` | Compose interactions and Android platform wiring on a device or emulator. |
+| `app/src/androidTest/` | Intent tests: real screens and Android platform wiring driven on a device or emulator, covering every finished user story area. |
 | `scripts/tests/` | Repository command behavior. |
 
 Keep domain constraints in domain tests and persistence invariants in the owning repository suites. Use realistic fixtures and controllable time/randomness. Fakes support isolated UI and controller tests; they do not establish actual Firestore transaction correctness.
@@ -53,9 +53,9 @@ bash ./gradlew :app:unitCoverageReport :app:pureLogicCoverage
 
 Reports are under `app/build/reports/jacoco/unitCoverageReport/`. The 100% line/branch gate covers `requireOperation`, `permittedWorkspace`, and image action availability; add new small pure-rule classes deliberately. This is not a module-wide coverage claim.
 
-## Device and UI checks
+## Intent tests
 
-Start an Android Studio emulator, then run the relevant test class under `app/src/androidTest` using its green Run triangle. Keep these device tests separate from local unit tests.
+The intent tests under `app/src/androidTest` tap through the real Compose screens the way a user would, for example joining a lottery, booking a won campsite, messaging an owner or removing a profile as an administrator. Start an Android Studio emulator, then run the relevant test class using its green Run triangle. Keep these device tests separate from local unit tests.
 
 On macOS/Linux, the full suite can also run against an already running dedicated test device:
 
