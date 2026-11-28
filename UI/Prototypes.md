@@ -165,7 +165,7 @@ Profile → personal details / contact details / settings; role switching opens 
 
 ## Settings & policies
 
-Settings → preferences / notifications / ~~accessibility~~ / account / policies. ~~Accessibility opens color or sizing controls.~~ Dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback). A policy opens its reader; the retained settings illustration does not require an accessibility row.
+Settings → preferences / notifications / ~~accessibility~~ / account / policies. ~~Accessibility opens color or sizing controls.~~ Dropped per TA feedback. A policy opens its reader; the retained settings illustration does not require an accessibility row.
 
 <table>
 <tbody>
@@ -180,7 +180,7 @@ Settings → preferences / notifications / ~~accessibility~~ / account / policie
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/f56ea477-9563-475c-bc06-ffe6291c487b"><img src="https://github.com/user-attachments/assets/f56ea477-9563-475c-bc06-ffe6291c487b" alt="03.03 S03b Notifications with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">Open focused preference, notification, <s>accessibility</s>, account, or policy settings. Accessibility is dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.<br /><br />US 01.10.01, US 01.11.01, WOW 5 (stretch), <s>WOW 6</s></td>
+<td width="33%" valign="top">Open focused preference, notification, <s>accessibility</s>, account, or policy settings. Accessibility is dropped per TA feedback.<br /><br />US 01.10.01, US 01.11.01, WOW 5 (stretch), <s>WOW 6</s></td>
 <td width="33%" valign="top">Choose camping tags and amenities used for recommendations; Save returns to the caller.<br /><br />WOW 5 (stretch)</td>
 <td width="33%" valign="top">Control notification alerts and inspect Android permission status; inbox history remains available with alerts off.<br /><br />US 01.10.01</td>
 </tr>
@@ -202,9 +202,9 @@ Settings → preferences / notifications / ~~accessibility~~ / account / policie
 <td width="33%" valign="top" align="center"><a href="https://github.com/user-attachments/assets/6f1d4076-4108-4710-b9b9-a2e8f81ac451"><img src="https://github.com/user-attachments/assets/6f1d4076-4108-4710-b9b9-a2e8f81ac451" alt="03.06 S03e Text and control sizes with screen transitions" width="240" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><s>Open color-blind mode or text/control sizing, with the current settings summarized.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
-<td width="33%" valign="top"><s>Apply color-blind settings with a status preview; labels and icons continue to convey state.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
-<td width="33%" valign="top"><s>Adjust text and control sizes using a preview; the application must respect scaling without clipping actions.<br /><br />WOW 6</s><br />Dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.</td>
+<td width="33%" valign="top"><s>Open color-blind mode or text/control sizing, with the current settings summarized.<br /><br />WOW 6</s><br />Dropped per TA feedback.</td>
+<td width="33%" valign="top"><s>Apply color-blind settings with a status preview; labels and icons continue to convey state.<br /><br />WOW 6</s><br />Dropped per TA feedback.</td>
+<td width="33%" valign="top"><s>Adjust text and control sizes using a preview; the application must respect scaling without clipping actions.<br /><br />WOW 6</s><br />Dropped per TA feedback.</td>
 </tr>
 </tbody>
 </table>
@@ -230,7 +230,7 @@ Settings → preferences / notifications / ~~accessibility~~ / account / policie
 </tr>
 </tbody>
 </table>
-Nearby discovery, review threads, and reactions are selected Final features. The carousel is stretch. <s>Match scores and best-match ordering</s> are dropped per [TA feedback](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback); retain the normal search/results screen and filters.
+Nearby discovery, review threads, and reactions are selected Final features. The carousel is stretch. <s>Match scores and best-match ordering</s> are dropped per TA feedback; retain the normal search/results screen and filters.
 
 These are static design references; calendar appearance, header separators, colors, and frame heights are normalized through the [shared UI conventions](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes#design-notes).
 
@@ -297,7 +297,7 @@ Explore or a scanned campsite QR → campsite overview → focused details or a 
 <tr>
 <td width="33%" valign="top">Read the current campsite rules and refund policy.<br /><br />US 01.01.05</td>
 <td width="33%" valign="top">Inspect a campsite with moderation actions in place of entrant booking actions.<br /><br />US 03.01.01, US 03.04.01</td>
-<td width="33%" valign="top">Review filtered campsite results and <s>match scores</s>; select a result to open its overview. <s>Match badges and best-match sorting</s> are dropped per <a href="https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Part-2-Feedback">TA feedback</a>.<br /><br />US 01.01.01, US 01.01.03, US 01.01.04, US 01.12.01, <s>WOW 2</s></td>
+<td width="33%" valign="top">Review filtered campsite results and <s>match scores</s>; select a result to open its overview. <s>Match badges and best-match sorting</s> are dropped per TA feedback.<br /><br />US 01.01.01, US 01.01.03, US 01.01.04, US 01.12.01, <s>WOW 2</s></td>
 </tr>
 </tbody>
 </table>
