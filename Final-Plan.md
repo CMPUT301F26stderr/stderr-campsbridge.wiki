@@ -21,7 +21,7 @@ gantt
 
     section Justin
     Shared baseline accepted :done, milestone, baseline, 2026-11-13 00:00, 0d
-    Shared integration, Firebase and release :active, lead, 2026-11-14 00:00, 15d
+    Shared integration, Firebase and release :done, lead, 2026-11-14 00:00, 15d
 
     section Yuduo
     CS1#58; Edit campsite details (#146) :done, cs1, 2026-11-14 00:00, 2d
