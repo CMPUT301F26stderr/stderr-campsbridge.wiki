@@ -78,6 +78,6 @@ python3 -m unittest discover -s scripts/tests -v
 
 ## Manual demo
 
-The [README](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) describes supported debug scenarios and pending integrations. Use the [latest verified APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) to check the shared `main` build. Use previews and human testing to assess visual consistency, long text, system text scaling, and exploratory behavior alongside automated tests.
+The [README](https://github.com/CMPUT301F26stderr/stderr-campsbridge#getting-started) explains how to download and run the app. Use the [latest verified APK](https://github.com/CMPUT301F26stderr/stderr-campsbridge/releases/download/beta/app-debug.apk) to check the shared `main` build. Use previews and human testing to assess visual consistency, long text, system text scaling, and exploratory behavior alongside automated tests.
 
 On Windows, use `gradlew.bat` in place of `bash ./gradlew` for Gradle commands and `py -m unittest discover -s scripts/tests -v` for repository command tests. Local unit tests and coverage tasks can also run from Android Studio's Gradle tool window.

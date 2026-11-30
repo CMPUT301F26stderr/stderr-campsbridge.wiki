@@ -6,7 +6,7 @@ The proposed work dates include implementation, checks, review and merge. Merge 
 
 **Gantt chart**
 
-Updated November 28. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
+Updated November 30. Green means accepted; yellow means ready for review or within its scheduled work window; red means unfinished or unconfirmed after its target day; grey means scheduled later. Overdue work stays red while awaiting review or a prerequisite. Dates use Edmonton time and whole calendar days, including weekends. Paired task codes form one milestone.
 
 ```mermaid
 %%{init: {"themeVariables":{"doneTaskBkgColor":"#bbf7d0","doneTaskBorderColor":"#15803d","activeTaskBkgColor":"#fef08a","activeTaskBorderColor":"#a16207","activeTaskTextColor":"#1f2937","critBkgColor":"#fecaca","critBorderColor":"#b91c1c","taskBkgColor":"#e5e7eb","taskBorderColor":"#9ca3af","taskTextColor":"#1f2937","taskTextDarkColor":"#1f2937","taskTextOutsideColor":"#1f2937"},"gantt":{"barHeight":24,"barGap":10,"topPadding":50,"leftPadding":110,"rightPadding":40,"fontSize":12,"sectionFontSize":14}}}%%
@@ -17,7 +17,7 @@ gantt
     tickInterval 1day
     todayMarker off
     accTitle: Final project schedule, November 13 to 30, 2026
-    accDescr: Feature work ends November 24. Verification and diagrams end November 26. Rehearsal is November 27. Team completion is November 28 end of day. The course deadline is November 30 at 5 p.m. Edmonton time.
+    accDescr: Feature work ends November 24. Verification and diagrams end November 26. Rehearsal was November 29. Team completion is November 28 end of day. The course deadline is November 30 at 5 p.m. Edmonton time.
 
     section Justin
     Shared baseline accepted :done, milestone, baseline, 2026-11-13 00:00, 0d
@@ -56,11 +56,11 @@ gantt
     Team meeting :done, milestone, meeting15, 2026-11-15 00:00, 0d
     Team meeting :done, milestone, meeting17, 2026-11-17 00:00, 0d
     Team meeting :done, milestone, meeting22, 2026-11-22 00:00, 0d
-    Team meeting :crit, milestone, meeting24, 2026-11-24 00:00, 0d
+    Team meeting :done, milestone, meeting24, 2026-11-24 00:00, 0d
     Features merged :done, milestone, features, 2026-11-24 23:59, 0d
     Team meeting :crit, milestone, meeting26, 2026-11-26 00:00, 0d
     Integrated checks complete :done, milestone, checked, 2026-11-26 23:59, 0d
-    Demo rehearsal :crit, rehearsal, 2026-11-27 00:00, 1d
+    Demo rehearsal :done, rehearsal, 2026-11-29 00:00, 1d
     Team complete :milestone, complete, 2026-11-28 23:59, 0d
     Course deadline (5 pm) :milestone, deadline, 2026-11-30 17:00, 0d
 
@@ -87,6 +87,8 @@ gantt
     click meeting15 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-3"
     click meeting17 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-3-(Nov-17)"
     click meeting22 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-4"
+    click meeting24 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Sprint-Record-4"
+    click rehearsal href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meetup-Record-5"
     click meeting24 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
     click meeting26 href "https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes"
 ```
@@ -117,7 +119,7 @@ gantt
 
 **Team meetings**
 
-Meet as a team on November 15, 17, 22, 24 and 26. The chart marks the dates and links the recorded meetings; times for November 24 and 26 are still to be confirmed (Edmonton time). Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
+Meet as a team on November 15, 17, 22, 24 and 26. The chart marks the dates and links the recorded meetings; November 26 has no record. The rehearsal moved to November 29. Use [Meeting notes](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Meeting-Notes) for the records.
 
 **Dependencies and shared work**
 
