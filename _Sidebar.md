@@ -7,6 +7,7 @@
 - [Mockups and Storyboard](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Prototypes)
 - [CRC cards](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/CRC-Cards)
 - [Final UML](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Final-UML)
+- [Final walkthrough videos](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/Final-Walkthrough)
 - [AI usage](https://github.com/CMPUT301F26stderr/stderr-campsbridge/wiki/AI-Usage)
 
 **Team References**
